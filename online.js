@@ -2,7 +2,7 @@
    that the real app gave to the very same request (tools/make_online_demo.py). Anything else is refused, never guessed. */
 (() => {
   const real = window.fetch.bind(window);
-  const NO_PATRAM = 'This online demo has no Patram behind it, only its saved answers for the samples. To check your own document, run Kasauti with Patram: the README on GitHub explains it.';
+  const NO_PATRAM = 'This online demo has no Patram behind it, only its saved answers for the samples. To check your own document, run Kasauti with Patram: see github.com/tony19053000/kasauti.';
   const hex = async (bytes) => [...new Uint8Array(await crypto.subtle.digest('SHA-256', bytes))].map((b) => b.toString(16).padStart(2, '0')).join('');
   const plain = (question) => question.toLowerCase().replace(/[?.!।]+$/, '').replace(/\s+/g, ' ').trim();
   const reply = (status, body) => new Response(JSON.stringify(body), { status, headers: { 'content-type': 'application/json' } });

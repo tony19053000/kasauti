@@ -191,8 +191,8 @@ function problemOf(lead) {
       noun: parseAmount(conflict.left) ? 'a number' : 'it', free: [0], check: ([value]) => (equal(value) ? fits : still('the typed file says ' + (text(conflict.right) || 'nothing') + '.')) });
   }
   if ((found = /^Roll number (.+) (is not in the typed file|appears (\d+) times in the typed file)\.$/.exec(main))) {
-    return known('typed', found[3] ? 'The roll number is in the typed file more than once.' : 'The roll number is not in the typed file.', ['The paper says ', strong(found[1], true), '.' + (found[3] ? ' The typed file has it ' + found[3] + ' times.' : ' The typed file has no such number.')],
-      [{ label: text(lead.label) + ' on the paper', value: text(lead.answer), finding: lead, proof: lead.proof[0] || null, red: true }, { label: TYPED_FILE, value: found[3] ? found[3] + ' times' : 'Not in it', finding: null, proof: null, red: true, fixed: true }], { free: [0] });
+    return known('typed', found[3] ? 'The roll number is in the typed file more than once.' : 'The roll number is not in the typed file.', ['Patram read ', strong(found[1], true), '.' + (found[3] ? ' The typed file has it ' + found[3] + ' times.' : ' The typed file has no such number.')],
+      [{ label: text(lead.label) + ', as Patram read it', value: text(lead.answer), finding: lead, proof: lead.proof[0] || null, red: true }, { label: TYPED_FILE, value: found[3] ? found[3] + ' times' : 'Not in it', finding: null, proof: null, red: true, fixed: true }], { free: [0] });
   }
   if (conflict && (found = [' do not match.', ' are similar but not the same.'].find((end) => main === `${conflict.left_label} (${conflict.left}) and ${conflict.right_label} (${conflict.right})${end}`))) {
     const [a, b] = [conflict.left, conflict.right];
