@@ -8,6 +8,7 @@
 
 <p align="center">
   <a href="https://tony19053000.github.io/kasauti/">Online demo</a> ·
+  <a href="https://drive.google.com/file/d/1Es75WhoGt95kDHOqYmaMVL17-mcsg5su/view?usp=sharing">Video</a> ·
   <a href="https://tony19053000.github.io/kasauti/results.html">Test results</a> ·
   <a href="docs/WRITEUP.pdf">Write-up</a> ·
   <a href="docs/ARCHITECTURE.md">Architecture</a> ·
