@@ -1,0 +1,5582 @@
+{
+ "note": "What the app answered for each page in the live run, unchanged. tests/test_rent_demo.py compares the app with it.",
+ "about": {
+  "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+  "versions": {
+   "python": "3.13.16",
+   "torch": "2.11.0+cu130",
+   "cuda": "13.0",
+   "transformers": "4.57.6",
+   "accelerate": "1.15.0",
+   "torchvision": "0.26.0+cu130"
+  },
+  "note": "A demonstration on made-up pages, not a test result."
+ },
+ "pages": {
+  "rent_agreement.jpg": {
+   "answer": {
+    "id": "inv_8f686f36",
+    "reader": {
+     "name": "Patram 1.5",
+     "mode": "live"
+    },
+    "document": {
+     "name": "rent_agreement.jpg",
+     "type": "Agreement",
+     "summary": "",
+     "width": 1518,
+     "height": 2048,
+     "complete": true
+    },
+    "question": null,
+    "records_name": null,
+    "counts": {
+     "accept": 1,
+     "review": 23,
+     "abstain": 0
+    },
+    "findings": [
+     {
+      "id": "f1",
+      "label": "Value without a label 1",
+      "answer": "This Rent Agreement is made at Pune on this 28th day of December 2026 between:",
+      "status": "review",
+      "reason": "The label of this value is not certain, so it may belong to something else. So this was not independently checked.",
+      "impact": "normal",
+      "independently_checked": false,
+      "proof": [
+       {
+        "source": "document",
+        "text": "This Rent Agreement is made at Pune on this 28th day of December 2026 between:",
+        "box": null
+       }
+      ],
+      "conflict": null,
+      "suggestion": null,
+      "outcome": "unchecked",
+      "action": null,
+      "cause": null,
+      "steps": [
+       {
+        "tool": "read",
+        "result": "info",
+        "detail": "Read This Rent Agreement is made at Pune on this 28th day of December 2026 between: from the page.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "find_proof",
+        "result": "agrees",
+        "detail": "The page text \"This Rent Agreement is made at Pune on this 28th day of December 2026 between:\" supports this. Its position is not known.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "second_reader",
+        "result": "cannot_tell",
+        "detail": "An outside reader could not find the place of this detail.",
+        "confirms": false,
+        "source": "document"
+       }
+      ],
+      "unclear": false,
+      "field_keys": [
+       "value_without_a_label_1"
+      ]
+     },
+     {
+      "id": "f2",
+      "label": "Value without a label 2",
+      "answer": "Meenal Pawar, aged 52 years, residing at 7 Garden Colony, Kothrud, Pune 411038, hereinafter called the \"OWNER\" of the one part;",
+      "status": "review",
+      "reason": "The label of this value is not certain, so it may belong to something else. So this was not independently checked.",
+      "impact": "normal",
+      "independently_checked": false,
+      "proof": [
+       {
+        "source": "document",
+        "text": "Meenal Pawar, aged 52 years, residing at 7 Garden Colony, Kothrud, Pune 411038, hereinafter called the \"OWNER\" of the one part;",
+        "box": null
+       }
+      ],
+      "conflict": null,
+      "suggestion": null,
+      "outcome": "unchecked",
+      "action": null,
+      "cause": null,
+      "steps": [
+       {
+        "tool": "read",
+        "result": "info",
+        "detail": "Read Meenal Pawar, aged 52 years, residing at 7 Garden Colony, Kothrud, Pune 411038, hereinafter called the \"OWNER\" of the one part; from the page.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "find_proof",
+        "result": "agrees",
+        "detail": "The page text \"Meenal Pawar, aged 52 years, residing at 7 Garden Colony, Kothrud, Pune 411038, hereinafter called the \"OWNER\" of the one part;\" supports this. Its position is not known.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "second_reader",
+        "result": "cannot_tell",
+        "detail": "An outside reader could not find the place of this detail.",
+        "confirms": false,
+        "source": "document"
+       }
+      ],
+      "unclear": false,
+      "field_keys": [
+       "value_without_a_label_2"
+      ]
+     },
+     {
+      "id": "f3",
+      "label": "Value without a label 3",
+      "answer": "and Mr. Rohit Saikia, aged 27 years, working at Panchganga Textiles Limited, Pune, hereinafter called the \"TENANT\" of the other part.",
+      "status": "review",
+      "reason": "The label of this value is not certain, so it may belong to something else. So this was not independently checked.",
+      "impact": "normal",
+      "independently_checked": false,
+      "proof": [
+       {
+        "source": "document",
+        "text": "and Mr. Rohit Saikia, aged 27 years, working at Panchganga Textiles Limited, Pune, hereinafter called the \"TENANT\" of the other part.",
+        "box": null
+       }
+      ],
+      "conflict": null,
+      "suggestion": null,
+      "outcome": "unchecked",
+      "action": null,
+      "cause": null,
+      "steps": [
+       {
+        "tool": "read",
+        "result": "info",
+        "detail": "Read and Mr. Rohit Saikia, aged 27 years, working at Panchganga Textiles Limited, Pune, hereinafter called the \"TENANT\" of the other part. from the page.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "find_proof",
+        "result": "agrees",
+        "detail": "The page text \"and Mr. Rohit Saikia, aged 27 years, working at Panchganga Textiles Limited, Pune, hereinafter called the \"TENANT\" of the other part.\" supports this. Its position is not known.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "second_reader",
+        "result": "cannot_tell",
+        "detail": "An outside reader could not find the place of this detail.",
+        "confirms": false,
+        "source": "document"
+       }
+      ],
+      "unclear": false,
+      "field_keys": [
+       "value_without_a_label_3"
+      ]
+     },
+     {
+      "id": "f4",
+      "label": "Premises",
+      "answer": "Flat No. 302, Shree Residency, 24 Temple Street, Karve Nagar, Pune 411052",
+      "status": "review",
+      "reason": "No problem was found, but this was not independently checked.",
+      "impact": "normal",
+      "independently_checked": false,
+      "proof": [
+       {
+        "source": "document",
+        "text": "Premises Flat No. 302, Shree Residency, 24 Temple Street, Karve Nagar, Pune 411052",
+        "box": null
+       }
+      ],
+      "conflict": null,
+      "suggestion": null,
+      "outcome": "unchecked",
+      "action": null,
+      "cause": null,
+      "steps": [
+       {
+        "tool": "read",
+        "result": "info",
+        "detail": "Read Flat No. 302, Shree Residency, 24 Temple Street, Karve Nagar, Pune 411052 from the page.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "find_proof",
+        "result": "agrees",
+        "detail": "The page text \"Premises Flat No. 302, Shree Residency, 24 Temple Street, Karve Nagar, Pune 411052\" supports this. Its position is not known.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "second_reader",
+        "result": "cannot_tell",
+        "detail": "An outside reader could not find the place of this detail.",
+        "confirms": false,
+        "source": "document"
+       }
+      ],
+      "unclear": false,
+      "field_keys": [
+       "premises"
+      ]
+     },
+     {
+      "id": "f5",
+      "label": "Starts on",
+      "answer": "1 January 2027",
+      "status": "review",
+      "reason": "The label of this value is not certain, so it may belong to something else. So this was not independently checked.",
+      "impact": "normal",
+      "independently_checked": false,
+      "proof": [
+       {
+        "source": "document",
+        "text": "11 months, from 1 January 2027 to 30 November 2027",
+        "box": [
+         0.5362,
+         0.3223,
+         0.6291,
+         0.3369
+        ]
+       }
+      ],
+      "conflict": null,
+      "suggestion": null,
+      "outcome": "unchecked",
+      "action": null,
+      "cause": null,
+      "steps": [
+       {
+        "tool": "read",
+        "result": "info",
+        "detail": "Read 1 January 2027 from the page.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "find_proof",
+        "result": "agrees",
+        "detail": "The page text \"11 months, from 1 January 2027 to 30 November 2027\" supports this. An outside reader found its position.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "check_logic",
+        "result": "agrees",
+        "detail": "Starts on (1 January 2027) is not after Ends on (30 November 2027).",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "check_logic",
+        "result": "agrees",
+        "detail": "1 January 2027 is a real date.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "second_reader",
+        "result": "agrees",
+        "detail": "An outside reader also reads 1 January 2027 there.",
+        "confirms": true,
+        "source": "document"
+       }
+      ],
+      "unclear": false,
+      "field_keys": [
+       "starts_on"
+      ]
+     },
+     {
+      "id": "f6",
+      "label": "Ends on",
+      "answer": "30 November 2027",
+      "status": "review",
+      "reason": "The label of this value is not certain, so it may belong to something else. So this was not independently checked.",
+      "impact": "normal",
+      "independently_checked": false,
+      "proof": [
+       {
+        "source": "document",
+        "text": "11 months, from 1 January 2027 to 30 November 2027",
+        "box": [
+         0.6489,
+         0.3237,
+         0.7648,
+         0.3384
+        ]
+       }
+      ],
+      "conflict": null,
+      "suggestion": null,
+      "outcome": "unchecked",
+      "action": null,
+      "cause": null,
+      "steps": [
+       {
+        "tool": "read",
+        "result": "info",
+        "detail": "Read 30 November 2027 from the page.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "find_proof",
+        "result": "agrees",
+        "detail": "The page text \"11 months, from 1 January 2027 to 30 November 2027\" supports this. An outside reader found its position.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "check_logic",
+        "result": "agrees",
+        "detail": "Starts on (1 January 2027) is not after Ends on (30 November 2027).",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "check_logic",
+        "result": "agrees",
+        "detail": "30 November 2027 is a real date.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "second_reader",
+        "result": "agrees",
+        "detail": "An outside reader also reads 30 November 2027 there.",
+        "confirms": true,
+        "source": "document"
+       }
+      ],
+      "unclear": false,
+      "field_keys": [
+       "ends_on"
+      ]
+     },
+     {
+      "id": "f7",
+      "label": "Monthly rent",
+      "answer": "Rs. 18,000/- (Rupees Eighteen Thousand only)",
+      "status": "review",
+      "reason": "No problem was found, but this was not independently checked.",
+      "impact": "normal",
+      "independently_checked": false,
+      "proof": [
+       {
+        "source": "document",
+        "text": "Monthly rent Rs. 18,000/- (Rupees Eighteen Thousand only)",
+        "box": null
+       }
+      ],
+      "conflict": null,
+      "suggestion": null,
+      "outcome": "unchecked",
+      "action": null,
+      "cause": null,
+      "steps": [
+       {
+        "tool": "read",
+        "result": "info",
+        "detail": "Read Rs. 18,000/- (Rupees Eighteen Thousand only) from the page.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "find_proof",
+        "result": "agrees",
+        "detail": "The page text \"Monthly rent Rs. 18,000/- (Rupees Eighteen Thousand only)\" supports this. Its position is not known.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "second_reader",
+        "result": "cannot_tell",
+        "detail": "An outside reader found the same text on the page, but it is not certain that it belongs to this detail.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "check_logic",
+        "result": "agrees",
+        "detail": "The words say the same amount as the figures Rs. 18,000/-.",
+        "confirms": false,
+        "source": "document"
+       }
+      ],
+      "unclear": false,
+      "field_keys": [
+       "monthly_rent"
+      ]
+     },
+     {
+      "id": "f8",
+      "label": "Security deposit",
+      "answer": "Rs. 50,000/- (Rupees Fifty Thousand only)",
+      "status": "review",
+      "reason": "No problem was found, but this was not independently checked.",
+      "impact": "normal",
+      "independently_checked": false,
+      "proof": [
+       {
+        "source": "document",
+        "text": "Security deposit Rs. 50,000/- (Rupees Fifty Thousand only)",
+        "box": null
+       }
+      ],
+      "conflict": null,
+      "suggestion": null,
+      "outcome": "unchecked",
+      "action": null,
+      "cause": null,
+      "steps": [
+       {
+        "tool": "read",
+        "result": "info",
+        "detail": "Read Rs. 50,000/- (Rupees Fifty Thousand only) from the page.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "find_proof",
+        "result": "agrees",
+        "detail": "The page text \"Security deposit Rs. 50,000/- (Rupees Fifty Thousand only)\" supports this. Its position is not known.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "second_reader",
+        "result": "cannot_tell",
+        "detail": "An outside reader found the same text on the page, but it is not certain that it belongs to this detail.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "check_logic",
+        "result": "agrees",
+        "detail": "The words say the same amount as the figures Rs. 50,000/-.",
+        "confirms": false,
+        "source": "document"
+       }
+      ],
+      "unclear": false,
+      "field_keys": [
+       "security_deposit"
+      ]
+     },
+     {
+      "id": "f9",
+      "label": "Value without a label 4",
+      "answer": "Rs. 1,500/-",
+      "status": "review",
+      "reason": "The label of this value is not certain, so it may belong to something else. So this was not independently checked.",
+      "impact": "normal",
+      "independently_checked": false,
+      "proof": [
+       {
+        "source": "document",
+        "text": "Rs. 1,500/- (Rupees One Thousand Five Hundred only)",
+        "box": null
+       }
+      ],
+      "conflict": null,
+      "suggestion": null,
+      "outcome": "unchecked",
+      "action": null,
+      "cause": null,
+      "steps": [
+       {
+        "tool": "read",
+        "result": "info",
+        "detail": "Read Rs. 1,500/- from the page.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "find_proof",
+        "result": "agrees",
+        "detail": "The page text \"Rs. 1,500/- (Rupees One Thousand Five Hundred only)\" supports this. Its position is not known.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "second_reader",
+        "result": "cannot_tell",
+        "detail": "An outside reader could not find the place of this detail.",
+        "confirms": false,
+        "source": "document"
+       }
+      ],
+      "unclear": false,
+      "field_keys": [
+       "value_without_a_label_4"
+      ]
+     },
+     {
+      "id": "f10",
+      "label": "Value without a label 5",
+      "answer": "1.",
+      "status": "review",
+      "reason": "The label of this value is not certain, so it may belong to something else. So this was not independently checked.",
+      "impact": "normal",
+      "independently_checked": false,
+      "proof": [
+       {
+        "source": "document",
+        "text": "1.",
+        "box": null
+       }
+      ],
+      "conflict": null,
+      "suggestion": null,
+      "outcome": "unchecked",
+      "action": null,
+      "cause": null,
+      "steps": [
+       {
+        "tool": "read",
+        "result": "info",
+        "detail": "Read 1. from the page.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "find_proof",
+        "result": "agrees",
+        "detail": "The page text \"1.\" supports this. Its position is not known.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "second_reader",
+        "result": "cannot_tell",
+        "detail": "An outside reader could not find the place of this detail.",
+        "confirms": false,
+        "source": "document"
+       }
+      ],
+      "unclear": false,
+      "field_keys": [
+       "value_without_a_label_5"
+      ]
+     },
+     {
+      "id": "f11",
+      "label": "Value without a label 6",
+      "answer": "The Tenant shall pay the monthly rent in advance on or before the 5th day of every month by bank transfer.",
+      "status": "review",
+      "reason": "The label of this value is not certain, so it may belong to something else. So this was not independently checked.",
+      "impact": "normal",
+      "independently_checked": false,
+      "proof": [
+       {
+        "source": "document",
+        "text": "The Tenant shall pay the monthly rent in advance on or before the 5th day of every month by bank transfer.",
+        "box": null
+       }
+      ],
+      "conflict": null,
+      "suggestion": null,
+      "outcome": "unchecked",
+      "action": null,
+      "cause": null,
+      "steps": [
+       {
+        "tool": "read",
+        "result": "info",
+        "detail": "Read The Tenant shall pay the monthly rent in advance on or before the 5th day of every month by bank transfer. from the page.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "find_proof",
+        "result": "agrees",
+        "detail": "The page text \"The Tenant shall pay the monthly rent in advance on or before the 5th day of every month by bank transfer.\" supports this. Its position is not known.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "second_reader",
+        "result": "cannot_tell",
+        "detail": "An outside reader could not find the place of this detail.",
+        "confirms": false,
+        "source": "document"
+       }
+      ],
+      "unclear": false,
+      "field_keys": [
+       "value_without_a_label_6"
+      ]
+     },
+     {
+      "id": "f12",
+      "label": "Value without a label 7",
+      "answer": "2.",
+      "status": "review",
+      "reason": "The label of this value is not certain, so it may belong to something else. So this was not independently checked.",
+      "impact": "normal",
+      "independently_checked": false,
+      "proof": [
+       {
+        "source": "document",
+        "text": "2.",
+        "box": null
+       }
+      ],
+      "conflict": null,
+      "suggestion": null,
+      "outcome": "unchecked",
+      "action": null,
+      "cause": null,
+      "steps": [
+       {
+        "tool": "read",
+        "result": "info",
+        "detail": "Read 2. from the page.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "find_proof",
+        "result": "agrees",
+        "detail": "The page text \"2.\" supports this. Its position is not known.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "second_reader",
+        "result": "cannot_tell",
+        "detail": "An outside reader could not find the place of this detail.",
+        "confirms": false,
+        "source": "document"
+       }
+      ],
+      "unclear": false,
+      "field_keys": [
+       "value_without_a_label_7"
+      ]
+     },
+     {
+      "id": "f13",
+      "label": "Value without a label 8",
+      "answer": "3.",
+      "status": "review",
+      "reason": "The label of this value is not certain, so it may belong to something else. So this was not independently checked.",
+      "impact": "normal",
+      "independently_checked": false,
+      "proof": [
+       {
+        "source": "document",
+        "text": "3.",
+        "box": null
+       }
+      ],
+      "conflict": null,
+      "suggestion": null,
+      "outcome": "unchecked",
+      "action": null,
+      "cause": null,
+      "steps": [
+       {
+        "tool": "read",
+        "result": "info",
+        "detail": "Read 3. from the page.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "find_proof",
+        "result": "agrees",
+        "detail": "The page text \"3.\" supports this. Its position is not known.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "second_reader",
+        "result": "cannot_tell",
+        "detail": "An outside reader could not find the place of this detail.",
+        "confirms": false,
+        "source": "document"
+       }
+      ],
+      "unclear": false,
+      "field_keys": [
+       "value_without_a_label_8"
+      ]
+     },
+     {
+      "id": "f14",
+      "label": "Value without a label 9",
+      "answer": "4.",
+      "status": "review",
+      "reason": "The label of this value is not certain, so it may belong to something else. So this was not independently checked.",
+      "impact": "normal",
+      "independently_checked": false,
+      "proof": [
+       {
+        "source": "document",
+        "text": "4.",
+        "box": null
+       }
+      ],
+      "conflict": null,
+      "suggestion": null,
+      "outcome": "unchecked",
+      "action": null,
+      "cause": null,
+      "steps": [
+       {
+        "tool": "read",
+        "result": "info",
+        "detail": "Read 4. from the page.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "find_proof",
+        "result": "agrees",
+        "detail": "The page text \"4.\" supports this. Its position is not known.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "second_reader",
+        "result": "cannot_tell",
+        "detail": "An outside reader could not find the place of this detail.",
+        "confirms": false,
+        "source": "document"
+       }
+      ],
+      "unclear": false,
+      "field_keys": [
+       "value_without_a_label_9"
+      ]
+     },
+     {
+      "id": "f15",
+      "label": "Value without a label 10",
+      "answer": "5.",
+      "status": "review",
+      "reason": "The label of this value is not certain, so it may belong to something else. So this was not independently checked.",
+      "impact": "normal",
+      "independently_checked": false,
+      "proof": [
+       {
+        "source": "document",
+        "text": "5.",
+        "box": null
+       }
+      ],
+      "conflict": null,
+      "suggestion": null,
+      "outcome": "unchecked",
+      "action": null,
+      "cause": null,
+      "steps": [
+       {
+        "tool": "read",
+        "result": "info",
+        "detail": "Read 5. from the page.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "find_proof",
+        "result": "agrees",
+        "detail": "The page text \"5.\" supports this. Its position is not known.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "second_reader",
+        "result": "cannot_tell",
+        "detail": "An outside reader could not find the place of this detail.",
+        "confirms": false,
+        "source": "document"
+       }
+      ],
+      "unclear": false,
+      "field_keys": [
+       "value_without_a_label_10"
+      ]
+     },
+     {
+      "id": "f16",
+      "label": "Notice period",
+      "answer": "30 days",
+      "status": "review",
+      "reason": "No problem was found, but this was not independently checked.",
+      "impact": "normal",
+      "independently_checked": false,
+      "proof": [
+       {
+        "source": "document",
+        "text": "Either party may end this agreement by giving 30 days' notice in writing to the other.",
+        "box": [
+         0.4881,
+         0.5322,
+         0.5441,
+         0.5479
+        ]
+       }
+      ],
+      "conflict": null,
+      "suggestion": null,
+      "outcome": "unchecked",
+      "action": null,
+      "cause": null,
+      "steps": [
+       {
+        "tool": "read",
+        "result": "info",
+        "detail": "Read 30 days from the page.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "find_proof",
+        "result": "agrees",
+        "detail": "The page text \"Either party may end this agreement by giving 30 days' notice in writing to the other.\" supports this. An outside reader found its position.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "second_reader",
+        "result": "cannot_tell",
+        "detail": "An outside reader could not read this clearly.",
+        "confirms": false,
+        "source": "document"
+       }
+      ],
+      "unclear": false,
+      "field_keys": [
+       "notice_period"
+      ]
+     },
+     {
+      "id": "f17",
+      "label": "Value without a label 11",
+      "answer": "6.",
+      "status": "review",
+      "reason": "The label of this value is not certain, so it may belong to something else. So this was not independently checked.",
+      "impact": "normal",
+      "independently_checked": false,
+      "proof": [
+       {
+        "source": "document",
+        "text": "6.",
+        "box": null
+       }
+      ],
+      "conflict": null,
+      "suggestion": null,
+      "outcome": "unchecked",
+      "action": null,
+      "cause": null,
+      "steps": [
+       {
+        "tool": "read",
+        "result": "info",
+        "detail": "Read 6. from the page.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "find_proof",
+        "result": "agrees",
+        "detail": "The page text \"6.\" supports this. Its position is not known.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "second_reader",
+        "result": "cannot_tell",
+        "detail": "An outside reader could not find the place of this detail.",
+        "confirms": false,
+        "source": "document"
+       }
+      ],
+      "unclear": false,
+      "field_keys": [
+       "value_without_a_label_11"
+      ]
+     },
+     {
+      "id": "f18",
+      "label": "Value without a label 12",
+      "answer": "If the agreement is renewed, the monthly rent shall be increased by 5 per cent.",
+      "status": "review",
+      "reason": "The label of this value is not certain, so it may belong to something else. So this was not independently checked.",
+      "impact": "normal",
+      "independently_checked": false,
+      "proof": [
+       {
+        "source": "document",
+        "text": "If the agreement is renewed, the monthly rent shall be increased by 5 per cent.",
+        "box": null
+       }
+      ],
+      "conflict": null,
+      "suggestion": null,
+      "outcome": "unchecked",
+      "action": null,
+      "cause": null,
+      "steps": [
+       {
+        "tool": "read",
+        "result": "info",
+        "detail": "Read If the agreement is renewed, the monthly rent shall be increased by 5 per cent. from the page.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "find_proof",
+        "result": "agrees",
+        "detail": "The page text \"If the agreement is renewed, the monthly rent shall be increased by 5 per cent.\" supports this. Its position is not known.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "second_reader",
+        "result": "cannot_tell",
+        "detail": "An outside reader could not find the place of this detail.",
+        "confirms": false,
+        "source": "document"
+       }
+      ],
+      "unclear": false,
+      "field_keys": [
+       "value_without_a_label_12"
+      ]
+     },
+     {
+      "id": "f19",
+      "label": "Value without a label 13",
+      "answer": "7.",
+      "status": "review",
+      "reason": "The label of this value is not certain, so it may belong to something else. So this was not independently checked.",
+      "impact": "normal",
+      "independently_checked": false,
+      "proof": [
+       {
+        "source": "document",
+        "text": "7.",
+        "box": null
+       }
+      ],
+      "conflict": null,
+      "suggestion": null,
+      "outcome": "unchecked",
+      "action": null,
+      "cause": null,
+      "steps": [
+       {
+        "tool": "read",
+        "result": "info",
+        "detail": "Read 7. from the page.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "find_proof",
+        "result": "agrees",
+        "detail": "The page text \"7.\" supports this. Its position is not known.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "second_reader",
+        "result": "cannot_tell",
+        "detail": "An outside reader could not find the place of this detail.",
+        "confirms": false,
+        "source": "document"
+       }
+      ],
+      "unclear": false,
+      "field_keys": [
+       "value_without_a_label_13"
+      ]
+     },
+     {
+      "id": "f20",
+      "label": "Addressed to",
+      "answer": "Mrs. Meenal Pawar",
+      "status": "review",
+      "reason": "The label of this value is not certain, so it may belong to something else. So this was not independently checked.",
+      "impact": "normal",
+      "independently_checked": false,
+      "proof": [
+       {
+        "source": "document",
+        "text": "Mrs. Meenal Pawar",
+        "box": null
+       }
+      ],
+      "conflict": null,
+      "suggestion": null,
+      "outcome": "unchecked",
+      "action": null,
+      "cause": null,
+      "steps": [
+       {
+        "tool": "read",
+        "result": "info",
+        "detail": "Read Mrs. Meenal Pawar from the page.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "find_proof",
+        "result": "agrees",
+        "detail": "The page text \"Mrs. Meenal Pawar\" supports this. Its position is not known.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "compare",
+        "result": "cannot_tell",
+        "detail": "Addressed to (Mrs. Meenal Pawar) and Addressed to (Mr. Rohit Saikia) do not match. But it is not certain that these belong together.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "second_reader",
+        "result": "cannot_tell",
+        "detail": "An outside reader could not find the place of this detail.",
+        "confirms": false,
+        "source": "document"
+       }
+      ],
+      "unclear": false,
+      "field_keys": [
+       "addressed_to"
+      ]
+     },
+     {
+      "id": "f21",
+      "label": "Addressed to",
+      "answer": "Mr. Rohit Saikia",
+      "status": "review",
+      "reason": "The label of this value is not certain, so it may belong to something else. So this was not independently checked.",
+      "impact": "normal",
+      "independently_checked": false,
+      "proof": [
+       {
+        "source": "document",
+        "text": "Mr. Rohit Saikia",
+        "box": null
+       }
+      ],
+      "conflict": null,
+      "suggestion": null,
+      "outcome": "unchecked",
+      "action": null,
+      "cause": null,
+      "steps": [
+       {
+        "tool": "read",
+        "result": "info",
+        "detail": "Read Mr. Rohit Saikia from the page.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "find_proof",
+        "result": "agrees",
+        "detail": "The page text \"Mr. Rohit Saikia\" supports this. Its position is not known.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "compare",
+        "result": "cannot_tell",
+        "detail": "Addressed to (Mrs. Meenal Pawar) and Addressed to (Mr. Rohit Saikia) do not match. But it is not certain that these belong together.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "second_reader",
+        "result": "cannot_tell",
+        "detail": "An outside reader could not find the place of this detail.",
+        "confirms": false,
+        "source": "document"
+       }
+      ],
+      "unclear": false,
+      "field_keys": [
+       "addressed_to_2"
+      ]
+     },
+     {
+      "id": "f22",
+      "label": "Witnesses",
+      "answer": "1. Leela Bhandare 2. Naveen Joshi",
+      "status": "review",
+      "reason": "No problem was found, but this was not independently checked.",
+      "impact": "normal",
+      "independently_checked": false,
+      "proof": [
+       {
+        "source": "document",
+        "text": "Witnesses 1. Leela Bhandare 2. Naveen Joshi",
+        "box": null
+       }
+      ],
+      "conflict": null,
+      "suggestion": null,
+      "outcome": "unchecked",
+      "action": null,
+      "cause": null,
+      "steps": [
+       {
+        "tool": "read",
+        "result": "info",
+        "detail": "Read 1. Leela Bhandare 2. Naveen Joshi from the page.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "find_proof",
+        "result": "agrees",
+        "detail": "The page text \"Witnesses 1. Leela Bhandare 2. Naveen Joshi\" supports this. Its position is not known.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "second_reader",
+        "result": "cannot_tell",
+        "detail": "An outside reader found the same text on the page, but it is not certain that it belongs to this detail.",
+        "confirms": false,
+        "source": "document"
+       }
+      ],
+      "unclear": false,
+      "field_keys": [
+       "witnesses"
+      ]
+     },
+     {
+      "id": "f23",
+      "label": "Value without a label 14",
+      "answer": "Page 1 of 1",
+      "status": "review",
+      "reason": "The label of this value is not certain, so it may belong to something else. So this was not independently checked.",
+      "impact": "normal",
+      "independently_checked": false,
+      "proof": [
+       {
+        "source": "document",
+        "text": "Page 1 of 1",
+        "box": null
+       }
+      ],
+      "conflict": null,
+      "suggestion": null,
+      "outcome": "unchecked",
+      "action": null,
+      "cause": null,
+      "steps": [
+       {
+        "tool": "read",
+        "result": "info",
+        "detail": "Read Page 1 of 1 from the page.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "find_proof",
+        "result": "agrees",
+        "detail": "The page text \"Page 1 of 1\" supports this. Its position is not known.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "second_reader",
+        "result": "cannot_tell",
+        "detail": "An outside reader could not find the place of this detail.",
+        "confirms": false,
+        "source": "document"
+       }
+      ],
+      "unclear": false,
+      "field_keys": [
+       "value_without_a_label_14"
+      ]
+     },
+     {
+      "id": "f24",
+      "label": "Deposit",
+      "answer": "Rs. 50,000/-",
+      "status": "accept",
+      "reason": "An outside reader also reads Rs. 50,000/- there.",
+      "impact": "normal",
+      "independently_checked": true,
+      "proof": [
+       {
+        "source": "document",
+        "text": "The Tenant has paid the security deposit of Rs. 50,000/- to the Owner.",
+        "box": [
+         0.473,
+         0.4512,
+         0.5494,
+         0.4673
+        ]
+       }
+      ],
+      "conflict": null,
+      "suggestion": null,
+      "outcome": "accepted",
+      "action": null,
+      "cause": null,
+      "steps": [
+       {
+        "tool": "read",
+        "result": "info",
+        "detail": "Read Rs. 50,000/- from the page.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "find_proof",
+        "result": "agrees",
+        "detail": "The page text \"The Tenant has paid the security deposit of Rs. 50,000/- to the Owner.\" supports this. An outside reader found its position.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "second_reader",
+        "result": "agrees",
+        "detail": "An outside reader also reads Rs. 50,000/- there.",
+        "confirms": true,
+        "source": "document"
+       },
+       {
+        "tool": "zoom_in",
+        "result": "agrees",
+        "detail": "A close-up also says 50,000/-. It comes from the same source as the first reading, so it is not independent proof.",
+        "confirms": false,
+        "source": "document"
+       }
+      ],
+      "unclear": false,
+      "field_keys": [
+       "deposit"
+      ]
+     }
+    ],
+    "seconds": 69.48
+   },
+   "seconds": 69.8
+  },
+  "rent_correct.pdf, page 1": {
+   "answer": {
+    "id": "inv_f369e2fa",
+    "reader": {
+     "name": "Patram 1.5",
+     "mode": "live"
+    },
+    "document": {
+     "name": "rent_correct.pdf, page 1",
+     "type": "Agreement",
+     "summary": "",
+     "width": 1240,
+     "height": 1754,
+     "complete": true
+    },
+    "question": null,
+    "records_name": null,
+    "counts": {
+     "accept": 9,
+     "review": 5,
+     "abstain": 0
+    },
+    "findings": [
+     {
+      "id": "f1",
+      "label": "Owner",
+      "answer": "Mrs. Sarla Vaidkar",
+      "status": "review",
+      "reason": "No problem was found, but this was not independently checked.",
+      "impact": "normal",
+      "independently_checked": false,
+      "proof": [
+       {
+        "source": "document",
+        "text": "Owner Mrs. Sarla Vaidkar",
+        "box": null
+       }
+      ],
+      "conflict": null,
+      "suggestion": null,
+      "outcome": "unchecked",
+      "action": null,
+      "cause": null,
+      "steps": [
+       {
+        "tool": "read",
+        "result": "info",
+        "detail": "Read Mrs. Sarla Vaidkar from the page.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "find_proof",
+        "result": "agrees",
+        "detail": "The page text \"Owner Mrs. Sarla Vaidkar\" supports this. Its position is not known.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "second_reader",
+        "result": "cannot_tell",
+        "detail": "An outside reader found the same text on the page, but it is not certain that it belongs to this detail.",
+        "confirms": false,
+        "source": "document"
+       }
+      ],
+      "unclear": false,
+      "field_keys": [
+       "owner"
+      ]
+     },
+     {
+      "id": "f2",
+      "label": "Premises",
+      "answer": "Flat 14, Chandrika Apartments, 9 Neem Lane, Navgaon Khurd",
+      "status": "review",
+      "reason": "No problem was found, but this was not independently checked.",
+      "impact": "normal",
+      "independently_checked": false,
+      "proof": [
+       {
+        "source": "document",
+        "text": "Premises Flat 14, Chandrika Apartments, 9 Neem Lane, Navgaon Khurd",
+        "box": null
+       }
+      ],
+      "conflict": null,
+      "suggestion": null,
+      "outcome": "unchecked",
+      "action": null,
+      "cause": null,
+      "steps": [
+       {
+        "tool": "read",
+        "result": "info",
+        "detail": "Read Flat 14, Chandrika Apartments, 9 Neem Lane, Navgaon Khurd from the page.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "find_proof",
+        "result": "agrees",
+        "detail": "The page text \"Premises Flat 14, Chandrika Apartments, 9 Neem Lane, Navgaon Khurd\" supports this. Its position is not known.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "second_reader",
+        "result": "cannot_tell",
+        "detail": "An outside reader found the same text on the page, but it is not certain that it belongs to this detail.",
+        "confirms": false,
+        "source": "document"
+       }
+      ],
+      "unclear": false,
+      "field_keys": [
+       "premises"
+      ]
+     },
+     {
+      "id": "f3",
+      "label": "Monthly rent in words",
+      "answer": "Rupees Sixteen Thousand Five Hundred only",
+      "status": "review",
+      "reason": "An outside reader also reads Rupees Sixteen Thousand Five Hundred only there. But it could not be read again on its own. So this was not independently checked.",
+      "impact": "normal",
+      "independently_checked": false,
+      "proof": [
+       {
+        "source": "document",
+        "text": "Monthly rent in words Rupees Sixteen Thousand Five Hundred only",
+        "box": [
+         0.454,
+         0.5279,
+         0.8339,
+         0.545
+        ]
+       }
+      ],
+      "conflict": null,
+      "suggestion": null,
+      "outcome": "unchecked",
+      "action": null,
+      "cause": null,
+      "steps": [
+       {
+        "tool": "read",
+        "result": "info",
+        "detail": "Read Rupees Sixteen Thousand Five Hundred only from the page.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "find_proof",
+        "result": "agrees",
+        "detail": "The page text \"Monthly rent in words Rupees Sixteen Thousand Five Hundred only\" supports this. An outside reader found its position.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "second_reader",
+        "result": "agrees",
+        "detail": "An outside reader also reads Rupees Sixteen Thousand Five Hundred only there.",
+        "confirms": true,
+        "source": "document"
+       },
+       {
+        "tool": "check_logic",
+        "result": "agrees",
+        "detail": "The words say the same amount as the figures Rs. 16,500/-.",
+        "confirms": false,
+        "source": "document"
+       }
+      ],
+      "unclear": false,
+      "field_keys": [
+       "monthly_rent_in_words"
+      ]
+     },
+     {
+      "id": "f4",
+      "label": "Value without a label 1",
+      "answer": "The Tenant shall pay the monthly rent in advance on or before the 5th day of every month by bank transfer.",
+      "status": "review",
+      "reason": "The label of this value is not certain, so it may belong to something else. So this was not independently checked.",
+      "impact": "normal",
+      "independently_checked": false,
+      "proof": [
+       {
+        "source": "document",
+        "text": "The Tenant shall pay the monthly rent in advance on or before the 5th day of every month by bank transfer.",
+        "box": null
+       }
+      ],
+      "conflict": null,
+      "suggestion": null,
+      "outcome": "unchecked",
+      "action": null,
+      "cause": null,
+      "steps": [
+       {
+        "tool": "read",
+        "result": "info",
+        "detail": "Read The Tenant shall pay the monthly rent in advance on or before the 5th day of every month by bank transfer. from the page.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "find_proof",
+        "result": "agrees",
+        "detail": "The page text \"The Tenant shall pay the monthly rent in advance on or before the 5th day of every month by bank transfer.\" supports this. Its position is not known.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "second_reader",
+        "result": "cannot_tell",
+        "detail": "An outside reader could not find the place of this detail.",
+        "confirms": false,
+        "source": "document"
+       }
+      ],
+      "unclear": false,
+      "field_keys": [
+       "value_without_a_label_1"
+      ]
+     },
+     {
+      "id": "f5",
+      "label": "Value without a label 2",
+      "answer": "Page 1 of 2",
+      "status": "review",
+      "reason": "The label of this value is not certain, so it may belong to something else. So this was not independently checked.",
+      "impact": "normal",
+      "independently_checked": false,
+      "proof": [
+       {
+        "source": "document",
+        "text": "Page 1 of 2",
+        "box": null
+       }
+      ],
+      "conflict": null,
+      "suggestion": null,
+      "outcome": "unchecked",
+      "action": null,
+      "cause": null,
+      "steps": [
+       {
+        "tool": "read",
+        "result": "info",
+        "detail": "Read Page 1 of 2 from the page.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "find_proof",
+        "result": "agrees",
+        "detail": "The page text \"Page 1 of 2\" supports this. Its position is not known.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "second_reader",
+        "result": "cannot_tell",
+        "detail": "An outside reader could not find the place of this detail.",
+        "confirms": false,
+        "source": "document"
+       }
+      ],
+      "unclear": false,
+      "field_keys": [
+       "value_without_a_label_2"
+      ]
+     },
+     {
+      "id": "f6",
+      "label": "Agreement number",
+      "answer": "RA-2027-0146",
+      "status": "accept",
+      "reason": "An outside reader also reads RA-2027-0146 there.",
+      "impact": "normal",
+      "independently_checked": true,
+      "proof": [
+       {
+        "source": "document",
+        "text": "Agreement number RA-2027-0146",
+        "box": [
+         0.4556,
+         0.1608,
+         0.5798,
+         0.175
+        ]
+       }
+      ],
+      "conflict": null,
+      "suggestion": null,
+      "outcome": "accepted",
+      "action": null,
+      "cause": null,
+      "steps": [
+       {
+        "tool": "read",
+        "result": "info",
+        "detail": "Read RA-2027-0146 from the page.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "find_proof",
+        "result": "agrees",
+        "detail": "The page text \"Agreement number RA-2027-0146\" supports this. An outside reader found its position.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "second_reader",
+        "result": "agrees",
+        "detail": "An outside reader also reads RA-2027-0146 there.",
+        "confirms": true,
+        "source": "document"
+       },
+       {
+        "tool": "zoom_in",
+        "result": "agrees",
+        "detail": "A close-up also says RA-2027-0146. It comes from the same source as the first reading, so it is not independent proof.",
+        "confirms": false,
+        "source": "document"
+       }
+      ],
+      "unclear": false,
+      "field_keys": [
+       "agreement_number"
+      ]
+     },
+     {
+      "id": "f7",
+      "label": "Date of agreement",
+      "answer": "12 January 2027",
+      "status": "accept",
+      "reason": "An outside reader also reads 12 January 2027 there.",
+      "impact": "normal",
+      "independently_checked": true,
+      "proof": [
+       {
+        "source": "document",
+        "text": "Date of agreement 12 January 2027",
+        "box": [
+         0.454,
+         0.1927,
+         0.5927,
+         0.2115
+        ]
+       }
+      ],
+      "conflict": null,
+      "suggestion": null,
+      "outcome": "accepted",
+      "action": null,
+      "cause": null,
+      "steps": [
+       {
+        "tool": "read",
+        "result": "info",
+        "detail": "Read 12 January 2027 from the page.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "find_proof",
+        "result": "agrees",
+        "detail": "The page text \"Date of agreement 12 January 2027\" supports this. An outside reader found its position.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "check_logic",
+        "result": "agrees",
+        "detail": "Date of agreement (12 January 2027) is not after Start date (1 February 2027).",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "check_logic",
+        "result": "agrees",
+        "detail": "12 January 2027 is a real date.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "second_reader",
+        "result": "agrees",
+        "detail": "An outside reader also reads 12 January 2027 there.",
+        "confirms": true,
+        "source": "document"
+       },
+       {
+        "tool": "zoom_in",
+        "result": "agrees",
+        "detail": "A close-up also says 12 January 2027. It comes from the same source as the first reading, so it is not independent proof.",
+        "confirms": false,
+        "source": "document"
+       }
+      ],
+      "unclear": false,
+      "field_keys": [
+       "date_of_agreement"
+      ]
+     },
+     {
+      "id": "f8",
+      "label": "Tenant",
+      "answer": "Mr. Nikhil Borwal",
+      "status": "accept",
+      "reason": "An outside reader also reads Mr. Nikhil Borwal there.",
+      "impact": "normal",
+      "independently_checked": true,
+      "proof": [
+       {
+        "source": "document",
+        "text": "Tenant Mr. Nikhil Borwal",
+        "box": [
+         0.4573,
+         0.2617,
+         0.6081,
+         0.2771
+        ]
+       }
+      ],
+      "conflict": null,
+      "suggestion": null,
+      "outcome": "accepted",
+      "action": null,
+      "cause": null,
+      "steps": [
+       {
+        "tool": "read",
+        "result": "info",
+        "detail": "Read Mr. Nikhil Borwal from the page.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "find_proof",
+        "result": "agrees",
+        "detail": "The page text \"Tenant Mr. Nikhil Borwal\" supports this. An outside reader found its position.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "second_reader",
+        "result": "agrees",
+        "detail": "An outside reader also reads Mr. Nikhil Borwal there.",
+        "confirms": true,
+        "source": "document"
+       },
+       {
+        "tool": "zoom_in",
+        "result": "agrees",
+        "detail": "Letter by letter, a close-up also says Mr. Nikhil Borwal. It comes from the same source as the first reading, so it is not independent proof.",
+        "confirms": false,
+        "source": "document"
+       }
+      ],
+      "unclear": false,
+      "field_keys": [
+       "tenant"
+      ]
+     },
+     {
+      "id": "f9",
+      "label": "Start date",
+      "answer": "1 February 2027",
+      "status": "accept",
+      "reason": "An outside reader also reads 1 February 2027 there.",
+      "impact": "normal",
+      "independently_checked": true,
+      "proof": [
+       {
+        "source": "document",
+        "text": "Start date 1 February 2027",
+        "box": [
+         0.454,
+         0.4247,
+         0.5927,
+         0.4436
+        ]
+       }
+      ],
+      "conflict": null,
+      "suggestion": null,
+      "outcome": "accepted",
+      "action": null,
+      "cause": null,
+      "steps": [
+       {
+        "tool": "read",
+        "result": "info",
+        "detail": "Read 1 February 2027 from the page.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "find_proof",
+        "result": "agrees",
+        "detail": "The page text \"Start date 1 February 2027\" supports this. An outside reader found its position.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "check_logic",
+        "result": "agrees",
+        "detail": "Start date (1 February 2027) is not after End date (31 December 2027).",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "check_logic",
+        "result": "agrees",
+        "detail": "Date of agreement (12 January 2027) is not after Start date (1 February 2027).",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "check_logic",
+        "result": "agrees",
+        "detail": "1 February 2027 is a real date.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "second_reader",
+        "result": "agrees",
+        "detail": "An outside reader also reads 1 February 2027 there.",
+        "confirms": true,
+        "source": "document"
+       },
+       {
+        "tool": "zoom_in",
+        "result": "agrees",
+        "detail": "A close-up also says 1 February 2027. It comes from the same source as the first reading, so it is not independent proof.",
+        "confirms": false,
+        "source": "document"
+       }
+      ],
+      "unclear": false,
+      "field_keys": [
+       "start_date"
+      ]
+     },
+     {
+      "id": "f10",
+      "label": "End date",
+      "answer": "31 December 2027",
+      "status": "accept",
+      "reason": "An outside reader also reads 31 December 2027 there.",
+      "impact": "normal",
+      "independently_checked": true,
+      "proof": [
+       {
+        "source": "document",
+        "text": "End date 31 December 2027",
+        "box": [
+         0.4516,
+         0.4607,
+         0.6121,
+         0.4761
+        ]
+       }
+      ],
+      "conflict": null,
+      "suggestion": null,
+      "outcome": "accepted",
+      "action": null,
+      "cause": null,
+      "steps": [
+       {
+        "tool": "read",
+        "result": "info",
+        "detail": "Read 31 December 2027 from the page.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "find_proof",
+        "result": "agrees",
+        "detail": "The page text \"End date 31 December 2027\" supports this. An outside reader found its position.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "check_logic",
+        "result": "agrees",
+        "detail": "Start date (1 February 2027) is not after End date (31 December 2027).",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "check_logic",
+        "result": "agrees",
+        "detail": "31 December 2027 is a real date.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "second_reader",
+        "result": "agrees",
+        "detail": "An outside reader also reads 31 December 2027 there.",
+        "confirms": true,
+        "source": "document"
+       },
+       {
+        "tool": "zoom_in",
+        "result": "agrees",
+        "detail": "A close-up also says 31 December 2027. It comes from the same source as the first reading, so it is not independent proof.",
+        "confirms": false,
+        "source": "document"
+       }
+      ],
+      "unclear": false,
+      "field_keys": [
+       "end_date"
+      ]
+     },
+     {
+      "id": "f11",
+      "label": "Monthly rent",
+      "answer": "Rs. 16,500/-",
+      "status": "accept",
+      "reason": "An outside reader also reads Rs. 16,500/- there.",
+      "impact": "normal",
+      "independently_checked": true,
+      "proof": [
+       {
+        "source": "document",
+        "text": "Monthly rent Rs. 16,500/-",
+        "box": [
+         0.4565,
+         0.4932,
+         0.5573,
+         0.5108
+        ]
+       }
+      ],
+      "conflict": null,
+      "suggestion": null,
+      "outcome": "accepted",
+      "action": null,
+      "cause": null,
+      "steps": [
+       {
+        "tool": "read",
+        "result": "info",
+        "detail": "Read Rs. 16,500/- from the page.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "find_proof",
+        "result": "agrees",
+        "detail": "The page text \"Monthly rent Rs. 16,500/-\" supports this. An outside reader found its position.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "second_reader",
+        "result": "agrees",
+        "detail": "An outside reader also reads Rs. 16,500/- there.",
+        "confirms": true,
+        "source": "document"
+       },
+       {
+        "tool": "zoom_in",
+        "result": "agrees",
+        "detail": "A close-up also says Rs. 16,500/-. It comes from the same source as the first reading, so it is not independent proof.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "check_logic",
+        "result": "agrees",
+        "detail": "The words say the same amount as the figures Rs. 16,500/-.",
+        "confirms": false,
+        "source": "document"
+       }
+      ],
+      "unclear": false,
+      "field_keys": [
+       "monthly_rent"
+      ]
+     },
+     {
+      "id": "f12",
+      "label": "Security deposit",
+      "answer": "Rs. 49,500/-",
+      "status": "accept",
+      "reason": "An outside reader also reads Rs. 49,500/- there.",
+      "impact": "normal",
+      "independently_checked": true,
+      "proof": [
+       {
+        "source": "document",
+        "text": "Security deposit Rs. 49,500/-",
+        "box": [
+         0.4532,
+         0.5616,
+         0.5589,
+         0.5787
+        ]
+       }
+      ],
+      "conflict": null,
+      "suggestion": null,
+      "outcome": "accepted",
+      "action": null,
+      "cause": null,
+      "steps": [
+       {
+        "tool": "read",
+        "result": "info",
+        "detail": "Read Rs. 49,500/- from the page.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "find_proof",
+        "result": "agrees",
+        "detail": "The page text \"Security deposit Rs. 49,500/-\" supports this. An outside reader found its position.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "second_reader",
+        "result": "agrees",
+        "detail": "An outside reader also reads Rs. 49,500/- there.",
+        "confirms": true,
+        "source": "document"
+       },
+       {
+        "tool": "zoom_in",
+        "result": "agrees",
+        "detail": "A close-up also says Rs. 49,500/-. It comes from the same source as the first reading, so it is not independent proof.",
+        "confirms": false,
+        "source": "document"
+       }
+      ],
+      "unclear": false,
+      "field_keys": [
+       "security_deposit"
+      ]
+     },
+     {
+      "id": "f13",
+      "label": "Monthly maintenance",
+      "answer": "Rs. 1,200/-",
+      "status": "accept",
+      "reason": "An outside reader also reads Rs. 1,200/- there.",
+      "impact": "normal",
+      "independently_checked": true,
+      "proof": [
+       {
+        "source": "document",
+        "text": "Monthly maintenance Rs. 1,200/-",
+        "box": [
+         0.4532,
+         0.5946,
+         0.546,
+         0.6123
+        ]
+       }
+      ],
+      "conflict": null,
+      "suggestion": null,
+      "outcome": "accepted",
+      "action": null,
+      "cause": null,
+      "steps": [
+       {
+        "tool": "read",
+        "result": "info",
+        "detail": "Read Rs. 1,200/- from the page.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "find_proof",
+        "result": "agrees",
+        "detail": "The page text \"Monthly maintenance Rs. 1,200/-\" supports this. An outside reader found its position.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "second_reader",
+        "result": "agrees",
+        "detail": "An outside reader also reads Rs. 1,200/- there.",
+        "confirms": true,
+        "source": "document"
+       },
+       {
+        "tool": "zoom_in",
+        "result": "agrees",
+        "detail": "A close-up also says 1,200/-. It comes from the same source as the first reading, so it is not independent proof.",
+        "confirms": false,
+        "source": "document"
+       }
+      ],
+      "unclear": false,
+      "field_keys": [
+       "monthly_maintenance"
+      ]
+     },
+     {
+      "id": "f14",
+      "label": "Notice period",
+      "answer": "30 days",
+      "status": "accept",
+      "reason": "An outside reader also reads 30 days there.",
+      "impact": "normal",
+      "independently_checked": true,
+      "proof": [
+       {
+        "source": "document",
+        "text": "Notice period 30 days",
+        "box": [
+         0.4516,
+         0.6266,
+         0.5185,
+         0.6488
+        ]
+       }
+      ],
+      "conflict": null,
+      "suggestion": null,
+      "outcome": "accepted",
+      "action": null,
+      "cause": null,
+      "steps": [
+       {
+        "tool": "read",
+        "result": "info",
+        "detail": "Read 30 days from the page.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "find_proof",
+        "result": "agrees",
+        "detail": "The page text \"Notice period 30 days\" supports this. An outside reader found its position.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "second_reader",
+        "result": "agrees",
+        "detail": "An outside reader also reads 30 days there.",
+        "confirms": true,
+        "source": "document"
+       },
+       {
+        "tool": "zoom_in",
+        "result": "agrees",
+        "detail": "A close-up also says 30 days. It comes from the same source as the first reading, so it is not independent proof.",
+        "confirms": false,
+        "source": "document"
+       }
+      ],
+      "unclear": false,
+      "field_keys": [
+       "notice_period"
+      ]
+     }
+    ],
+    "seconds": 55.87
+   },
+   "seconds": 55.9
+  },
+  "rent_correct.pdf, page 2": {
+   "answer": {
+    "id": "inv_89762427",
+    "reader": {
+     "name": "Patram 1.5",
+     "mode": "live"
+    },
+    "document": {
+     "name": "rent_correct.pdf, page 2",
+     "type": "Bill",
+     "summary": "",
+     "width": 1240,
+     "height": 1754,
+     "complete": true
+    },
+    "question": null,
+    "records_name": null,
+    "counts": {
+     "accept": 3,
+     "review": 11,
+     "abstain": 0
+    },
+    "findings": [
+     {
+      "id": "f1",
+      "label": "Value without a label 1",
+      "answer": "1.",
+      "status": "review",
+      "reason": "The label of this value is not certain, so it may belong to something else. So this was not independently checked.",
+      "impact": "normal",
+      "independently_checked": false,
+      "proof": [
+       {
+        "source": "document",
+        "text": "1.",
+        "box": null
+       }
+      ],
+      "conflict": null,
+      "suggestion": null,
+      "outcome": "unchecked",
+      "action": null,
+      "cause": null,
+      "steps": [
+       {
+        "tool": "read",
+        "result": "info",
+        "detail": "Read 1. from the page.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "find_proof",
+        "result": "agrees",
+        "detail": "The page text \"1.\" supports this. Its position is not known.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "second_reader",
+        "result": "cannot_tell",
+        "detail": "An outside reader could not find the place of this detail.",
+        "confirms": false,
+        "source": "document"
+       }
+      ],
+      "unclear": false,
+      "field_keys": [
+       "value_without_a_label_1"
+      ]
+     },
+     {
+      "id": "f2",
+      "label": "Value without a label 2",
+      "answer": "2.",
+      "status": "review",
+      "reason": "The label of this value is not certain, so it may belong to something else. So this was not independently checked.",
+      "impact": "normal",
+      "independently_checked": false,
+      "proof": [
+       {
+        "source": "document",
+        "text": "2.",
+        "box": null
+       }
+      ],
+      "conflict": null,
+      "suggestion": null,
+      "outcome": "unchecked",
+      "action": null,
+      "cause": null,
+      "steps": [
+       {
+        "tool": "read",
+        "result": "info",
+        "detail": "Read 2. from the page.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "find_proof",
+        "result": "agrees",
+        "detail": "The page text \"2.\" supports this. Its position is not known.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "second_reader",
+        "result": "cannot_tell",
+        "detail": "An outside reader could not find the place of this detail.",
+        "confirms": false,
+        "source": "document"
+       }
+      ],
+      "unclear": false,
+      "field_keys": [
+       "value_without_a_label_2"
+      ]
+     },
+     {
+      "id": "f3",
+      "label": "Value without a label 3",
+      "answer": "3.",
+      "status": "review",
+      "reason": "The label of this value is not certain, so it may belong to something else. So this was not independently checked.",
+      "impact": "normal",
+      "independently_checked": false,
+      "proof": [
+       {
+        "source": "document",
+        "text": "3.",
+        "box": null
+       }
+      ],
+      "conflict": null,
+      "suggestion": null,
+      "outcome": "unchecked",
+      "action": null,
+      "cause": null,
+      "steps": [
+       {
+        "tool": "read",
+        "result": "info",
+        "detail": "Read 3. from the page.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "find_proof",
+        "result": "agrees",
+        "detail": "The page text \"3.\" supports this. Its position is not known.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "second_reader",
+        "result": "cannot_tell",
+        "detail": "An outside reader could not find the place of this detail.",
+        "confirms": false,
+        "source": "document"
+       }
+      ],
+      "unclear": false,
+      "field_keys": [
+       "value_without_a_label_3"
+      ]
+     },
+     {
+      "id": "f4",
+      "label": "Value without a label 4",
+      "answer": "4.",
+      "status": "review",
+      "reason": "The label of this value is not certain, so it may belong to something else. So this was not independently checked.",
+      "impact": "normal",
+      "independently_checked": false,
+      "proof": [
+       {
+        "source": "document",
+        "text": "4.",
+        "box": null
+       }
+      ],
+      "conflict": null,
+      "suggestion": null,
+      "outcome": "unchecked",
+      "action": null,
+      "cause": null,
+      "steps": [
+       {
+        "tool": "read",
+        "result": "info",
+        "detail": "Read 4. from the page.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "find_proof",
+        "result": "agrees",
+        "detail": "The page text \"4.\" supports this. Its position is not known.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "second_reader",
+        "result": "cannot_tell",
+        "detail": "An outside reader could not find the place of this detail.",
+        "confirms": false,
+        "source": "document"
+       }
+      ],
+      "unclear": false,
+      "field_keys": [
+       "value_without_a_label_4"
+      ]
+     },
+     {
+      "id": "f5",
+      "label": "Notice period",
+      "answer": "30 days",
+      "status": "review",
+      "reason": "A close-up says 30 days'. It is not certain whether that means the same as 30 days. So this was not independently checked.",
+      "impact": "normal",
+      "independently_checked": false,
+      "proof": [
+       {
+        "source": "document",
+        "text": "Either party may end this agreement by giving 30 days' notice in writing to the other.",
+        "box": [
+         0.5371,
+         0.2628,
+         0.604,
+         0.2794
+        ]
+       }
+      ],
+      "conflict": null,
+      "suggestion": null,
+      "outcome": "unchecked",
+      "action": null,
+      "cause": null,
+      "steps": [
+       {
+        "tool": "read",
+        "result": "info",
+        "detail": "Read 30 days from the page.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "find_proof",
+        "result": "agrees",
+        "detail": "The page text \"Either party may end this agreement by giving 30 days' notice in writing to the other.\" supports this. An outside reader found its position.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "second_reader",
+        "result": "agrees",
+        "detail": "An outside reader also reads 30 days there.",
+        "confirms": true,
+        "source": "document"
+       },
+       {
+        "tool": "zoom_in",
+        "result": "cannot_tell",
+        "detail": "A close-up says 30 days'. It is not certain whether that means the same as 30 days.",
+        "confirms": false,
+        "source": "document"
+       }
+      ],
+      "unclear": false,
+      "field_keys": [
+       "notice_period"
+      ]
+     },
+     {
+      "id": "f6",
+      "label": "Value without a label 5",
+      "answer": "5.",
+      "status": "review",
+      "reason": "The label of this value is not certain, so it may belong to something else. So this was not independently checked.",
+      "impact": "normal",
+      "independently_checked": false,
+      "proof": [
+       {
+        "source": "document",
+        "text": "5.",
+        "box": null
+       }
+      ],
+      "conflict": null,
+      "suggestion": null,
+      "outcome": "unchecked",
+      "action": null,
+      "cause": null,
+      "steps": [
+       {
+        "tool": "read",
+        "result": "info",
+        "detail": "Read 5. from the page.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "find_proof",
+        "result": "agrees",
+        "detail": "The page text \"5.\" supports this. Its position is not known.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "second_reader",
+        "result": "cannot_tell",
+        "detail": "An outside reader could not find the place of this detail.",
+        "confirms": false,
+        "source": "document"
+       }
+      ],
+      "unclear": false,
+      "field_keys": [
+       "value_without_a_label_5"
+      ]
+     },
+     {
+      "id": "f7",
+      "label": "Total",
+      "answer": "67,200",
+      "status": "review",
+      "reason": "This sum was not used, because it is not certain that all of its parts were read. So this was not independently checked.",
+      "impact": "normal",
+      "independently_checked": false,
+      "proof": [
+       {
+        "source": "document",
+        "text": "Total 67,200",
+        "box": [
+         0.8234,
+         0.5251,
+         0.8798,
+         0.545
+        ]
+       }
+      ],
+      "conflict": null,
+      "suggestion": null,
+      "outcome": "unchecked",
+      "action": null,
+      "cause": null,
+      "steps": [
+       {
+        "tool": "read",
+        "result": "info",
+        "detail": "Read 67,200 from the page.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "find_proof",
+        "result": "agrees",
+        "detail": "The page text \"Total 67,200\" supports this. An outside reader found its position.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "check_logic",
+        "result": "cannot_tell",
+        "detail": "This sum was not used, because it is not certain that all of its parts were read.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "second_reader",
+        "result": "agrees",
+        "detail": "An outside reader also reads 67,200 there.",
+        "confirms": true,
+        "source": "document"
+       },
+       {
+        "tool": "zoom_in",
+        "result": "agrees",
+        "detail": "A close-up also says 67,200. It comes from the same source as the first reading, so it is not independent proof.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "check_logic",
+        "result": "agrees",
+        "detail": "The words say the same amount as the figures 67,200.",
+        "confirms": false,
+        "source": "document"
+       }
+      ],
+      "unclear": false,
+      "field_keys": [
+       "total"
+      ]
+     },
+     {
+      "id": "f8",
+      "label": "Total in words",
+      "answer": "Rupees Sixty Seven Thousand Two Hundred only",
+      "status": "review",
+      "reason": "An outside reader also reads Rupees Sixty Seven Thousand Two Hundred only there. But it could not be read again on its own. So this was not independently checked.",
+      "impact": "normal",
+      "independently_checked": false,
+      "proof": [
+       {
+        "source": "document",
+        "text": "Total in words Rupees Sixty Seven Thousand Two Hundred only",
+        "box": [
+         0.4532,
+         0.5781,
+         0.871,
+         0.5964
+        ]
+       }
+      ],
+      "conflict": null,
+      "suggestion": null,
+      "outcome": "unchecked",
+      "action": null,
+      "cause": null,
+      "steps": [
+       {
+        "tool": "read",
+        "result": "info",
+        "detail": "Read Rupees Sixty Seven Thousand Two Hundred only from the page.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "find_proof",
+        "result": "agrees",
+        "detail": "The page text \"Total in words Rupees Sixty Seven Thousand Two Hundred only\" supports this. An outside reader found its position.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "second_reader",
+        "result": "agrees",
+        "detail": "An outside reader also reads Rupees Sixty Seven Thousand Two Hundred only there.",
+        "confirms": true,
+        "source": "document"
+       },
+       {
+        "tool": "check_logic",
+        "result": "agrees",
+        "detail": "The words say the same amount as the figures 67,200.",
+        "confirms": false,
+        "source": "document"
+       }
+      ],
+      "unclear": false,
+      "field_keys": [
+       "total_in_words"
+      ]
+     },
+     {
+      "id": "f9",
+      "label": "Addressed to",
+      "answer": "Mrs. Sarla Vaidkar",
+      "status": "review",
+      "reason": "The label of this value is not certain, so it may belong to something else. So this was not independently checked.",
+      "impact": "normal",
+      "independently_checked": false,
+      "proof": [
+       {
+        "source": "document",
+        "text": "Mrs. Sarla Vaidkar",
+        "box": null
+       }
+      ],
+      "conflict": null,
+      "suggestion": null,
+      "outcome": "unchecked",
+      "action": null,
+      "cause": null,
+      "steps": [
+       {
+        "tool": "read",
+        "result": "info",
+        "detail": "Read Mrs. Sarla Vaidkar from the page.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "find_proof",
+        "result": "agrees",
+        "detail": "The page text \"Mrs. Sarla Vaidkar\" supports this. Its position is not known.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "compare",
+        "result": "cannot_tell",
+        "detail": "Addressed to (Mrs. Sarla Vaidkar) and Addressed to (Mr. Nikhil Borwal) do not match. But it is not certain that these belong together.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "second_reader",
+        "result": "cannot_tell",
+        "detail": "An outside reader found the same text on the page, but it is not certain that it belongs to this detail.",
+        "confirms": false,
+        "source": "document"
+       }
+      ],
+      "unclear": false,
+      "field_keys": [
+       "addressed_to"
+      ]
+     },
+     {
+      "id": "f10",
+      "label": "Addressed to",
+      "answer": "Mr. Nikhil Borwal",
+      "status": "review",
+      "reason": "The label of this value is not certain, so it may belong to something else. So this was not independently checked.",
+      "impact": "normal",
+      "independently_checked": false,
+      "proof": [
+       {
+        "source": "document",
+        "text": "Mr. Nikhil Borwal",
+        "box": null
+       }
+      ],
+      "conflict": null,
+      "suggestion": null,
+      "outcome": "unchecked",
+      "action": null,
+      "cause": null,
+      "steps": [
+       {
+        "tool": "read",
+        "result": "info",
+        "detail": "Read Mr. Nikhil Borwal from the page.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "find_proof",
+        "result": "agrees",
+        "detail": "The page text \"Mr. Nikhil Borwal\" supports this. Its position is not known.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "compare",
+        "result": "cannot_tell",
+        "detail": "Addressed to (Mrs. Sarla Vaidkar) and Addressed to (Mr. Nikhil Borwal) do not match. But it is not certain that these belong together.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "second_reader",
+        "result": "cannot_tell",
+        "detail": "An outside reader could not find the place of this detail.",
+        "confirms": false,
+        "source": "document"
+       }
+      ],
+      "unclear": false,
+      "field_keys": [
+       "addressed_to_2"
+      ]
+     },
+     {
+      "id": "f11",
+      "label": "Value without a label 6",
+      "answer": "Page 2 of 2",
+      "status": "review",
+      "reason": "The label of this value is not certain, so it may belong to something else. So this was not independently checked.",
+      "impact": "normal",
+      "independently_checked": false,
+      "proof": [
+       {
+        "source": "document",
+        "text": "Page 2 of 2",
+        "box": null
+       }
+      ],
+      "conflict": null,
+      "suggestion": null,
+      "outcome": "unchecked",
+      "action": null,
+      "cause": null,
+      "steps": [
+       {
+        "tool": "read",
+        "result": "info",
+        "detail": "Read Page 2 of 2 from the page.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "find_proof",
+        "result": "agrees",
+        "detail": "The page text \"Page 2 of 2\" supports this. Its position is not known.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "second_reader",
+        "result": "cannot_tell",
+        "detail": "An outside reader could not find the place of this detail.",
+        "confirms": false,
+        "source": "document"
+       }
+      ],
+      "unclear": false,
+      "field_keys": [
+       "value_without_a_label_6"
+      ]
+     },
+     {
+      "id": "f12",
+      "label": "Rent for February 2027",
+      "answer": "16,500",
+      "status": "accept",
+      "reason": "An outside reader also reads 16,500 there.",
+      "impact": "normal",
+      "independently_checked": true,
+      "proof": [
+       {
+        "source": "document",
+        "text": "Rent for February 2027 16,500",
+        "box": [
+         0.8234,
+         0.4236,
+         0.8798,
+         0.4436
+        ]
+       }
+      ],
+      "conflict": null,
+      "suggestion": null,
+      "outcome": "accepted",
+      "action": null,
+      "cause": null,
+      "steps": [
+       {
+        "tool": "read",
+        "result": "info",
+        "detail": "Read 16,500 from the page.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "find_proof",
+        "result": "agrees",
+        "detail": "The page text \"Rent for February 2027 16,500\" supports this. An outside reader found its position.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "check_logic",
+        "result": "cannot_tell",
+        "detail": "This sum was not used, because it is not certain that all of its parts were read.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "second_reader",
+        "result": "agrees",
+        "detail": "An outside reader also reads 16,500 there.",
+        "confirms": true,
+        "source": "document"
+       },
+       {
+        "tool": "zoom_in",
+        "result": "agrees",
+        "detail": "A close-up also says 16,500. It comes from the same source as the first reading, so it is not independent proof.",
+        "confirms": false,
+        "source": "document"
+       }
+      ],
+      "unclear": false,
+      "field_keys": [
+       "rent_for_february_2027"
+      ]
+     },
+     {
+      "id": "f13",
+      "label": "Security deposit",
+      "answer": "49,500",
+      "status": "accept",
+      "reason": "An outside reader also reads 49,500 there.",
+      "impact": "normal",
+      "independently_checked": true,
+      "proof": [
+       {
+        "source": "document",
+        "text": "Security deposit 49,500",
+        "box": [
+         0.8234,
+         0.4572,
+         0.8798,
+         0.4772
+        ]
+       }
+      ],
+      "conflict": null,
+      "suggestion": null,
+      "outcome": "accepted",
+      "action": null,
+      "cause": null,
+      "steps": [
+       {
+        "tool": "read",
+        "result": "info",
+        "detail": "Read 49,500 from the page.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "find_proof",
+        "result": "agrees",
+        "detail": "The page text \"Security deposit 49,500\" supports this. An outside reader found its position.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "check_logic",
+        "result": "cannot_tell",
+        "detail": "This sum was not used, because it is not certain that all of its parts were read.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "second_reader",
+        "result": "agrees",
+        "detail": "An outside reader also reads 49,500 there.",
+        "confirms": true,
+        "source": "document"
+       },
+       {
+        "tool": "zoom_in",
+        "result": "agrees",
+        "detail": "A close-up also says 49,500. It comes from the same source as the first reading, so it is not independent proof.",
+        "confirms": false,
+        "source": "document"
+       }
+      ],
+      "unclear": false,
+      "field_keys": [
+       "security_deposit"
+      ]
+     },
+     {
+      "id": "f14",
+      "label": "Maintenance for February 2027",
+      "answer": "1,200",
+      "status": "accept",
+      "reason": "An outside reader also reads 1,200 there.",
+      "impact": "normal",
+      "independently_checked": true,
+      "proof": [
+       {
+        "source": "document",
+        "text": "Maintenance for February 2027 1,200",
+        "box": [
+         0.8339,
+         0.4914,
+         0.8823,
+         0.512
+        ]
+       }
+      ],
+      "conflict": null,
+      "suggestion": null,
+      "outcome": "accepted",
+      "action": null,
+      "cause": null,
+      "steps": [
+       {
+        "tool": "read",
+        "result": "info",
+        "detail": "Read 1,200 from the page.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "find_proof",
+        "result": "agrees",
+        "detail": "The page text \"Maintenance for February 2027 1,200\" supports this. An outside reader found its position.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "check_logic",
+        "result": "cannot_tell",
+        "detail": "This sum was not used, because it is not certain that all of its parts were read.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "second_reader",
+        "result": "agrees",
+        "detail": "An outside reader also reads 1,200 there.",
+        "confirms": true,
+        "source": "document"
+       },
+       {
+        "tool": "zoom_in",
+        "result": "agrees",
+        "detail": "A close-up also says 1,200. It comes from the same source as the first reading, so it is not independent proof.",
+        "confirms": false,
+        "source": "document"
+       }
+      ],
+      "unclear": false,
+      "field_keys": [
+       "maintenance_for_february_2027"
+      ]
+     }
+    ],
+    "seconds": 43.55
+   },
+   "seconds": 43.6
+  },
+  "rent_two_mistakes.pdf, page 1": {
+   "answer": {
+    "id": "inv_cb8a2ac8",
+    "reader": {
+     "name": "Patram 1.5",
+     "mode": "live"
+    },
+    "document": {
+     "name": "rent_two_mistakes.pdf, page 1",
+     "type": "Agreement",
+     "summary": "",
+     "width": 1240,
+     "height": 1754,
+     "complete": true
+    },
+    "question": null,
+    "records_name": null,
+    "counts": {
+     "accept": 7,
+     "review": 7,
+     "abstain": 0
+    },
+    "findings": [
+     {
+      "id": "f1",
+      "label": "Start date",
+      "answer": "1 February 2027",
+      "status": "review",
+      "reason": "Start date (1 February 2027) comes after End date (31 December 2026). Close-ups read the same, so the paper appears to contradict itself.",
+      "impact": "high",
+      "independently_checked": true,
+      "proof": [
+       {
+        "source": "document",
+        "text": "Start date 1 February 2027",
+        "box": [
+         0.454,
+         0.4247,
+         0.5927,
+         0.4436
+        ]
+       }
+      ],
+      "conflict": {
+       "left_label": "Start date",
+       "left": "1 February 2027",
+       "right_label": "End date",
+       "right": "31 December 2026"
+      },
+      "suggestion": null,
+      "outcome": "problem",
+      "action": "Check Start date and End date, because 1 February 2027 should not come after 31 December 2026.",
+      "cause": "problem_1",
+      "steps": [
+       {
+        "tool": "read",
+        "result": "info",
+        "detail": "Read 1 February 2027 from the page.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "find_proof",
+        "result": "agrees",
+        "detail": "The page text \"Start date 1 February 2027\" supports this. An outside reader found its position.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "check_logic",
+        "result": "disagrees",
+        "detail": "Start date (1 February 2027) comes after End date (31 December 2026).",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "check_logic",
+        "result": "agrees",
+        "detail": "Date of agreement (12 January 2027) is not after Start date (1 February 2027).",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "check_logic",
+        "result": "agrees",
+        "detail": "1 February 2027 is a real date.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "second_reader",
+        "result": "agrees",
+        "detail": "An outside reader also reads 1 February 2027 there.",
+        "confirms": true,
+        "source": "document"
+       },
+       {
+        "tool": "zoom_in",
+        "result": "agrees",
+        "detail": "A close-up also says 1 February 2027. It comes from the same source as the first reading, so it is not independent proof.",
+        "confirms": false,
+        "source": "document"
+       }
+      ],
+      "unclear": false,
+      "field_keys": [
+       "start_date"
+      ]
+     },
+     {
+      "id": "f2",
+      "label": "End date",
+      "answer": "31 December 2026",
+      "status": "review",
+      "reason": "Start date (1 February 2027) comes after End date (31 December 2026). Close-ups read the same, so the paper appears to contradict itself.",
+      "impact": "high",
+      "independently_checked": true,
+      "proof": [
+       {
+        "source": "document",
+        "text": "End date 31 December 2026",
+        "box": [
+         0.4524,
+         0.4607,
+         0.6129,
+         0.4761
+        ]
+       }
+      ],
+      "conflict": {
+       "left_label": "Start date",
+       "left": "1 February 2027",
+       "right_label": "End date",
+       "right": "31 December 2026"
+      },
+      "suggestion": null,
+      "outcome": "problem",
+      "action": "Check Start date and End date, because 1 February 2027 should not come after 31 December 2026.",
+      "cause": "problem_1",
+      "steps": [
+       {
+        "tool": "read",
+        "result": "info",
+        "detail": "Read 31 December 2026 from the page.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "find_proof",
+        "result": "agrees",
+        "detail": "The page text \"End date 31 December 2026\" supports this. An outside reader found its position.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "check_logic",
+        "result": "disagrees",
+        "detail": "Start date (1 February 2027) comes after End date (31 December 2026).",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "check_logic",
+        "result": "agrees",
+        "detail": "31 December 2026 is a real date.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "second_reader",
+        "result": "agrees",
+        "detail": "An outside reader also reads 31 December 2026 there.",
+        "confirms": true,
+        "source": "document"
+       },
+       {
+        "tool": "zoom_in",
+        "result": "agrees",
+        "detail": "A close-up also says 31 December 2026. It comes from the same source as the first reading, so it is not independent proof.",
+        "confirms": false,
+        "source": "document"
+       }
+      ],
+      "unclear": false,
+      "field_keys": [
+       "end_date"
+      ]
+     },
+     {
+      "id": "f3",
+      "label": "Owner",
+      "answer": "Mrs. Sarla Vaidkar",
+      "status": "review",
+      "reason": "No problem was found, but this was not independently checked.",
+      "impact": "normal",
+      "independently_checked": false,
+      "proof": [
+       {
+        "source": "document",
+        "text": "Owner Mrs. Sarla Vaidkar",
+        "box": null
+       }
+      ],
+      "conflict": null,
+      "suggestion": null,
+      "outcome": "unchecked",
+      "action": null,
+      "cause": null,
+      "steps": [
+       {
+        "tool": "read",
+        "result": "info",
+        "detail": "Read Mrs. Sarla Vaidkar from the page.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "find_proof",
+        "result": "agrees",
+        "detail": "The page text \"Owner Mrs. Sarla Vaidkar\" supports this. Its position is not known.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "second_reader",
+        "result": "cannot_tell",
+        "detail": "An outside reader found the same text on the page, but it is not certain that it belongs to this detail.",
+        "confirms": false,
+        "source": "document"
+       }
+      ],
+      "unclear": false,
+      "field_keys": [
+       "owner"
+      ]
+     },
+     {
+      "id": "f4",
+      "label": "Premises",
+      "answer": "Flat 14, Chandrika Apartments, 9 Neem Lane, Navgaon Khurd",
+      "status": "review",
+      "reason": "No problem was found, but this was not independently checked.",
+      "impact": "normal",
+      "independently_checked": false,
+      "proof": [
+       {
+        "source": "document",
+        "text": "Premises Flat 14, Chandrika Apartments, 9 Neem Lane, Navgaon Khurd",
+        "box": null
+       }
+      ],
+      "conflict": null,
+      "suggestion": null,
+      "outcome": "unchecked",
+      "action": null,
+      "cause": null,
+      "steps": [
+       {
+        "tool": "read",
+        "result": "info",
+        "detail": "Read Flat 14, Chandrika Apartments, 9 Neem Lane, Navgaon Khurd from the page.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "find_proof",
+        "result": "agrees",
+        "detail": "The page text \"Premises Flat 14, Chandrika Apartments, 9 Neem Lane, Navgaon Khurd\" supports this. Its position is not known.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "second_reader",
+        "result": "cannot_tell",
+        "detail": "An outside reader found the same text on the page, but it is not certain that it belongs to this detail.",
+        "confirms": false,
+        "source": "document"
+       }
+      ],
+      "unclear": false,
+      "field_keys": [
+       "premises"
+      ]
+     },
+     {
+      "id": "f5",
+      "label": "Monthly rent in words",
+      "answer": "Rupees Sixteen Thousand Five Hundred only",
+      "status": "review",
+      "reason": "An outside reader also reads Rupees Sixteen Thousand Five Hundred only there. But it could not be read again on its own. So this was not independently checked.",
+      "impact": "normal",
+      "independently_checked": false,
+      "proof": [
+       {
+        "source": "document",
+        "text": "Monthly rent in words Rupees Sixteen Thousand Five Hundred only",
+        "box": [
+         0.454,
+         0.5279,
+         0.8339,
+         0.545
+        ]
+       }
+      ],
+      "conflict": null,
+      "suggestion": null,
+      "outcome": "unchecked",
+      "action": null,
+      "cause": null,
+      "steps": [
+       {
+        "tool": "read",
+        "result": "info",
+        "detail": "Read Rupees Sixteen Thousand Five Hundred only from the page.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "find_proof",
+        "result": "agrees",
+        "detail": "The page text \"Monthly rent in words Rupees Sixteen Thousand Five Hundred only\" supports this. An outside reader found its position.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "second_reader",
+        "result": "agrees",
+        "detail": "An outside reader also reads Rupees Sixteen Thousand Five Hundred only there.",
+        "confirms": true,
+        "source": "document"
+       },
+       {
+        "tool": "check_logic",
+        "result": "agrees",
+        "detail": "The words say the same amount as the figures Rs. 16,500/-.",
+        "confirms": false,
+        "source": "document"
+       }
+      ],
+      "unclear": false,
+      "field_keys": [
+       "monthly_rent_in_words"
+      ]
+     },
+     {
+      "id": "f6",
+      "label": "Value without a label 1",
+      "answer": "The Tenant shall pay the monthly rent in advance on or before the 5th day of every month by bank transfer.",
+      "status": "review",
+      "reason": "The label of this value is not certain, so it may belong to something else. So this was not independently checked.",
+      "impact": "normal",
+      "independently_checked": false,
+      "proof": [
+       {
+        "source": "document",
+        "text": "The Tenant shall pay the monthly rent in advance on or before the 5th day of every month by bank transfer.",
+        "box": null
+       }
+      ],
+      "conflict": null,
+      "suggestion": null,
+      "outcome": "unchecked",
+      "action": null,
+      "cause": null,
+      "steps": [
+       {
+        "tool": "read",
+        "result": "info",
+        "detail": "Read The Tenant shall pay the monthly rent in advance on or before the 5th day of every month by bank transfer. from the page.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "find_proof",
+        "result": "agrees",
+        "detail": "The page text \"The Tenant shall pay the monthly rent in advance on or before the 5th day of every month by bank transfer.\" supports this. Its position is not known.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "second_reader",
+        "result": "cannot_tell",
+        "detail": "An outside reader could not find the place of this detail.",
+        "confirms": false,
+        "source": "document"
+       }
+      ],
+      "unclear": false,
+      "field_keys": [
+       "value_without_a_label_1"
+      ]
+     },
+     {
+      "id": "f7",
+      "label": "Value without a label 2",
+      "answer": "Page 1 of 2",
+      "status": "review",
+      "reason": "The label of this value is not certain, so it may belong to something else. So this was not independently checked.",
+      "impact": "normal",
+      "independently_checked": false,
+      "proof": [
+       {
+        "source": "document",
+        "text": "Page 1 of 2",
+        "box": null
+       }
+      ],
+      "conflict": null,
+      "suggestion": null,
+      "outcome": "unchecked",
+      "action": null,
+      "cause": null,
+      "steps": [
+       {
+        "tool": "read",
+        "result": "info",
+        "detail": "Read Page 1 of 2 from the page.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "find_proof",
+        "result": "agrees",
+        "detail": "The page text \"Page 1 of 2\" supports this. Its position is not known.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "second_reader",
+        "result": "cannot_tell",
+        "detail": "An outside reader could not find the place of this detail.",
+        "confirms": false,
+        "source": "document"
+       }
+      ],
+      "unclear": false,
+      "field_keys": [
+       "value_without_a_label_2"
+      ]
+     },
+     {
+      "id": "f8",
+      "label": "Agreement number",
+      "answer": "RA-2027-0146",
+      "status": "accept",
+      "reason": "An outside reader also reads RA-2027-0146 there.",
+      "impact": "normal",
+      "independently_checked": true,
+      "proof": [
+       {
+        "source": "document",
+        "text": "Agreement number RA-2027-0146",
+        "box": [
+         0.4556,
+         0.1608,
+         0.5798,
+         0.175
+        ]
+       }
+      ],
+      "conflict": null,
+      "suggestion": null,
+      "outcome": "accepted",
+      "action": null,
+      "cause": null,
+      "steps": [
+       {
+        "tool": "read",
+        "result": "info",
+        "detail": "Read RA-2027-0146 from the page.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "find_proof",
+        "result": "agrees",
+        "detail": "The page text \"Agreement number RA-2027-0146\" supports this. An outside reader found its position.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "second_reader",
+        "result": "agrees",
+        "detail": "An outside reader also reads RA-2027-0146 there.",
+        "confirms": true,
+        "source": "document"
+       },
+       {
+        "tool": "zoom_in",
+        "result": "agrees",
+        "detail": "A close-up also says RA-2027-0146. It comes from the same source as the first reading, so it is not independent proof.",
+        "confirms": false,
+        "source": "document"
+       }
+      ],
+      "unclear": false,
+      "field_keys": [
+       "agreement_number"
+      ]
+     },
+     {
+      "id": "f9",
+      "label": "Date of agreement",
+      "answer": "12 January 2027",
+      "status": "accept",
+      "reason": "An outside reader also reads 12 January 2027 there.",
+      "impact": "normal",
+      "independently_checked": true,
+      "proof": [
+       {
+        "source": "document",
+        "text": "Date of agreement 12 January 2027",
+        "box": [
+         0.454,
+         0.1927,
+         0.5927,
+         0.2115
+        ]
+       }
+      ],
+      "conflict": null,
+      "suggestion": null,
+      "outcome": "accepted",
+      "action": null,
+      "cause": null,
+      "steps": [
+       {
+        "tool": "read",
+        "result": "info",
+        "detail": "Read 12 January 2027 from the page.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "find_proof",
+        "result": "agrees",
+        "detail": "The page text \"Date of agreement 12 January 2027\" supports this. An outside reader found its position.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "check_logic",
+        "result": "agrees",
+        "detail": "Date of agreement (12 January 2027) is not after Start date (1 February 2027).",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "check_logic",
+        "result": "agrees",
+        "detail": "12 January 2027 is a real date.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "second_reader",
+        "result": "agrees",
+        "detail": "An outside reader also reads 12 January 2027 there.",
+        "confirms": true,
+        "source": "document"
+       },
+       {
+        "tool": "zoom_in",
+        "result": "agrees",
+        "detail": "A close-up also says 12 January 2027. It comes from the same source as the first reading, so it is not independent proof.",
+        "confirms": false,
+        "source": "document"
+       }
+      ],
+      "unclear": false,
+      "field_keys": [
+       "date_of_agreement"
+      ]
+     },
+     {
+      "id": "f10",
+      "label": "Tenant",
+      "answer": "Mr. Nikhil Borwal",
+      "status": "accept",
+      "reason": "An outside reader also reads Mr. Nikhil Borwal there.",
+      "impact": "normal",
+      "independently_checked": true,
+      "proof": [
+       {
+        "source": "document",
+        "text": "Tenant Mr. Nikhil Borwal",
+        "box": [
+         0.4573,
+         0.2617,
+         0.6081,
+         0.2771
+        ]
+       }
+      ],
+      "conflict": null,
+      "suggestion": null,
+      "outcome": "accepted",
+      "action": null,
+      "cause": null,
+      "steps": [
+       {
+        "tool": "read",
+        "result": "info",
+        "detail": "Read Mr. Nikhil Borwal from the page.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "find_proof",
+        "result": "agrees",
+        "detail": "The page text \"Tenant Mr. Nikhil Borwal\" supports this. An outside reader found its position.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "second_reader",
+        "result": "agrees",
+        "detail": "An outside reader also reads Mr. Nikhil Borwal there.",
+        "confirms": true,
+        "source": "document"
+       },
+       {
+        "tool": "zoom_in",
+        "result": "agrees",
+        "detail": "Letter by letter, a close-up also says Mr. Nikhil Borwal. It comes from the same source as the first reading, so it is not independent proof.",
+        "confirms": false,
+        "source": "document"
+       }
+      ],
+      "unclear": false,
+      "field_keys": [
+       "tenant"
+      ]
+     },
+     {
+      "id": "f11",
+      "label": "Monthly rent",
+      "answer": "Rs. 16,500/-",
+      "status": "accept",
+      "reason": "An outside reader also reads Rs. 16,500/- there.",
+      "impact": "normal",
+      "independently_checked": true,
+      "proof": [
+       {
+        "source": "document",
+        "text": "Monthly rent Rs. 16,500/-",
+        "box": [
+         0.4524,
+         0.4932,
+         0.5581,
+         0.5108
+        ]
+       }
+      ],
+      "conflict": null,
+      "suggestion": null,
+      "outcome": "accepted",
+      "action": null,
+      "cause": null,
+      "steps": [
+       {
+        "tool": "read",
+        "result": "info",
+        "detail": "Read Rs. 16,500/- from the page.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "find_proof",
+        "result": "agrees",
+        "detail": "The page text \"Monthly rent Rs. 16,500/-\" supports this. An outside reader found its position.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "second_reader",
+        "result": "agrees",
+        "detail": "An outside reader also reads Rs. 16,500/- there.",
+        "confirms": true,
+        "source": "document"
+       },
+       {
+        "tool": "zoom_in",
+        "result": "agrees",
+        "detail": "A close-up also says 16,500/-. It comes from the same source as the first reading, so it is not independent proof.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "check_logic",
+        "result": "agrees",
+        "detail": "The words say the same amount as the figures Rs. 16,500/-.",
+        "confirms": false,
+        "source": "document"
+       }
+      ],
+      "unclear": false,
+      "field_keys": [
+       "monthly_rent"
+      ]
+     },
+     {
+      "id": "f12",
+      "label": "Security deposit",
+      "answer": "Rs. 49,500/-",
+      "status": "accept",
+      "reason": "An outside reader also reads Rs. 49,500/- there.",
+      "impact": "normal",
+      "independently_checked": true,
+      "proof": [
+       {
+        "source": "document",
+        "text": "Security deposit Rs. 49,500/-",
+        "box": [
+         0.4532,
+         0.5616,
+         0.5589,
+         0.5787
+        ]
+       }
+      ],
+      "conflict": null,
+      "suggestion": null,
+      "outcome": "accepted",
+      "action": null,
+      "cause": null,
+      "steps": [
+       {
+        "tool": "read",
+        "result": "info",
+        "detail": "Read Rs. 49,500/- from the page.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "find_proof",
+        "result": "agrees",
+        "detail": "The page text \"Security deposit Rs. 49,500/-\" supports this. An outside reader found its position.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "second_reader",
+        "result": "agrees",
+        "detail": "An outside reader also reads Rs. 49,500/- there.",
+        "confirms": true,
+        "source": "document"
+       },
+       {
+        "tool": "zoom_in",
+        "result": "agrees",
+        "detail": "A close-up also says Rs. 49,500/-. It comes from the same source as the first reading, so it is not independent proof.",
+        "confirms": false,
+        "source": "document"
+       }
+      ],
+      "unclear": false,
+      "field_keys": [
+       "security_deposit"
+      ]
+     },
+     {
+      "id": "f13",
+      "label": "Monthly maintenance",
+      "answer": "Rs. 1,200/-",
+      "status": "accept",
+      "reason": "An outside reader also reads Rs. 1,200/- there.",
+      "impact": "normal",
+      "independently_checked": true,
+      "proof": [
+       {
+        "source": "document",
+        "text": "Monthly maintenance Rs. 1,200/-",
+        "box": [
+         0.4532,
+         0.5946,
+         0.546,
+         0.6123
+        ]
+       }
+      ],
+      "conflict": null,
+      "suggestion": null,
+      "outcome": "accepted",
+      "action": null,
+      "cause": null,
+      "steps": [
+       {
+        "tool": "read",
+        "result": "info",
+        "detail": "Read Rs. 1,200/- from the page.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "find_proof",
+        "result": "agrees",
+        "detail": "The page text \"Monthly maintenance Rs. 1,200/-\" supports this. An outside reader found its position.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "second_reader",
+        "result": "agrees",
+        "detail": "An outside reader also reads Rs. 1,200/- there.",
+        "confirms": true,
+        "source": "document"
+       },
+       {
+        "tool": "zoom_in",
+        "result": "agrees",
+        "detail": "A close-up also says 1,200/-. It comes from the same source as the first reading, so it is not independent proof.",
+        "confirms": false,
+        "source": "document"
+       }
+      ],
+      "unclear": false,
+      "field_keys": [
+       "monthly_maintenance"
+      ]
+     },
+     {
+      "id": "f14",
+      "label": "Notice period",
+      "answer": "30 days",
+      "status": "accept",
+      "reason": "An outside reader also reads 30 days there.",
+      "impact": "normal",
+      "independently_checked": true,
+      "proof": [
+       {
+        "source": "document",
+        "text": "Notice period 30 days",
+        "box": [
+         0.4516,
+         0.6266,
+         0.5185,
+         0.6488
+        ]
+       }
+      ],
+      "conflict": null,
+      "suggestion": null,
+      "outcome": "accepted",
+      "action": null,
+      "cause": null,
+      "steps": [
+       {
+        "tool": "read",
+        "result": "info",
+        "detail": "Read 30 days from the page.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "find_proof",
+        "result": "agrees",
+        "detail": "The page text \"Notice period 30 days\" supports this. An outside reader found its position.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "second_reader",
+        "result": "agrees",
+        "detail": "An outside reader also reads 30 days there.",
+        "confirms": true,
+        "source": "document"
+       },
+       {
+        "tool": "zoom_in",
+        "result": "agrees",
+        "detail": "A close-up also says 30 days. It comes from the same source as the first reading, so it is not independent proof.",
+        "confirms": false,
+        "source": "document"
+       }
+      ],
+      "unclear": false,
+      "field_keys": [
+       "notice_period"
+      ]
+     }
+    ],
+    "seconds": 43.24
+   },
+   "seconds": 43.3
+  },
+  "rent_two_mistakes.pdf, page 2": {
+   "answer": {
+    "id": "inv_7e96ed76",
+    "reader": {
+     "name": "Patram 1.5",
+     "mode": "live"
+    },
+    "document": {
+     "name": "rent_two_mistakes.pdf, page 2",
+     "type": "Bill",
+     "summary": "",
+     "width": 1240,
+     "height": 1754,
+     "complete": true
+    },
+    "question": null,
+    "records_name": null,
+    "counts": {
+     "accept": 3,
+     "review": 11,
+     "abstain": 0
+    },
+    "findings": [
+     {
+      "id": "f1",
+      "label": "Total",
+      "answer": "67,200",
+      "status": "review",
+      "reason": "The figures say 67,200, but the words say Rupees Seventy Six Thousand Two Hundred only, which is 76200.",
+      "impact": "normal",
+      "independently_checked": true,
+      "proof": [
+       {
+        "source": "document",
+        "text": "Total 67,200",
+        "box": [
+         0.8234,
+         0.5251,
+         0.8798,
+         0.545
+        ]
+       }
+      ],
+      "conflict": {
+       "left_label": "Total",
+       "left": "67,200",
+       "right_label": "In words",
+       "right": "Rupees Seventy Six Thousand Two Hundred only"
+      },
+      "suggestion": null,
+      "outcome": "problem",
+      "action": "Check Total and Total in words on the paper. The figures say 67,200, but the words say Rupees Seventy Six Thousand Two Hundred only, which is 76200.",
+      "cause": "problem_1",
+      "steps": [
+       {
+        "tool": "read",
+        "result": "info",
+        "detail": "Read 67,200 from the page.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "find_proof",
+        "result": "agrees",
+        "detail": "The page text \"Total 67,200\" supports this. An outside reader found its position.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "check_logic",
+        "result": "cannot_tell",
+        "detail": "This sum was not used, because it is not certain that all of its parts were read.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "second_reader",
+        "result": "agrees",
+        "detail": "An outside reader also reads 67,200 there.",
+        "confirms": true,
+        "source": "document"
+       },
+       {
+        "tool": "zoom_in",
+        "result": "agrees",
+        "detail": "A close-up also says 67,200. It comes from the same source as the first reading, so it is not independent proof.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "check_logic",
+        "result": "disagrees",
+        "detail": "The figures say 67,200, but the words say Rupees Seventy Six Thousand Two Hundred only, which is 76200.",
+        "confirms": false,
+        "source": "document"
+       }
+      ],
+      "unclear": false,
+      "field_keys": [
+       "total"
+      ]
+     },
+     {
+      "id": "f2",
+      "label": "Total in words",
+      "answer": "Rupees Seventy Six Thousand Two Hundred only",
+      "status": "review",
+      "reason": "The figures say 67,200, but the words say Rupees Seventy Six Thousand Two Hundred only, which is 76200.",
+      "impact": "normal",
+      "independently_checked": true,
+      "proof": [
+       {
+        "source": "document",
+        "text": "Total in words Rupees Seventy Six Thousand Two Hundred only",
+        "box": [
+         0.4532,
+         0.5781,
+         0.871,
+         0.5964
+        ]
+       }
+      ],
+      "conflict": {
+       "left_label": "Total",
+       "left": "67,200",
+       "right_label": "In words",
+       "right": "Rupees Seventy Six Thousand Two Hundred only"
+      },
+      "suggestion": null,
+      "outcome": "problem",
+      "action": "Check Total and Total in words on the paper. The figures say 67,200, but the words say Rupees Seventy Six Thousand Two Hundred only, which is 76200.",
+      "cause": "problem_1",
+      "steps": [
+       {
+        "tool": "read",
+        "result": "info",
+        "detail": "Read Rupees Seventy Six Thousand Two Hundred only from the page.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "find_proof",
+        "result": "agrees",
+        "detail": "The page text \"Total in words Rupees Seventy Six Thousand Two Hundred only\" supports this. An outside reader found its position.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "second_reader",
+        "result": "agrees",
+        "detail": "An outside reader also reads Rupees Seventy Six Thousand Two Hundred only there.",
+        "confirms": true,
+        "source": "document"
+       },
+       {
+        "tool": "check_logic",
+        "result": "disagrees",
+        "detail": "The figures say 67,200, but the words say Rupees Seventy Six Thousand Two Hundred only, which is 76200.",
+        "confirms": false,
+        "source": "document"
+       }
+      ],
+      "unclear": false,
+      "field_keys": [
+       "total_in_words"
+      ]
+     },
+     {
+      "id": "f3",
+      "label": "Value without a label 1",
+      "answer": "1.",
+      "status": "review",
+      "reason": "The label of this value is not certain, so it may belong to something else. So this was not independently checked.",
+      "impact": "normal",
+      "independently_checked": false,
+      "proof": [
+       {
+        "source": "document",
+        "text": "1.",
+        "box": null
+       }
+      ],
+      "conflict": null,
+      "suggestion": null,
+      "outcome": "unchecked",
+      "action": null,
+      "cause": null,
+      "steps": [
+       {
+        "tool": "read",
+        "result": "info",
+        "detail": "Read 1. from the page.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "find_proof",
+        "result": "agrees",
+        "detail": "The page text \"1.\" supports this. Its position is not known.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "second_reader",
+        "result": "cannot_tell",
+        "detail": "An outside reader could not find the place of this detail.",
+        "confirms": false,
+        "source": "document"
+       }
+      ],
+      "unclear": false,
+      "field_keys": [
+       "value_without_a_label_1"
+      ]
+     },
+     {
+      "id": "f4",
+      "label": "Value without a label 2",
+      "answer": "2.",
+      "status": "review",
+      "reason": "The label of this value is not certain, so it may belong to something else. So this was not independently checked.",
+      "impact": "normal",
+      "independently_checked": false,
+      "proof": [
+       {
+        "source": "document",
+        "text": "2.",
+        "box": null
+       }
+      ],
+      "conflict": null,
+      "suggestion": null,
+      "outcome": "unchecked",
+      "action": null,
+      "cause": null,
+      "steps": [
+       {
+        "tool": "read",
+        "result": "info",
+        "detail": "Read 2. from the page.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "find_proof",
+        "result": "agrees",
+        "detail": "The page text \"2.\" supports this. Its position is not known.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "second_reader",
+        "result": "cannot_tell",
+        "detail": "An outside reader could not find the place of this detail.",
+        "confirms": false,
+        "source": "document"
+       }
+      ],
+      "unclear": false,
+      "field_keys": [
+       "value_without_a_label_2"
+      ]
+     },
+     {
+      "id": "f5",
+      "label": "Value without a label 3",
+      "answer": "3.",
+      "status": "review",
+      "reason": "The label of this value is not certain, so it may belong to something else. So this was not independently checked.",
+      "impact": "normal",
+      "independently_checked": false,
+      "proof": [
+       {
+        "source": "document",
+        "text": "3.",
+        "box": null
+       }
+      ],
+      "conflict": null,
+      "suggestion": null,
+      "outcome": "unchecked",
+      "action": null,
+      "cause": null,
+      "steps": [
+       {
+        "tool": "read",
+        "result": "info",
+        "detail": "Read 3. from the page.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "find_proof",
+        "result": "agrees",
+        "detail": "The page text \"3.\" supports this. Its position is not known.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "second_reader",
+        "result": "cannot_tell",
+        "detail": "An outside reader could not find the place of this detail.",
+        "confirms": false,
+        "source": "document"
+       }
+      ],
+      "unclear": false,
+      "field_keys": [
+       "value_without_a_label_3"
+      ]
+     },
+     {
+      "id": "f6",
+      "label": "Value without a label 4",
+      "answer": "4.",
+      "status": "review",
+      "reason": "The label of this value is not certain, so it may belong to something else. So this was not independently checked.",
+      "impact": "normal",
+      "independently_checked": false,
+      "proof": [
+       {
+        "source": "document",
+        "text": "4.",
+        "box": null
+       }
+      ],
+      "conflict": null,
+      "suggestion": null,
+      "outcome": "unchecked",
+      "action": null,
+      "cause": null,
+      "steps": [
+       {
+        "tool": "read",
+        "result": "info",
+        "detail": "Read 4. from the page.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "find_proof",
+        "result": "agrees",
+        "detail": "The page text \"4.\" supports this. Its position is not known.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "second_reader",
+        "result": "cannot_tell",
+        "detail": "An outside reader could not find the place of this detail.",
+        "confirms": false,
+        "source": "document"
+       }
+      ],
+      "unclear": false,
+      "field_keys": [
+       "value_without_a_label_4"
+      ]
+     },
+     {
+      "id": "f7",
+      "label": "Notice period",
+      "answer": "30 days",
+      "status": "review",
+      "reason": "A close-up says 30 days'. It is not certain whether that means the same as 30 days. So this was not independently checked.",
+      "impact": "normal",
+      "independently_checked": false,
+      "proof": [
+       {
+        "source": "document",
+        "text": "Either party may end this agreement by giving 30 days' notice in writing to the other.",
+        "box": [
+         0.5371,
+         0.2628,
+         0.604,
+         0.2794
+        ]
+       }
+      ],
+      "conflict": null,
+      "suggestion": null,
+      "outcome": "unchecked",
+      "action": null,
+      "cause": null,
+      "steps": [
+       {
+        "tool": "read",
+        "result": "info",
+        "detail": "Read 30 days from the page.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "find_proof",
+        "result": "agrees",
+        "detail": "The page text \"Either party may end this agreement by giving 30 days' notice in writing to the other.\" supports this. An outside reader found its position.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "second_reader",
+        "result": "agrees",
+        "detail": "An outside reader also reads 30 days there.",
+        "confirms": true,
+        "source": "document"
+       },
+       {
+        "tool": "zoom_in",
+        "result": "cannot_tell",
+        "detail": "A close-up says 30 days'. It is not certain whether that means the same as 30 days.",
+        "confirms": false,
+        "source": "document"
+       }
+      ],
+      "unclear": false,
+      "field_keys": [
+       "notice_period"
+      ]
+     },
+     {
+      "id": "f8",
+      "label": "Value without a label 5",
+      "answer": "5.",
+      "status": "review",
+      "reason": "The label of this value is not certain, so it may belong to something else. So this was not independently checked.",
+      "impact": "normal",
+      "independently_checked": false,
+      "proof": [
+       {
+        "source": "document",
+        "text": "5.",
+        "box": null
+       }
+      ],
+      "conflict": null,
+      "suggestion": null,
+      "outcome": "unchecked",
+      "action": null,
+      "cause": null,
+      "steps": [
+       {
+        "tool": "read",
+        "result": "info",
+        "detail": "Read 5. from the page.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "find_proof",
+        "result": "agrees",
+        "detail": "The page text \"5.\" supports this. Its position is not known.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "second_reader",
+        "result": "cannot_tell",
+        "detail": "An outside reader could not find the place of this detail.",
+        "confirms": false,
+        "source": "document"
+       }
+      ],
+      "unclear": false,
+      "field_keys": [
+       "value_without_a_label_5"
+      ]
+     },
+     {
+      "id": "f9",
+      "label": "Addressed to",
+      "answer": "Mrs. Sarla Vaidkar",
+      "status": "review",
+      "reason": "The label of this value is not certain, so it may belong to something else. So this was not independently checked.",
+      "impact": "normal",
+      "independently_checked": false,
+      "proof": [
+       {
+        "source": "document",
+        "text": "Mrs. Sarla Vaidkar",
+        "box": null
+       }
+      ],
+      "conflict": null,
+      "suggestion": null,
+      "outcome": "unchecked",
+      "action": null,
+      "cause": null,
+      "steps": [
+       {
+        "tool": "read",
+        "result": "info",
+        "detail": "Read Mrs. Sarla Vaidkar from the page.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "find_proof",
+        "result": "agrees",
+        "detail": "The page text \"Mrs. Sarla Vaidkar\" supports this. Its position is not known.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "compare",
+        "result": "cannot_tell",
+        "detail": "Addressed to (Mrs. Sarla Vaidkar) and Addressed to (Mr. Nikhil Borwal) do not match. But it is not certain that these belong together.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "second_reader",
+        "result": "cannot_tell",
+        "detail": "An outside reader found the same text on the page, but it is not certain that it belongs to this detail.",
+        "confirms": false,
+        "source": "document"
+       }
+      ],
+      "unclear": false,
+      "field_keys": [
+       "addressed_to"
+      ]
+     },
+     {
+      "id": "f10",
+      "label": "Addressed to",
+      "answer": "Mr. Nikhil Borwal",
+      "status": "review",
+      "reason": "The label of this value is not certain, so it may belong to something else. So this was not independently checked.",
+      "impact": "normal",
+      "independently_checked": false,
+      "proof": [
+       {
+        "source": "document",
+        "text": "Mr. Nikhil Borwal",
+        "box": null
+       }
+      ],
+      "conflict": null,
+      "suggestion": null,
+      "outcome": "unchecked",
+      "action": null,
+      "cause": null,
+      "steps": [
+       {
+        "tool": "read",
+        "result": "info",
+        "detail": "Read Mr. Nikhil Borwal from the page.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "find_proof",
+        "result": "agrees",
+        "detail": "The page text \"Mr. Nikhil Borwal\" supports this. Its position is not known.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "compare",
+        "result": "cannot_tell",
+        "detail": "Addressed to (Mrs. Sarla Vaidkar) and Addressed to (Mr. Nikhil Borwal) do not match. But it is not certain that these belong together.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "second_reader",
+        "result": "cannot_tell",
+        "detail": "An outside reader could not find the place of this detail.",
+        "confirms": false,
+        "source": "document"
+       }
+      ],
+      "unclear": false,
+      "field_keys": [
+       "addressed_to_2"
+      ]
+     },
+     {
+      "id": "f11",
+      "label": "Value without a label 6",
+      "answer": "Page 2 of 2",
+      "status": "review",
+      "reason": "The label of this value is not certain, so it may belong to something else. So this was not independently checked.",
+      "impact": "normal",
+      "independently_checked": false,
+      "proof": [
+       {
+        "source": "document",
+        "text": "Page 2 of 2",
+        "box": null
+       }
+      ],
+      "conflict": null,
+      "suggestion": null,
+      "outcome": "unchecked",
+      "action": null,
+      "cause": null,
+      "steps": [
+       {
+        "tool": "read",
+        "result": "info",
+        "detail": "Read Page 2 of 2 from the page.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "find_proof",
+        "result": "agrees",
+        "detail": "The page text \"Page 2 of 2\" supports this. Its position is not known.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "second_reader",
+        "result": "cannot_tell",
+        "detail": "An outside reader could not find the place of this detail.",
+        "confirms": false,
+        "source": "document"
+       }
+      ],
+      "unclear": false,
+      "field_keys": [
+       "value_without_a_label_6"
+      ]
+     },
+     {
+      "id": "f12",
+      "label": "Rent for February 2027",
+      "answer": "16,500",
+      "status": "accept",
+      "reason": "An outside reader also reads 16,500 there.",
+      "impact": "normal",
+      "independently_checked": true,
+      "proof": [
+       {
+        "source": "document",
+        "text": "Rent for February 2027 16,500",
+        "box": [
+         0.8234,
+         0.4236,
+         0.8798,
+         0.4436
+        ]
+       }
+      ],
+      "conflict": null,
+      "suggestion": null,
+      "outcome": "accepted",
+      "action": null,
+      "cause": null,
+      "steps": [
+       {
+        "tool": "read",
+        "result": "info",
+        "detail": "Read 16,500 from the page.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "find_proof",
+        "result": "agrees",
+        "detail": "The page text \"Rent for February 2027 16,500\" supports this. An outside reader found its position.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "check_logic",
+        "result": "cannot_tell",
+        "detail": "This sum was not used, because it is not certain that all of its parts were read.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "second_reader",
+        "result": "agrees",
+        "detail": "An outside reader also reads 16,500 there.",
+        "confirms": true,
+        "source": "document"
+       },
+       {
+        "tool": "zoom_in",
+        "result": "agrees",
+        "detail": "A close-up also says 16,500. It comes from the same source as the first reading, so it is not independent proof.",
+        "confirms": false,
+        "source": "document"
+       }
+      ],
+      "unclear": false,
+      "field_keys": [
+       "rent_for_february_2027"
+      ]
+     },
+     {
+      "id": "f13",
+      "label": "Security deposit",
+      "answer": "49,500",
+      "status": "accept",
+      "reason": "An outside reader also reads 49,500 there.",
+      "impact": "normal",
+      "independently_checked": true,
+      "proof": [
+       {
+        "source": "document",
+        "text": "Security deposit 49,500",
+        "box": [
+         0.8234,
+         0.4572,
+         0.8798,
+         0.4772
+        ]
+       }
+      ],
+      "conflict": null,
+      "suggestion": null,
+      "outcome": "accepted",
+      "action": null,
+      "cause": null,
+      "steps": [
+       {
+        "tool": "read",
+        "result": "info",
+        "detail": "Read 49,500 from the page.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "find_proof",
+        "result": "agrees",
+        "detail": "The page text \"Security deposit 49,500\" supports this. An outside reader found its position.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "check_logic",
+        "result": "cannot_tell",
+        "detail": "This sum was not used, because it is not certain that all of its parts were read.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "second_reader",
+        "result": "agrees",
+        "detail": "An outside reader also reads 49,500 there.",
+        "confirms": true,
+        "source": "document"
+       },
+       {
+        "tool": "zoom_in",
+        "result": "agrees",
+        "detail": "A close-up also says 49,500. It comes from the same source as the first reading, so it is not independent proof.",
+        "confirms": false,
+        "source": "document"
+       }
+      ],
+      "unclear": false,
+      "field_keys": [
+       "security_deposit"
+      ]
+     },
+     {
+      "id": "f14",
+      "label": "Maintenance for February 2027",
+      "answer": "1,200",
+      "status": "accept",
+      "reason": "An outside reader also reads 1,200 there.",
+      "impact": "normal",
+      "independently_checked": true,
+      "proof": [
+       {
+        "source": "document",
+        "text": "Maintenance for February 2027 1,200",
+        "box": [
+         0.8339,
+         0.4914,
+         0.8823,
+         0.512
+        ]
+       }
+      ],
+      "conflict": null,
+      "suggestion": null,
+      "outcome": "accepted",
+      "action": null,
+      "cause": null,
+      "steps": [
+       {
+        "tool": "read",
+        "result": "info",
+        "detail": "Read 1,200 from the page.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "find_proof",
+        "result": "agrees",
+        "detail": "The page text \"Maintenance for February 2027 1,200\" supports this. An outside reader found its position.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "check_logic",
+        "result": "cannot_tell",
+        "detail": "This sum was not used, because it is not certain that all of its parts were read.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "second_reader",
+        "result": "agrees",
+        "detail": "An outside reader also reads 1,200 there.",
+        "confirms": true,
+        "source": "document"
+       },
+       {
+        "tool": "zoom_in",
+        "result": "agrees",
+        "detail": "A close-up also says 1,200. It comes from the same source as the first reading, so it is not independent proof.",
+        "confirms": false,
+        "source": "document"
+       }
+      ],
+      "unclear": false,
+      "field_keys": [
+       "maintenance_for_february_2027"
+      ]
+     }
+    ],
+    "seconds": 34.51
+   },
+   "seconds": 34.5
+  },
+  "rent_photo.jpg": {
+   "answer": {
+    "id": "inv_e2c26357",
+    "reader": {
+     "name": "Patram 1.5",
+     "mode": "live"
+    },
+    "document": {
+     "name": "rent_photo.jpg",
+     "type": "Agreement",
+     "summary": "",
+     "width": 1460,
+     "height": 1994,
+     "complete": true
+    },
+    "question": null,
+    "records_name": null,
+    "counts": {
+     "accept": 10,
+     "review": 4,
+     "abstain": 0
+    },
+    "findings": [
+     {
+      "id": "f1",
+      "label": "Premises",
+      "answer": "Flat 14, Chandrika Apartments, 9 Neem Lane, Navaon Khurd",
+      "status": "review",
+      "reason": "No problem was found, but this was not independently checked.",
+      "impact": "normal",
+      "independently_checked": false,
+      "proof": [
+       {
+        "source": "document",
+        "text": "Premises Flat 14, Chandrika Apartments, 9 Neem Lane, Navaon Khurd",
+        "box": null
+       }
+      ],
+      "conflict": null,
+      "suggestion": null,
+      "outcome": "unchecked",
+      "action": null,
+      "cause": null,
+      "steps": [
+       {
+        "tool": "read",
+        "result": "info",
+        "detail": "Read Flat 14, Chandrika Apartments, 9 Neem Lane, Navaon Khurd from the page.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "find_proof",
+        "result": "agrees",
+        "detail": "The page text \"Premises Flat 14, Chandrika Apartments, 9 Neem Lane, Navaon Khurd\" supports this. Its position is not known.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "second_reader",
+        "result": "cannot_tell",
+        "detail": "An outside reader could not find the place of this detail.",
+        "confirms": false,
+        "source": "document"
+       }
+      ],
+      "unclear": false,
+      "field_keys": [
+       "premises"
+      ]
+     },
+     {
+      "id": "f2",
+      "label": "Monthly rent in words",
+      "answer": "Rupees Sixteen Thousand Five Hundred only",
+      "status": "review",
+      "reason": "An outside reader also reads Rupees Sixteen Thousand Five Hundred only there. But it could not be read again on its own. So this was not independently checked.",
+      "impact": "normal",
+      "independently_checked": false,
+      "proof": [
+       {
+        "source": "document",
+        "text": "Monthly rent in words Rupees Sixteen Thousand Five Hundred only",
+        "box": [
+         0.4582,
+         0.5206,
+         0.7836,
+         0.5491
+        ]
+       }
+      ],
+      "conflict": null,
+      "suggestion": null,
+      "outcome": "unchecked",
+      "action": null,
+      "cause": null,
+      "steps": [
+       {
+        "tool": "read",
+        "result": "info",
+        "detail": "Read Rupees Sixteen Thousand Five Hundred only from the page.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "find_proof",
+        "result": "agrees",
+        "detail": "The page text \"Monthly rent in words Rupees Sixteen Thousand Five Hundred only\" supports this. An outside reader found its position.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "second_reader",
+        "result": "agrees",
+        "detail": "An outside reader also reads Rupees Sixteen Thousand Five Hundred only there.",
+        "confirms": true,
+        "source": "document"
+       },
+       {
+        "tool": "check_logic",
+        "result": "agrees",
+        "detail": "The words say the same amount as the figures Rs. 16,500/-.",
+        "confirms": false,
+        "source": "document"
+       }
+      ],
+      "unclear": false,
+      "field_keys": [
+       "monthly_rent_in_words"
+      ]
+     },
+     {
+      "id": "f3",
+      "label": "Value without a label 1",
+      "answer": "The Tenant shall pay the monthly rent in advance on or before the 5th day of every month by bank transfer.",
+      "status": "review",
+      "reason": "The label of this value is not certain, so it may belong to something else. So this was not independently checked.",
+      "impact": "normal",
+      "independently_checked": false,
+      "proof": [
+       {
+        "source": "document",
+        "text": "The Tenant shall pay the monthly rent in advance on or before the 5th day of every month by bank transfer.",
+        "box": null
+       }
+      ],
+      "conflict": null,
+      "suggestion": null,
+      "outcome": "unchecked",
+      "action": null,
+      "cause": null,
+      "steps": [
+       {
+        "tool": "read",
+        "result": "info",
+        "detail": "Read The Tenant shall pay the monthly rent in advance on or before the 5th day of every month by bank transfer. from the page.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "find_proof",
+        "result": "agrees",
+        "detail": "The page text \"The Tenant shall pay the monthly rent in advance on or before the 5th day of every month by bank transfer.\" supports this. Its position is not known.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "second_reader",
+        "result": "cannot_tell",
+        "detail": "An outside reader could not find the place of this detail.",
+        "confirms": false,
+        "source": "document"
+       }
+      ],
+      "unclear": false,
+      "field_keys": [
+       "value_without_a_label_1"
+      ]
+     },
+     {
+      "id": "f4",
+      "label": "Value without a label 2",
+      "answer": "Page 1 of 2",
+      "status": "review",
+      "reason": "The label of this value is not certain, so it may belong to something else. So this was not independently checked.",
+      "impact": "normal",
+      "independently_checked": false,
+      "proof": [
+       {
+        "source": "document",
+        "text": "Page 1 of 2",
+        "box": null
+       }
+      ],
+      "conflict": null,
+      "suggestion": null,
+      "outcome": "unchecked",
+      "action": null,
+      "cause": null,
+      "steps": [
+       {
+        "tool": "read",
+        "result": "info",
+        "detail": "Read Page 1 of 2 from the page.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "find_proof",
+        "result": "agrees",
+        "detail": "The page text \"Page 1 of 2\" supports this. Its position is not known.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "second_reader",
+        "result": "cannot_tell",
+        "detail": "An outside reader could not find the place of this detail.",
+        "confirms": false,
+        "source": "document"
+       }
+      ],
+      "unclear": false,
+      "field_keys": [
+       "value_without_a_label_2"
+      ]
+     },
+     {
+      "id": "f5",
+      "label": "Agreement number",
+      "answer": "RA-2027-0146",
+      "status": "accept",
+      "reason": "An outside reader also reads RA-2027-0146 there.",
+      "impact": "normal",
+      "independently_checked": true,
+      "proof": [
+       {
+        "source": "document",
+        "text": "Agreement number RA-2027-0146",
+        "box": [
+         0.4747,
+         0.1976,
+         0.5849,
+         0.2182
+        ]
+       }
+      ],
+      "conflict": null,
+      "suggestion": null,
+      "outcome": "accepted",
+      "action": null,
+      "cause": null,
+      "steps": [
+       {
+        "tool": "read",
+        "result": "info",
+        "detail": "Read RA-2027-0146 from the page.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "find_proof",
+        "result": "agrees",
+        "detail": "The page text \"Agreement number RA-2027-0146\" supports this. An outside reader found its position.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "second_reader",
+        "result": "agrees",
+        "detail": "An outside reader also reads RA-2027-0146 there.",
+        "confirms": true,
+        "source": "document"
+       },
+       {
+        "tool": "zoom_in",
+        "result": "agrees",
+        "detail": "A close-up reads the same, but Patram marked it partly unclear. The text reader confirms it.",
+        "confirms": false,
+        "source": "document"
+       }
+      ],
+      "unclear": false,
+      "field_keys": [
+       "agreement_number"
+      ]
+     },
+     {
+      "id": "f6",
+      "label": "Date of agreement",
+      "answer": "12 January 2027",
+      "status": "accept",
+      "reason": "An outside reader also reads 12 January 2027 there.",
+      "impact": "normal",
+      "independently_checked": true,
+      "proof": [
+       {
+        "source": "document",
+        "text": "Date of agreement 12 January 2027",
+        "box": [
+         0.4747,
+         0.2267,
+         0.5932,
+         0.2487
+        ]
+       }
+      ],
+      "conflict": null,
+      "suggestion": null,
+      "outcome": "accepted",
+      "action": null,
+      "cause": null,
+      "steps": [
+       {
+        "tool": "read",
+        "result": "info",
+        "detail": "Read 12 January 2027 from the page.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "find_proof",
+        "result": "agrees",
+        "detail": "The page text \"Date of agreement 12 January 2027\" supports this. An outside reader found its position.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "check_logic",
+        "result": "agrees",
+        "detail": "Date of agreement (12 January 2027) is not after Start date (1 February 2027).",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "check_logic",
+        "result": "agrees",
+        "detail": "12 January 2027 is a real date.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "second_reader",
+        "result": "agrees",
+        "detail": "An outside reader also reads 12 January 2027 there.",
+        "confirms": true,
+        "source": "document"
+       },
+       {
+        "tool": "zoom_in",
+        "result": "agrees",
+        "detail": "A close-up also says 12 January 2027. It comes from the same source as the first reading, so it is not independent proof.",
+        "confirms": false,
+        "source": "document"
+       }
+      ],
+      "unclear": false,
+      "field_keys": [
+       "date_of_agreement"
+      ]
+     },
+     {
+      "id": "f7",
+      "label": "Owner",
+      "answer": "Mrs. Sarla Vaidkar",
+      "status": "accept",
+      "reason": "An outside reader also reads Mrs. Sarla Vaidkar there.",
+      "impact": "normal",
+      "independently_checked": true,
+      "proof": [
+       {
+        "source": "document",
+        "text": "Owner Mrs. Sarla Vaidkar",
+        "box": [
+         0.476,
+         0.2573,
+         0.6089,
+         0.2778
+        ]
+       }
+      ],
+      "conflict": null,
+      "suggestion": null,
+      "outcome": "accepted",
+      "action": null,
+      "cause": null,
+      "steps": [
+       {
+        "tool": "read",
+        "result": "info",
+        "detail": "Read Mrs. Sarla Vaidkar from the page.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "find_proof",
+        "result": "agrees",
+        "detail": "The page text \"Owner Mrs. Sarla Vaidkar\" supports this. An outside reader found its position.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "second_reader",
+        "result": "agrees",
+        "detail": "An outside reader also reads Mrs. Sarla Vaidkar there.",
+        "confirms": true,
+        "source": "document"
+       },
+       {
+        "tool": "zoom_in",
+        "result": "agrees",
+        "detail": "Letter by letter, a close-up also says Mrs. Sarla Vaidkar. It comes from the same source as the first reading, so it is not independent proof.",
+        "confirms": false,
+        "source": "document"
+       }
+      ],
+      "unclear": false,
+      "field_keys": [
+       "owner"
+      ]
+     },
+     {
+      "id": "f8",
+      "label": "Tenant",
+      "answer": "Mr. Nikhil Borwal",
+      "status": "accept",
+      "reason": "An outside reader also reads Mr. Nikhil Borwal there.",
+      "impact": "normal",
+      "independently_checked": true,
+      "proof": [
+       {
+        "source": "document",
+        "text": "Tenant Mr. Nikhil Borwal",
+        "box": [
+         0.4753,
+         0.2869,
+         0.6041,
+         0.3069
+        ]
+       }
+      ],
+      "conflict": null,
+      "suggestion": null,
+      "outcome": "accepted",
+      "action": null,
+      "cause": null,
+      "steps": [
+       {
+        "tool": "read",
+        "result": "info",
+        "detail": "Read Mr. Nikhil Borwal from the page.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "find_proof",
+        "result": "agrees",
+        "detail": "The page text \"Tenant Mr. Nikhil Borwal\" supports this. An outside reader found its position.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "second_reader",
+        "result": "agrees",
+        "detail": "An outside reader also reads Mr. Nikhil Borwal there.",
+        "confirms": true,
+        "source": "document"
+       },
+       {
+        "tool": "zoom_in",
+        "result": "agrees",
+        "detail": "Letter by letter, a close-up also says Mr. Nikhil Borwal. It comes from the same source as the first reading, so it is not independent proof.",
+        "confirms": false,
+        "source": "document"
+       }
+      ],
+      "unclear": false,
+      "field_keys": [
+       "tenant"
+      ]
+     },
+     {
+      "id": "f9",
+      "label": "Start date",
+      "answer": "1 February 2027",
+      "status": "accept",
+      "reason": "An outside reader also reads 1 February 2027 there.",
+      "impact": "normal",
+      "independently_checked": true,
+      "proof": [
+       {
+        "source": "document",
+        "text": "Start date 1 February 2027",
+        "box": [
+         0.4637,
+         0.4308,
+         0.5822,
+         0.4524
+        ]
+       }
+      ],
+      "conflict": null,
+      "suggestion": null,
+      "outcome": "accepted",
+      "action": null,
+      "cause": null,
+      "steps": [
+       {
+        "tool": "read",
+        "result": "info",
+        "detail": "Read 1 February 2027 from the page.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "find_proof",
+        "result": "agrees",
+        "detail": "The page text \"Start date 1 February 2027\" supports this. An outside reader found its position.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "check_logic",
+        "result": "agrees",
+        "detail": "Start date (1 February 2027) is not after End date (31 December 2027).",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "check_logic",
+        "result": "agrees",
+        "detail": "Date of agreement (12 January 2027) is not after Start date (1 February 2027).",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "check_logic",
+        "result": "agrees",
+        "detail": "1 February 2027 is a real date.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "second_reader",
+        "result": "agrees",
+        "detail": "An outside reader also reads 1 February 2027 there.",
+        "confirms": true,
+        "source": "document"
+       },
+       {
+        "tool": "zoom_in",
+        "result": "agrees",
+        "detail": "A close-up also says 1 February 2027. It comes from the same source as the first reading, so it is not independent proof.",
+        "confirms": false,
+        "source": "document"
+       }
+      ],
+      "unclear": false,
+      "field_keys": [
+       "start_date"
+      ]
+     },
+     {
+      "id": "f10",
+      "label": "End date",
+      "answer": "31 December 2027",
+      "status": "accept",
+      "reason": "An outside reader also reads 31 December 2027 there.",
+      "impact": "normal",
+      "independently_checked": true,
+      "proof": [
+       {
+        "source": "document",
+        "text": "End date 31 December 2027",
+        "box": [
+         0.4596,
+         0.4619,
+         0.5979,
+         0.4819
+        ]
+       }
+      ],
+      "conflict": null,
+      "suggestion": null,
+      "outcome": "accepted",
+      "action": null,
+      "cause": null,
+      "steps": [
+       {
+        "tool": "read",
+        "result": "info",
+        "detail": "Read 31 December 2027 from the page.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "find_proof",
+        "result": "agrees",
+        "detail": "The page text \"End date 31 December 2027\" supports this. An outside reader found its position.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "check_logic",
+        "result": "agrees",
+        "detail": "Start date (1 February 2027) is not after End date (31 December 2027).",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "check_logic",
+        "result": "agrees",
+        "detail": "31 December 2027 is a real date.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "second_reader",
+        "result": "agrees",
+        "detail": "An outside reader also reads 31 December 2027 there.",
+        "confirms": true,
+        "source": "document"
+       },
+       {
+        "tool": "zoom_in",
+        "result": "agrees",
+        "detail": "A close-up also says 31 December 2027. It comes from the same source as the first reading, so it is not independent proof.",
+        "confirms": false,
+        "source": "document"
+       }
+      ],
+      "unclear": false,
+      "field_keys": [
+       "end_date"
+      ]
+     },
+     {
+      "id": "f11",
+      "label": "Monthly rent",
+      "answer": "Rs. 16,500/-",
+      "status": "accept",
+      "reason": "An outside reader also reads Rs. 16,500/- there.",
+      "impact": "normal",
+      "independently_checked": true,
+      "proof": [
+       {
+        "source": "document",
+        "text": "Monthly rent Rs. 16,500/-",
+        "box": [
+         0.463,
+         0.4915,
+         0.5486,
+         0.51
+        ]
+       }
+      ],
+      "conflict": null,
+      "suggestion": null,
+      "outcome": "accepted",
+      "action": null,
+      "cause": null,
+      "steps": [
+       {
+        "tool": "read",
+        "result": "info",
+        "detail": "Read Rs. 16,500/- from the page.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "find_proof",
+        "result": "agrees",
+        "detail": "The page text \"Monthly rent Rs. 16,500/-\" supports this. An outside reader found its position.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "second_reader",
+        "result": "agrees",
+        "detail": "An outside reader also reads Rs. 16,500/- there.",
+        "confirms": true,
+        "source": "document"
+       },
+       {
+        "tool": "zoom_in",
+        "result": "agrees",
+        "detail": "A close-up also says Rs. 16,500/-. It comes from the same source as the first reading, so it is not independent proof.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "check_logic",
+        "result": "agrees",
+        "detail": "The words say the same amount as the figures Rs. 16,500/-.",
+        "confirms": false,
+        "source": "document"
+       }
+      ],
+      "unclear": false,
+      "field_keys": [
+       "monthly_rent"
+      ]
+     },
+     {
+      "id": "f12",
+      "label": "Security deposit",
+      "answer": "Rs. 49,500/-",
+      "status": "accept",
+      "reason": "An outside reader also reads Rs. 49,500/- there.",
+      "impact": "normal",
+      "independently_checked": true,
+      "proof": [
+       {
+        "source": "document",
+        "text": "Security deposit Rs. 49,500/-",
+        "box": [
+         0.4562,
+         0.5502,
+         0.5486,
+         0.5712
+        ]
+       }
+      ],
+      "conflict": null,
+      "suggestion": null,
+      "outcome": "accepted",
+      "action": null,
+      "cause": null,
+      "steps": [
+       {
+        "tool": "read",
+        "result": "info",
+        "detail": "Read Rs. 49,500/- from the page.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "find_proof",
+        "result": "agrees",
+        "detail": "The page text \"Security deposit Rs. 49,500/-\" supports this. An outside reader found its position.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "second_reader",
+        "result": "agrees",
+        "detail": "An outside reader also reads Rs. 49,500/- there.",
+        "confirms": true,
+        "source": "document"
+       },
+       {
+        "tool": "zoom_in",
+        "result": "agrees",
+        "detail": "A close-up also says Rs. 49,500/-. It comes from the same source as the first reading, so it is not independent proof.",
+        "confirms": false,
+        "source": "document"
+       }
+      ],
+      "unclear": false,
+      "field_keys": [
+       "security_deposit"
+      ]
+     },
+     {
+      "id": "f13",
+      "label": "Monthly maintenance",
+      "answer": "Rs. 1,200/-",
+      "status": "accept",
+      "reason": "An outside reader also reads Rs. 1,200/- there.",
+      "impact": "normal",
+      "independently_checked": true,
+      "proof": [
+       {
+        "source": "document",
+        "text": "Monthly maintenance Rs. 1,200/-",
+        "box": [
+         0.4548,
+         0.5797,
+         0.537,
+         0.5998
+        ]
+       }
+      ],
+      "conflict": null,
+      "suggestion": null,
+      "outcome": "accepted",
+      "action": null,
+      "cause": null,
+      "steps": [
+       {
+        "tool": "read",
+        "result": "info",
+        "detail": "Read Rs. 1,200/- from the page.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "find_proof",
+        "result": "agrees",
+        "detail": "The page text \"Monthly maintenance Rs. 1,200/-\" supports this. An outside reader found its position.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "second_reader",
+        "result": "agrees",
+        "detail": "An outside reader also reads Rs. 1,200/- there.",
+        "confirms": true,
+        "source": "document"
+       },
+       {
+        "tool": "zoom_in",
+        "result": "agrees",
+        "detail": "A close-up also says 1,200/-. It comes from the same source as the first reading, so it is not independent proof.",
+        "confirms": false,
+        "source": "document"
+       }
+      ],
+      "unclear": false,
+      "field_keys": [
+       "monthly_maintenance"
+      ]
+     },
+     {
+      "id": "f14",
+      "label": "Notice period",
+      "answer": "30 days",
+      "status": "accept",
+      "reason": "An outside reader also reads 30 days there.",
+      "impact": "normal",
+      "independently_checked": true,
+      "proof": [
+       {
+        "source": "document",
+        "text": "Notice period 30 days",
+        "box": [
+         0.4521,
+         0.6083,
+         0.5123,
+         0.6324
+        ]
+       }
+      ],
+      "conflict": null,
+      "suggestion": null,
+      "outcome": "accepted",
+      "action": null,
+      "cause": null,
+      "steps": [
+       {
+        "tool": "read",
+        "result": "info",
+        "detail": "Read 30 days from the page.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "find_proof",
+        "result": "agrees",
+        "detail": "The page text \"Notice period 30 days\" supports this. An outside reader found its position.",
+        "confirms": false,
+        "source": "document"
+       },
+       {
+        "tool": "second_reader",
+        "result": "agrees",
+        "detail": "An outside reader also reads 30 days there.",
+        "confirms": true,
+        "source": "document"
+       },
+       {
+        "tool": "zoom_in",
+        "result": "agrees",
+        "detail": "A close-up also says 30 days. It comes from the same source as the first reading, so it is not independent proof.",
+        "confirms": false,
+        "source": "document"
+       }
+      ],
+      "unclear": false,
+      "field_keys": [
+       "notice_period"
+      ]
+     }
+    ],
+    "seconds": 64.7
+   },
+   "seconds": 64.7
+  }
+ }
+}

@@ -1,0 +1,369 @@
+{
+ "what": "Done by hand on December 23, 2026, after the final results were known. It changes no score. The scores in results/ stay as the frozen scoring gave them.",
+ "kinds": {
+  "right_copy": "The value is printed on the page and means what the label says. Our answer list only uses another name for it.",
+  "heading": "Two column headings of a table, taken for a detail. Nothing was misread.",
+  "wrong": "A real error."
+ },
+ "accepted_not_clearly_right": {
+  "final": [
+   {
+    "page": "final-007",
+    "label": "Head",
+    "read": "Added",
+    "kind": "heading"
+   },
+   {
+    "page": "final-017",
+    "label": "Subject",
+    "read": "Theory",
+    "kind": "heading"
+   },
+   {
+    "page": "final-030",
+    "label": "Reach the office by",
+    "read": "25/06/2022",
+    "kind": "right_copy"
+   },
+   {
+    "page": "final-030",
+    "label": "Late will be charged",
+    "read": "650.00",
+    "kind": "right_copy"
+   },
+   {
+    "page": "final-031",
+    "label": "Head",
+    "read": "Added",
+    "kind": "heading"
+   },
+   {
+    "page": "final-038",
+    "label": "Entry",
+    "read": "Detail",
+    "kind": "heading"
+   },
+   {
+    "page": "final-046",
+    "label": "When",
+    "read": "Monday 2022-09-05",
+    "kind": "right_copy"
+   },
+   {
+    "page": "final-046",
+    "label": "Starts",
+    "read": "4:00 pm",
+    "kind": "right_copy"
+   },
+   {
+    "page": "final-046",
+    "label": "Where",
+    "read": "Museum annexe",
+    "kind": "right_copy"
+   },
+   {
+    "page": "final-046",
+    "label": "Pay the",
+    "read": "2,900.00",
+    "kind": "right_copy"
+   },
+   {
+    "page": "final-051",
+    "label": "Head",
+    "read": "Added",
+    "kind": "heading"
+   },
+   {
+    "page": "final-052",
+    "label": "When",
+    "read": "Wednesday 2022-04-06",
+    "kind": "right_copy"
+   },
+   {
+    "page": "final-052",
+    "label": "Starts",
+    "read": "4:00 pm",
+    "kind": "right_copy"
+   },
+   {
+    "page": "final-052",
+    "label": "Where",
+    "read": "Town Library, first floor",
+    "kind": "right_copy"
+   },
+   {
+    "page": "final-052",
+    "label": "Pay the",
+    "read": "1,600.00",
+    "kind": "right_copy"
+   },
+   {
+    "page": "final-053",
+    "label": "When",
+    "read": "Thursday 09/05/24",
+    "kind": "right_copy"
+   },
+   {
+    "page": "final-053",
+    "label": "Starts",
+    "read": "4:00 pm",
+    "kind": "right_copy"
+   },
+   {
+    "page": "final-053",
+    "label": "Where",
+    "read": "Museum annexe",
+    "kind": "right_copy"
+   },
+   {
+    "page": "final-053",
+    "label": "Pay the",
+    "read": "2,350.00",
+    "kind": "right_copy"
+   },
+   {
+    "page": "final-061",
+    "label": "Reach the office by",
+    "read": "19th February, 2024",
+    "kind": "right_copy"
+   },
+   {
+    "page": "final-061",
+    "label": "Late will be charged",
+    "read": "550.00",
+    "kind": "right_copy"
+   },
+   {
+    "page": "final-073",
+    "label": "Reach the office by",
+    "read": "29/10/2025",
+    "kind": "right_copy"
+   },
+   {
+    "page": "final-073",
+    "label": "Event date",
+    "read": "05/11/2025",
+    "kind": "right_copy"
+   },
+   {
+    "page": "final-082",
+    "label": "When",
+    "read": "Monday 06/04/2026",
+    "kind": "right_copy"
+   },
+   {
+    "page": "final-082",
+    "label": "Starts",
+    "read": "11 am",
+    "kind": "right_copy"
+   },
+   {
+    "page": "final-082",
+    "label": "Where",
+    "read": "Market Yard, Gate 2",
+    "kind": "right_copy"
+   },
+   {
+    "page": "final-082",
+    "label": "Pay the",
+    "read": "1,500/-",
+    "kind": "right_copy"
+   },
+   {
+    "page": "final-084",
+    "label": "Late will be charged",
+    "read": "100.00",
+    "kind": "right_copy"
+   },
+   {
+    "page": "final-084",
+    "label": "Event date",
+    "read": "19-03-2023",
+    "kind": "right_copy"
+   },
+   {
+    "page": "final-092",
+    "label": "Head",
+    "read": "Added",
+    "kind": "heading"
+   },
+   {
+    "page": "final-093",
+    "label": "Reach the office by",
+    "read": "28.10.2025",
+    "kind": "right_copy"
+   },
+   {
+    "page": "final-093",
+    "label": "Late will be charged",
+    "read": "Rs. 400",
+    "kind": "right_copy"
+   }
+  ],
+  "cord_final": [
+   {
+    "page": "receipt_047",
+    "label": "Total quantity",
+    "read": "3",
+    "kind": "right_copy"
+   },
+   {
+    "page": "receipt_049",
+    "label": "TOTAL QTY",
+    "read": "2",
+    "kind": "right_copy"
+   },
+   {
+    "page": "receipt_073",
+    "label": "Total Item",
+    "read": "2",
+    "kind": "right_copy"
+   },
+   {
+    "page": "receipt_086",
+    "label": "TOTAL QTY",
+    "read": "2",
+    "kind": "right_copy"
+   },
+   {
+    "page": "receipt_090",
+    "label": "Total Item",
+    "read": "1",
+    "kind": "right_copy"
+   },
+   {
+    "page": "receipt_095",
+    "label": "TUNAI",
+    "read": "201",
+    "kind": "wrong"
+   }
+  ]
+ },
+ "missed_with_a_check": {
+  "final": [
+   {
+    "page": "final-010",
+    "type": "total_wrong",
+    "outcome": "sent_to_a_person"
+   },
+   {
+    "page": "final-011",
+    "type": "total_wrong",
+    "outcome": "sent_to_a_person"
+   },
+   {
+    "page": "final-013",
+    "type": "names_differ",
+    "outcome": "passed"
+   },
+   {
+    "page": "final-017",
+    "type": "typed_mark_differs",
+    "outcome": "sent_to_a_person"
+   },
+   {
+    "page": "final-020",
+    "type": "reversed_dates",
+    "outcome": "sent_to_a_person"
+   },
+   {
+    "page": "final-023",
+    "type": "names_differ",
+    "outcome": "sent_to_a_person"
+   },
+   {
+    "page": "final-033",
+    "type": "change_wrong",
+    "outcome": "sent_to_a_person"
+   },
+   {
+    "page": "final-038",
+    "type": "age_impossible",
+    "outcome": "sent_to_a_person"
+   },
+   {
+    "page": "final-038",
+    "type": "names_differ",
+    "outcome": "sent_to_a_person"
+   },
+   {
+    "page": "final-043",
+    "type": "total_wrong",
+    "outcome": "sent_to_a_person"
+   },
+   {
+    "page": "final-065",
+    "type": "names_differ",
+    "outcome": "sent_to_a_person"
+   },
+   {
+    "page": "final-065",
+    "type": "total_wrong",
+    "outcome": "sent_to_a_person"
+   },
+   {
+    "page": "final-070",
+    "type": "total_wrong",
+    "outcome": "sent_to_a_person"
+   },
+   {
+    "page": "final-073",
+    "type": "amounts_conflict",
+    "outcome": "sent_to_a_person"
+   },
+   {
+    "page": "final-074",
+    "type": "deadlines_conflict",
+    "outcome": "passed"
+   },
+   {
+    "page": "final-074",
+    "type": "total_wrong",
+    "outcome": "sent_to_a_person"
+   },
+   {
+    "page": "final-082",
+    "type": "deadlines_conflict",
+    "outcome": "sent_to_a_person"
+   },
+   {
+    "page": "final-087",
+    "type": "reversed_dates",
+    "outcome": "sent_to_a_person"
+   },
+   {
+    "page": "final-093",
+    "type": "deadlines_conflict",
+    "outcome": "passed"
+   },
+   {
+    "page": "final-096",
+    "type": "above_max",
+    "outcome": "passed"
+   }
+  ],
+  "handwriting": [
+   {
+    "page": "hand-D1-1",
+    "type": "total_wrong",
+    "outcome": "sent_to_a_person"
+   },
+   {
+    "page": "hand-E4-2",
+    "type": "total_wrong",
+    "outcome": "sent_to_a_person"
+   }
+  ]
+ },
+ "more_false_alarms": {
+  "why": "The frozen scoring counts an alarm only when a sum, a comparison or a second reader disagrees. On these correct pages only a close-up disagreed, but the app shows that as a problem too.",
+  "final": [
+   "final-054",
+   "final-095"
+  ],
+  "cord_final": [
+   "receipt_024"
+  ],
+  "handwriting": []
+ }
+}

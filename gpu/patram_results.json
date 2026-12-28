@@ -1,0 +1,99 @@
+{
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "dtype": "torch.float16",
+ "quantisation": "none",
+ "versions": {
+  "python": "3.13.16",
+  "torch": "2.11.0+cu130",
+  "cuda": "13.0",
+  "transformers": "4.57.6",
+  "accelerate": "1.15.0",
+  "torchvision": "0.26.0+cu130"
+ },
+ "device_map_devices": [
+  "0",
+  "1"
+ ],
+ "load_seconds": 15.4,
+ "peak_memory": {
+  "gpu0_peak_GiB": 7.59,
+  "gpu1_peak_GiB": 8.57
+ },
+ "official_example": [
+  {
+   "answer": "Yes, the haemoglobin is normal. The report lists the result as 14.5 g/dL, which falls within the normal biological reference interval of 13.0–16.5 g/dL.",
+   "seconds": 7.88,
+   "input_tokens": 2839,
+   "output_tokens": 45,
+   "cut_off": false,
+   "looks_bad": false,
+   "image": "lab-report.png",
+   "question": "Is the haemoglobin normal?",
+   "expected": "Yes. Haemoglobin is 14.5 g/dL, inside the reference range of 13.0 - 16.5 g/dL."
+  },
+  {
+   "answer": "```json\n{\n    \"consumer_name\": \"Mr. [name removed]\",\n    \"consumer_number\": \"[number removed]\",\n    \"tariff_category\": \"DOMESTIC (LT)\",\n    \"sanctioned_load\": \"7 KW (KVA/KW)\",\n    \"bill_period\": \"23.5.15 to 22.6.15\",\n    \"units_consumed\": 696,\n    \"amount_payable\": 4842.00\n}\n```",
+   "seconds": 11.75,
+   "input_tokens": 2857,
+   "output_tokens": 99,
+   "cut_off": false,
+   "looks_bad": false,
+   "image": "electricity-bill.png",
+   "question": "Extract the consumer name, consumer number, tariff category, sanctioned load, bill period, units consumed and amount payable as JSON.",
+   "expected": "{\"Consumer Name\": \"Mr. [name removed]\", \"Consumer No\": \"[number removed]\", \"Tariff Category\": \"DOMESTIC (LT)\", \"Sanctioned Load/Demand\": \"7 KW\", \"Bill Period\": \"23.5.15 to 22.6.15\", \"Units Consumed\": \"696\", \"Amount Payable\": \"Rs.4842\"}"
+  }
+ ],
+ "results": [
+  {
+   "answer": "This document is a **degree certificate** issued by **Northfield Institute**.\n\nIt certifies that **Meera Joshi**, born on **12 May 2015**, has completed a three-year Bachelor of Commerce degree and graduated on **30 June 2021**.\n\n---\n\n### Check for consistency:\n\n- **Date of birth**: 12 May 2015  \n- **Graduation date**: 30 June 2021  \n→ This is logically consistent. A person born in 2015 would be 6 years old in 2021, which is plausible for completing a 3-year undergraduate program (assuming enrollment around age 18–19).\n\n- **Certificate number**: NI-20418 — appears to be a valid alphanumeric identifier.\n\n- **Institution name**: “Northfield Institute” — no obvious contradiction.\n\n- **Degree**: “Bachelor of Commerce” — standard and consistent with the stated duration (“three-year degree”).\n\n- **Footer note**: “Fictional document created for software testing” — this is an important caveat. The document is **not real**; it’s a mock-up used for testing purposes.\n\n---\n\n### Conclusion:\n\n✅ **No internal contradictions or logical errors** in the details provided.  \n⚠️ However, the document is explicitly labeled as **fictional** — so while the data is internally consistent, it does not represent a real academic credential.\n\nIf you’re evaluating this for authenticity or verification purposes, note that it is **not a valid degree certificate** — it’s a test artifact.",
+   "seconds": 26.18,
+   "input_tokens": 2048,
+   "output_tokens": 313,
+   "cut_off": false,
+   "looks_bad": false,
+   "image": "1_certificate_problem.png",
+   "question": "What is this document? Check whether its details make sense together. If you find a problem, quote the exact text. If there is no problem, say so."
+  },
+  {
+   "answer": "This document is a **degree certificate** issued by **Northfield Institute**.\n\nIt certifies that **Meera Joshi**, born on **12 May 2000**, has completed a **three-year Bachelor of Commerce** degree and graduated on **30 June 2021**.\n\n---\n\n### Check for consistency:\n\n- **Date of birth**: 12 May 2000  \n- **Graduation date**: 30 June 2021  \n- **Degree duration**: Three years\n\nLet’s verify if the dates make sense:\n\nFrom **12 May 2000** to **12 May 2003** = 3 years  \nFrom **12 May 2003** to **30 June 2021** = 18 years and 2 months\n\nSo total time from birth to graduation is **21 years and 2 months**, which is **not exactly three years**.\n\nHowever, the certificate says:  \n> “has completed the three-year degree of Bachelor of Commerce”\n\nThis implies the degree was awarded after **exactly three years** of study — i.e., around **12 May 2003**.\n\nBut the graduation date given is **30 June 2021**, which is **18 years later**.\n\n---\n\n### Problem found:\n\nThe **date of birth (12 May 2000)** and **graduation date (30 June 2021)** do not align with a “three-year degree” completion.\n\nIf the degree was completed in 2003, the graduation date should be around **12 May 2003**, not 2021.\n\n---\n\n### Exact text causing the problem:\n\n> Date of birth: 12 May 2000  \n> ...has completed the three-year degree of Bachelor of Commerce  \n> ...and graduated on 30 June 2021.\n\n---\n\n### Conclusion:\n\nThere is a **logical inconsistency** in the document. The stated graduation date (2021) contradicts the implied completion date based on the stated three-year duration and date of birth.\n\n✅ **No problem** — wait, there *is* a problem. As noted above.\n\n---\n\n**Final Answer:**\n\nThere is a problem. The exact text causing the inconsistency is:\n\n> Date of birth: 12 May 2000  \n> ...has completed the three-year degree of Bachelor of Commerce  \n> ...and graduated on 30 June 2021.\n\nA three-year degree starting from 12 May 2000 would have been completed around 12 May 2003, not 30 June 2021.",
+   "seconds": 41.65,
+   "input_tokens": 2048,
+   "output_tokens": 510,
+   "cut_off": false,
+   "looks_bad": false,
+   "image": "2_certificate_correct.png",
+   "question": "What is this document? Check whether its details make sense together. If you find a problem, quote the exact text. If there is no problem, say so."
+  },
+  {
+   "answer": "The marks given are:\n\n- **Section A:** 21\n- **Section B:** 24\n- **Section C:** 27\n- **Total:** 72\n\nAll of these values are clearly legible in the \"Marks given\" column of the table, so nothing is unclear. (As a quick check, the three section marks add up to 72, which matches the stated total.)",
+   "seconds": 8.75,
+   "input_tokens": 2037,
+   "output_tokens": 83,
+   "cut_off": false,
+   "looks_bad": false,
+   "image": "3_marks_clear.png",
+   "question": "Read the marks for Section A, Section B, Section C and the Total. Say if anything is unclear."
+  },
+  {
+   "answer": "The marks given are:\n\n- **Section A:** 21\n- **Section B:** 24\n- **Section C:** 27\n- **Total:** 72\n\nAll of these figures are clearly legible in the \"Marks given\" column, so nothing is unclear. (As a quick check, the three section marks add up to 72, which matches the stated total.)",
+   "seconds": 8.51,
+   "input_tokens": 2037,
+   "output_tokens": 80,
+   "cut_off": false,
+   "looks_bad": false,
+   "image": "4_marks_blurred.jpg",
+   "question": "Read the marks for Section A, Section B, Section C and the Total. Say if anything is unclear."
+  },
+  {
+   "answer": "This document is a **workshop registration confirmation letter**.\n\nIt confirms that Mr. Rahul Sharma has registered for a bookbinding workshop scheduled for **6 September 2025 at 10:00 AM**, and requests him to confirm his attendance by **28 August 2025** (or by phone by **25 August 2025**).\n\n---\n\n### Problem found:\n\nThere is an inconsistency in the deadlines:\n\n> “Please confirm your place by 28 August 2025.”  \n> “You can also confirm by phone. The last date to confirm is 25 August 2025.”\n\nThis creates a contradiction: if the last date to confirm by mail is **28 August**, but by phone it’s **25 August**, then someone registering on **26–27 August** would have no valid deadline — they’d be late for both methods.\n\n---\n\n### Exact text causing the problem:\n\n> “Please confirm your place by 28 August 2025.”  \n> “You can also confirm by phone. The last date to confirm is 25 August 2025.”\n\n---\n\n### Conclusion:\n\n✅ The document is logically structured as a registration confirmation.  \n❌ However, the conflicting deadlines make it internally inconsistent.  \n📌 **Recommendation**: Clarify which deadline applies — e.g., “By 28 August 2025 (mail) or by phone by 25 August 2025.” Or adjust one of the dates to avoid ambiguity.",
+   "seconds": 24.73,
+   "input_tokens": 2048,
+   "output_tokens": 294,
+   "cut_off": false,
+   "looks_bad": false,
+   "image": "5_letter_problem.png",
+   "question": "What is this document? Check whether its details make sense together. If you find a problem, quote the exact text. If there is no problem, say so."
+  }
+ ]
+}

@@ -1,0 +1,339 @@
+{
+ "about": "What the made-up pages print, written before any reply of Patram existed. A demonstration, not a test.",
+ "pages": {
+  "rent_agreement.jpg": {
+   "problems": [],
+   "values": [
+    [
+     "Date of agreement",
+     "28th day of December 2026"
+    ],
+    [
+     "Owner",
+     "Mrs. Meenal Pawar"
+    ],
+    [
+     "Age of the owner",
+     "52"
+    ],
+    [
+     "Address of the owner",
+     "7 Garden Colony, Kothrud, Pune 411038"
+    ],
+    [
+     "Tenant",
+     "Mr. Rohit Saikia"
+    ],
+    [
+     "Age of the tenant",
+     "27"
+    ],
+    [
+     "Employer of the tenant",
+     "Panchganga Textiles Limited, Pune"
+    ],
+    [
+     "Premises",
+     "Flat No. 302, Shree Residency, 24 Temple Street, Karve Nagar, Pune 411052"
+    ],
+    [
+     "Period",
+     "11 months, from 1 January 2027 to 30 November 2027"
+    ],
+    [
+     "Monthly rent",
+     "Rs. 18,000/- (Rupees Eighteen Thousand only)"
+    ],
+    [
+     "Security deposit",
+     "Rs. 50,000/- (Rupees Fifty Thousand only)"
+    ],
+    [
+     "Monthly maintenance",
+     "Rs. 1,500/- (Rupees One Thousand Five Hundred only)"
+    ],
+    [
+     "Rent to be paid by",
+     "5th day of every month"
+    ],
+    [
+     "Security deposit, condition 2",
+     "Rs. 50,000/-"
+    ],
+    [
+     "Notice",
+     "30 days"
+    ],
+    [
+     "Increase on renewal",
+     "5 per cent"
+    ],
+    [
+     "Signature of the owner (handwritten style)",
+     "Meenal Pawar"
+    ],
+    [
+     "Signature of the tenant (handwritten style)",
+     "Rohit Saikia"
+    ],
+    [
+     "Witness 1 (handwritten style)",
+     "Leela Bhandare"
+    ],
+    [
+     "Witness 2 (handwritten style)",
+     "Naveen Joshi"
+    ]
+   ]
+  },
+  "rent_correct.pdf, page 1": {
+   "problems": [],
+   "values": [
+    [
+     "Agreement number",
+     "RA-2027-0146"
+    ],
+    [
+     "Date of agreement",
+     "12 January 2027"
+    ],
+    [
+     "Owner",
+     "Mrs. Sarla Vaidkar"
+    ],
+    [
+     "Tenant",
+     "Mr. Nikhil Borwal"
+    ],
+    [
+     "Premises",
+     "Flat 14, Chandrika Apartments, 9 Neem Lane, Navgaon Khurd"
+    ],
+    [
+     "Start date",
+     "1 February 2027"
+    ],
+    [
+     "End date",
+     "31 December 2027"
+    ],
+    [
+     "Monthly rent",
+     "Rs. 16,500/-"
+    ],
+    [
+     "Monthly rent in words",
+     "Rupees Sixteen Thousand Five Hundred only"
+    ],
+    [
+     "Security deposit",
+     "Rs. 49,500/-"
+    ],
+    [
+     "Monthly maintenance",
+     "Rs. 1,200/-"
+    ],
+    [
+     "Notice period",
+     "30 days"
+    ],
+    [
+     "Rent to be paid by",
+     "5th day of every month"
+    ]
+   ]
+  },
+  "rent_correct.pdf, page 2": {
+   "problems": [],
+   "values": [
+    [
+     "Notice",
+     "30 days"
+    ],
+    [
+     "Rent for February 2027",
+     "16,500"
+    ],
+    [
+     "Security deposit",
+     "49,500"
+    ],
+    [
+     "Maintenance for February 2027",
+     "1,200"
+    ],
+    [
+     "Total",
+     "67,200"
+    ],
+    [
+     "Total in words",
+     "Rupees Sixty Seven Thousand Two Hundred only"
+    ],
+    [
+     "Owner",
+     "Mrs. Sarla Vaidkar"
+    ],
+    [
+     "Tenant",
+     "Mr. Nikhil Borwal"
+    ]
+   ]
+  },
+  "rent_two_mistakes.pdf, page 1": {
+   "problems": [
+    "The end date, 31 December 2026, is before the start date, 1 February 2027."
+   ],
+   "values": [
+    [
+     "Agreement number",
+     "RA-2027-0146"
+    ],
+    [
+     "Date of agreement",
+     "12 January 2027"
+    ],
+    [
+     "Owner",
+     "Mrs. Sarla Vaidkar"
+    ],
+    [
+     "Tenant",
+     "Mr. Nikhil Borwal"
+    ],
+    [
+     "Premises",
+     "Flat 14, Chandrika Apartments, 9 Neem Lane, Navgaon Khurd"
+    ],
+    [
+     "Start date",
+     "1 February 2027"
+    ],
+    [
+     "End date",
+     "31 December 2026"
+    ],
+    [
+     "Monthly rent",
+     "Rs. 16,500/-"
+    ],
+    [
+     "Monthly rent in words",
+     "Rupees Sixteen Thousand Five Hundred only"
+    ],
+    [
+     "Security deposit",
+     "Rs. 49,500/-"
+    ],
+    [
+     "Monthly maintenance",
+     "Rs. 1,200/-"
+    ],
+    [
+     "Notice period",
+     "30 days"
+    ],
+    [
+     "Rent to be paid by",
+     "5th day of every month"
+    ]
+   ]
+  },
+  "rent_two_mistakes.pdf, page 2": {
+   "problems": [
+    "The total is 67,200, but the words say 76,200. The figures are right."
+   ],
+   "values": [
+    [
+     "Notice",
+     "30 days"
+    ],
+    [
+     "Rent for February 2027",
+     "16,500"
+    ],
+    [
+     "Security deposit",
+     "49,500"
+    ],
+    [
+     "Maintenance for February 2027",
+     "1,200"
+    ],
+    [
+     "Total",
+     "67,200"
+    ],
+    [
+     "Total in words",
+     "Rupees Seventy Six Thousand Two Hundred only"
+    ],
+    [
+     "Owner",
+     "Mrs. Sarla Vaidkar"
+    ],
+    [
+     "Tenant",
+     "Mr. Nikhil Borwal"
+    ]
+   ]
+  },
+  "rent_photo.jpg": {
+   "problems": [],
+   "values": [
+    [
+     "Agreement number",
+     "RA-2027-0146"
+    ],
+    [
+     "Date of agreement",
+     "12 January 2027"
+    ],
+    [
+     "Owner",
+     "Mrs. Sarla Vaidkar"
+    ],
+    [
+     "Tenant",
+     "Mr. Nikhil Borwal"
+    ],
+    [
+     "Premises",
+     "Flat 14, Chandrika Apartments, 9 Neem Lane, Navgaon Khurd"
+    ],
+    [
+     "Start date",
+     "1 February 2027"
+    ],
+    [
+     "End date",
+     "31 December 2027"
+    ],
+    [
+     "Monthly rent",
+     "Rs. 16,500/-"
+    ],
+    [
+     "Monthly rent in words",
+     "Rupees Sixteen Thousand Five Hundred only"
+    ],
+    [
+     "Security deposit",
+     "Rs. 49,500/-"
+    ],
+    [
+     "Monthly maintenance",
+     "Rs. 1,200/-"
+    ],
+    [
+     "Notice period",
+     "30 days"
+    ],
+    [
+     "Rent to be paid by",
+     "5th day of every month"
+    ]
+   ]
+  }
+ }
+}

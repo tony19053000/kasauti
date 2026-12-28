@@ -1,0 +1,7911 @@
+{
+ "simulated": false,
+ "split": "cord_dev",
+ "documents": 20,
+ "model_revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "versions": [
+  {
+   "accelerate": "1.15.0",
+   "cuda": "13.0",
+   "python": "3.13.16",
+   "torch": "2.11.0+cu130",
+   "torchvision": "0.26.0+cu130",
+   "transformers": "4.57.6"
+  }
+ ],
+ "engine_code": "592355211ac3b3620b3215329e38bc3cec275e6d56c603c93d21326913491767",
+ "replies": "c9c763ae9672409980a81486649f008c5688f8cbaf30fa7f75d3d93728951d63",
+ "ocr_words": "6600cc14695ae50d57b1483358ec8d853eb708d72c4807aebc68e42ca0f30303",
+ "hashes": {
+  "set": "789ba8158eafde52bb7774bc6ab4a72a9b0d73abcd4cc3ecdcaf179909320317",
+  "engine": "ae92202274a7716aa12d3847d0dc938ad487cfa98c71c3da39d32f5fc72ca151",
+  "matcher": "91bd935e471828c3f9c3e244db767cef9aed92a57c5e8699a18a3b797f17d833",
+  "scoring": "af1a12e4eaef12c11b9dcf5af8a4fcacfd76a4bde956271f531833c0048ec5bb",
+  "methods": "5e28bcdde2b0e0757c8203e777712f09bda9685c4efbc3b63be5355178ae43cc",
+  "prompts": "eb786b926c0aef72e3b417e8140c80c78b8c04dc366b41ea4ec02b7dab0044b7"
+ },
+ "changed_since_frozen": [],
+ "missing_methods": {
+  "patram_asked": 20,
+  "patram_repeated": 20,
+  "patram_repeated_all": 20
+ },
+ "methods": {
+  "typed_file_only": {
+   "documents": 20,
+   "documents_without_an_answer": 0,
+   "wrong_among_accepted": {
+    "count": 0,
+    "of": 0,
+    "share": null,
+    "interval95": null
+   },
+   "wrong_among_accepted_best_case": {
+    "count": 0,
+    "of": 0,
+    "share": null,
+    "interval95": null
+   },
+   "accepted_wrong": 0,
+   "accepted_partial": 0,
+   "accepted_ambiguous": 0,
+   "accepted_ambiguous_surely_wrong": 0,
+   "accepted_unmatched_on_page": 0,
+   "accepted_not_judged": 0,
+   "accepted_copied_not_listed": 0,
+   "accepted_not_on_page": 0,
+   "accepted_of_printed": {
+    "count": 0,
+    "of": 80,
+    "share": 0.0,
+    "interval95": [
+     0.0,
+     0.1684
+    ]
+   },
+   "no_label_found": null,
+   "no_label_accepted": {
+    "count": 0,
+    "of": 0,
+    "share": null,
+    "interval95": null
+   },
+   "no_label_wrong_among_accepted": {
+    "count": 0,
+    "of": 0,
+    "share": null,
+    "interval95": null
+   },
+   "values_read": null,
+   "values_read_wrong": null,
+   "printed_values_missed": null,
+   "ambiguous_readings": null,
+   "problems_caught": {
+    "count": 0,
+    "of": 0,
+    "share": null,
+    "interval95": null
+   },
+   "problems_caught_with_evidence": {
+    "count": 0,
+    "of": 0,
+    "share": null,
+    "interval95": null
+   },
+   "problems_caught_with_matching_check": {
+    "count": 0,
+    "of": 0,
+    "share": null,
+    "interval95": null
+   },
+   "problems_caught_without_matching_check": {
+    "count": 0,
+    "of": 0,
+    "share": null,
+    "interval95": null
+   },
+   "problems_by_type": {},
+   "correct_documents_flagged": {
+    "count": 0,
+    "of": 20,
+    "share": 0.0,
+    "interval95": [
+     0.0,
+     0.1684
+    ]
+   },
+   "flagged_after_a_misreading": 0,
+   "correct_documents_with_nothing_accepted": {
+    "count": 20,
+    "of": 20,
+    "share": 1.0,
+    "interval95": [
+     0.8316,
+     1.0
+    ]
+   },
+   "alarms_in_the_wrong_place": 0,
+   "helpful_suggestions": null,
+   "harmful_suggestions": null,
+   "calls_per_document": 0.0,
+   "seconds_per_document": 0.0
+  },
+  "ocr_alone": {
+   "documents": 20,
+   "documents_without_an_answer": 0,
+   "wrong_among_accepted": {
+    "count": 2,
+    "of": 59,
+    "share": 0.0339,
+    "interval95": [
+     0.0,
+     0.0779
+    ]
+   },
+   "wrong_among_accepted_best_case": {
+    "count": 2,
+    "of": 59,
+    "share": 0.0339,
+    "interval95": [
+     0.0,
+     0.0779
+    ]
+   },
+   "accepted_wrong": 2,
+   "accepted_partial": 0,
+   "accepted_ambiguous": 0,
+   "accepted_ambiguous_surely_wrong": 0,
+   "accepted_unmatched_on_page": 0,
+   "accepted_not_judged": 80,
+   "accepted_copied_not_listed": 0,
+   "accepted_not_on_page": 0,
+   "accepted_of_printed": {
+    "count": 59,
+    "of": 80,
+    "share": 0.7375,
+    "interval95": [
+     0.5595,
+     0.8961
+    ]
+   },
+   "no_label_found": {
+    "count": 0,
+    "of": 0,
+    "share": null,
+    "interval95": null
+   },
+   "no_label_accepted": {
+    "count": 0,
+    "of": 0,
+    "share": null,
+    "interval95": null
+   },
+   "no_label_wrong_among_accepted": {
+    "count": 0,
+    "of": 0,
+    "share": null,
+    "interval95": null
+   },
+   "values_read": 139,
+   "values_read_wrong": 2,
+   "printed_values_missed": {
+    "count": 21,
+    "of": 80,
+    "share": 0.2625,
+    "interval95": [
+     0.1039,
+     0.4405
+    ]
+   },
+   "ambiguous_readings": 0,
+   "problems_caught": null,
+   "problems_caught_with_evidence": null,
+   "problems_caught_with_matching_check": null,
+   "problems_caught_without_matching_check": null,
+   "problems_by_type": null,
+   "correct_documents_flagged": null,
+   "flagged_after_a_misreading": null,
+   "correct_documents_with_nothing_accepted": {
+    "count": 2,
+    "of": 20,
+    "share": 0.1,
+    "interval95": [
+     0.0,
+     0.25
+    ]
+   },
+   "alarms_in_the_wrong_place": null,
+   "helpful_suggestions": null,
+   "harmful_suggestions": null,
+   "calls_per_document": 0.0,
+   "seconds_per_document": 0.7
+  },
+  "ocr": {
+   "documents": 20,
+   "documents_without_an_answer": 0,
+   "wrong_among_accepted": {
+    "count": 0,
+    "of": 14,
+    "share": 0.0,
+    "interval95": [
+     0.0,
+     0.4593
+    ]
+   },
+   "wrong_among_accepted_best_case": {
+    "count": 0,
+    "of": 14,
+    "share": 0.0,
+    "interval95": [
+     0.0,
+     0.4593
+    ]
+   },
+   "accepted_wrong": 0,
+   "accepted_partial": 0,
+   "accepted_ambiguous": 0,
+   "accepted_ambiguous_surely_wrong": 0,
+   "accepted_unmatched_on_page": 0,
+   "accepted_not_judged": 7,
+   "accepted_copied_not_listed": 0,
+   "accepted_not_on_page": 0,
+   "accepted_of_printed": {
+    "count": 14,
+    "of": 80,
+    "share": 0.175,
+    "interval95": [
+     0.0494,
+     0.3165
+    ]
+   },
+   "no_label_found": {
+    "count": 0,
+    "of": 0,
+    "share": null,
+    "interval95": null
+   },
+   "no_label_accepted": {
+    "count": 0,
+    "of": 0,
+    "share": null,
+    "interval95": null
+   },
+   "no_label_wrong_among_accepted": {
+    "count": 0,
+    "of": 0,
+    "share": null,
+    "interval95": null
+   },
+   "values_read": 139,
+   "values_read_wrong": 2,
+   "printed_values_missed": {
+    "count": 21,
+    "of": 80,
+    "share": 0.2625,
+    "interval95": [
+     0.1039,
+     0.4405
+    ]
+   },
+   "ambiguous_readings": 0,
+   "problems_caught": {
+    "count": 0,
+    "of": 0,
+    "share": null,
+    "interval95": null
+   },
+   "problems_caught_with_evidence": {
+    "count": 0,
+    "of": 0,
+    "share": null,
+    "interval95": null
+   },
+   "problems_caught_with_matching_check": {
+    "count": 0,
+    "of": 0,
+    "share": null,
+    "interval95": null
+   },
+   "problems_caught_without_matching_check": {
+    "count": 0,
+    "of": 0,
+    "share": null,
+    "interval95": null
+   },
+   "problems_by_type": {},
+   "correct_documents_flagged": {
+    "count": 3,
+    "of": 20,
+    "share": 0.15,
+    "interval95": [
+     0.0,
+     0.3
+    ]
+   },
+   "flagged_after_a_misreading": 2,
+   "correct_documents_with_nothing_accepted": {
+    "count": 14,
+    "of": 20,
+    "share": 0.7,
+    "interval95": [
+     0.5,
+     0.9
+    ]
+   },
+   "alarms_in_the_wrong_place": 0,
+   "helpful_suggestions": 0,
+   "harmful_suggestions": 0,
+   "calls_per_document": 0.0,
+   "seconds_per_document": 0.7
+  },
+  "patram_alone": {
+   "documents": 20,
+   "documents_without_an_answer": 1,
+   "wrong_among_accepted": {
+    "count": 2,
+    "of": 69,
+    "share": 0.029,
+    "interval95": [
+     0.0,
+     0.087
+    ]
+   },
+   "wrong_among_accepted_best_case": {
+    "count": 1,
+    "of": 69,
+    "share": 0.0145,
+    "interval95": [
+     0.0,
+     0.0435
+    ]
+   },
+   "accepted_wrong": 0,
+   "accepted_partial": 0,
+   "accepted_ambiguous": 2,
+   "accepted_ambiguous_surely_wrong": 1,
+   "accepted_unmatched_on_page": 0,
+   "accepted_not_judged": 85,
+   "accepted_copied_not_listed": 0,
+   "accepted_not_on_page": 0,
+   "accepted_of_printed": {
+    "count": 67,
+    "of": 80,
+    "share": 0.8375,
+    "interval95": [
+     0.6923,
+     0.9481
+    ]
+   },
+   "no_label_found": {
+    "count": 0,
+    "of": 0,
+    "share": null,
+    "interval95": null
+   },
+   "no_label_accepted": {
+    "count": 0,
+    "of": 0,
+    "share": null,
+    "interval95": null
+   },
+   "no_label_wrong_among_accepted": {
+    "count": 0,
+    "of": 0,
+    "share": null,
+    "interval95": null
+   },
+   "values_read": 154,
+   "values_read_wrong": 0,
+   "printed_values_missed": {
+    "count": 13,
+    "of": 80,
+    "share": 0.1625,
+    "interval95": [
+     0.0519,
+     0.3077
+    ]
+   },
+   "ambiguous_readings": 2,
+   "problems_caught": null,
+   "problems_caught_with_evidence": null,
+   "problems_caught_with_matching_check": null,
+   "problems_caught_without_matching_check": null,
+   "problems_by_type": null,
+   "correct_documents_flagged": null,
+   "flagged_after_a_misreading": null,
+   "correct_documents_with_nothing_accepted": {
+    "count": 1,
+    "of": 20,
+    "share": 0.05,
+    "interval95": [
+     0.0,
+     0.15
+    ]
+   },
+   "alarms_in_the_wrong_place": null,
+   "helpful_suggestions": null,
+   "harmful_suggestions": null,
+   "calls_per_document": 1.0,
+   "seconds_per_document": 7.7
+  },
+  "kasauti": {
+   "documents": 20,
+   "documents_without_an_answer": 1,
+   "wrong_among_accepted": {
+    "count": 1,
+    "of": 36,
+    "share": 0.0278,
+    "interval95": [
+     0.0,
+     0.1071
+    ]
+   },
+   "wrong_among_accepted_best_case": {
+    "count": 0,
+    "of": 36,
+    "share": 0.0,
+    "interval95": [
+     0.0,
+     0.218
+    ]
+   },
+   "accepted_wrong": 0,
+   "accepted_partial": 0,
+   "accepted_ambiguous": 1,
+   "accepted_ambiguous_surely_wrong": 0,
+   "accepted_unmatched_on_page": 0,
+   "accepted_not_judged": 28,
+   "accepted_copied_not_listed": 0,
+   "accepted_not_on_page": 0,
+   "accepted_of_printed": {
+    "count": 35,
+    "of": 80,
+    "share": 0.4375,
+    "interval95": [
+     0.2805,
+     0.6154
+    ]
+   },
+   "no_label_found": {
+    "count": 0,
+    "of": 0,
+    "share": null,
+    "interval95": null
+   },
+   "no_label_accepted": {
+    "count": 0,
+    "of": 0,
+    "share": null,
+    "interval95": null
+   },
+   "no_label_wrong_among_accepted": {
+    "count": 0,
+    "of": 0,
+    "share": null,
+    "interval95": null
+   },
+   "values_read": 154,
+   "values_read_wrong": 0,
+   "printed_values_missed": {
+    "count": 13,
+    "of": 80,
+    "share": 0.1625,
+    "interval95": [
+     0.0519,
+     0.3077
+    ]
+   },
+   "ambiguous_readings": 2,
+   "problems_caught": {
+    "count": 0,
+    "of": 0,
+    "share": null,
+    "interval95": null
+   },
+   "problems_caught_with_evidence": {
+    "count": 0,
+    "of": 0,
+    "share": null,
+    "interval95": null
+   },
+   "problems_caught_with_matching_check": {
+    "count": 0,
+    "of": 0,
+    "share": null,
+    "interval95": null
+   },
+   "problems_caught_without_matching_check": {
+    "count": 0,
+    "of": 0,
+    "share": null,
+    "interval95": null
+   },
+   "problems_by_type": {},
+   "correct_documents_flagged": {
+    "count": 1,
+    "of": 20,
+    "share": 0.05,
+    "interval95": [
+     0.0,
+     0.15
+    ]
+   },
+   "flagged_after_a_misreading": 0,
+   "correct_documents_with_nothing_accepted": {
+    "count": 5,
+    "of": 20,
+    "share": 0.25,
+    "interval95": [
+     0.05,
+     0.45
+    ]
+   },
+   "alarms_in_the_wrong_place": 0,
+   "helpful_suggestions": 0,
+   "harmful_suggestions": 0,
+   "calls_per_document": 6.45,
+   "seconds_per_document": 21.2
+  },
+  "without_sums": {
+   "documents": 20,
+   "documents_without_an_answer": 1,
+   "wrong_among_accepted": {
+    "count": 1,
+    "of": 36,
+    "share": 0.0278,
+    "interval95": [
+     0.0,
+     0.1034
+    ]
+   },
+   "wrong_among_accepted_best_case": {
+    "count": 0,
+    "of": 36,
+    "share": 0.0,
+    "interval95": [
+     0.0,
+     0.2059
+    ]
+   },
+   "accepted_wrong": 0,
+   "accepted_partial": 0,
+   "accepted_ambiguous": 1,
+   "accepted_ambiguous_surely_wrong": 0,
+   "accepted_unmatched_on_page": 0,
+   "accepted_not_judged": 27,
+   "accepted_copied_not_listed": 0,
+   "accepted_not_on_page": 0,
+   "accepted_of_printed": {
+    "count": 35,
+    "of": 80,
+    "share": 0.4375,
+    "interval95": [
+     0.2874,
+     0.6125
+    ]
+   },
+   "no_label_found": {
+    "count": 0,
+    "of": 0,
+    "share": null,
+    "interval95": null
+   },
+   "no_label_accepted": {
+    "count": 0,
+    "of": 0,
+    "share": null,
+    "interval95": null
+   },
+   "no_label_wrong_among_accepted": {
+    "count": 0,
+    "of": 0,
+    "share": null,
+    "interval95": null
+   },
+   "values_read": 154,
+   "values_read_wrong": 0,
+   "printed_values_missed": {
+    "count": 13,
+    "of": 80,
+    "share": 0.1625,
+    "interval95": [
+     0.0519,
+     0.3077
+    ]
+   },
+   "ambiguous_readings": 2,
+   "problems_caught": {
+    "count": 0,
+    "of": 0,
+    "share": null,
+    "interval95": null
+   },
+   "problems_caught_with_evidence": {
+    "count": 0,
+    "of": 0,
+    "share": null,
+    "interval95": null
+   },
+   "problems_caught_with_matching_check": {
+    "count": 0,
+    "of": 0,
+    "share": null,
+    "interval95": null
+   },
+   "problems_caught_without_matching_check": {
+    "count": 0,
+    "of": 0,
+    "share": null,
+    "interval95": null
+   },
+   "problems_by_type": {},
+   "correct_documents_flagged": {
+    "count": 1,
+    "of": 20,
+    "share": 0.05,
+    "interval95": [
+     0.0,
+     0.15
+    ]
+   },
+   "flagged_after_a_misreading": 0,
+   "correct_documents_with_nothing_accepted": {
+    "count": 4,
+    "of": 20,
+    "share": 0.2,
+    "interval95": [
+     0.05,
+     0.4
+    ]
+   },
+   "alarms_in_the_wrong_place": 0,
+   "helpful_suggestions": 0,
+   "harmful_suggestions": 0,
+   "calls_per_document": 6.45,
+   "seconds_per_document": 21.2
+  },
+  "without_maximum": {
+   "documents": 20,
+   "documents_without_an_answer": 1,
+   "wrong_among_accepted": {
+    "count": 1,
+    "of": 36,
+    "share": 0.0278,
+    "interval95": [
+     0.0,
+     0.1071
+    ]
+   },
+   "wrong_among_accepted_best_case": {
+    "count": 0,
+    "of": 36,
+    "share": 0.0,
+    "interval95": [
+     0.0,
+     0.218
+    ]
+   },
+   "accepted_wrong": 0,
+   "accepted_partial": 0,
+   "accepted_ambiguous": 1,
+   "accepted_ambiguous_surely_wrong": 0,
+   "accepted_unmatched_on_page": 0,
+   "accepted_not_judged": 28,
+   "accepted_copied_not_listed": 0,
+   "accepted_not_on_page": 0,
+   "accepted_of_printed": {
+    "count": 35,
+    "of": 80,
+    "share": 0.4375,
+    "interval95": [
+     0.2805,
+     0.6154
+    ]
+   },
+   "no_label_found": {
+    "count": 0,
+    "of": 0,
+    "share": null,
+    "interval95": null
+   },
+   "no_label_accepted": {
+    "count": 0,
+    "of": 0,
+    "share": null,
+    "interval95": null
+   },
+   "no_label_wrong_among_accepted": {
+    "count": 0,
+    "of": 0,
+    "share": null,
+    "interval95": null
+   },
+   "values_read": 154,
+   "values_read_wrong": 0,
+   "printed_values_missed": {
+    "count": 13,
+    "of": 80,
+    "share": 0.1625,
+    "interval95": [
+     0.0519,
+     0.3077
+    ]
+   },
+   "ambiguous_readings": 2,
+   "problems_caught": {
+    "count": 0,
+    "of": 0,
+    "share": null,
+    "interval95": null
+   },
+   "problems_caught_with_evidence": {
+    "count": 0,
+    "of": 0,
+    "share": null,
+    "interval95": null
+   },
+   "problems_caught_with_matching_check": {
+    "count": 0,
+    "of": 0,
+    "share": null,
+    "interval95": null
+   },
+   "problems_caught_without_matching_check": {
+    "count": 0,
+    "of": 0,
+    "share": null,
+    "interval95": null
+   },
+   "problems_by_type": {},
+   "correct_documents_flagged": {
+    "count": 1,
+    "of": 20,
+    "share": 0.05,
+    "interval95": [
+     0.0,
+     0.15
+    ]
+   },
+   "flagged_after_a_misreading": 0,
+   "correct_documents_with_nothing_accepted": {
+    "count": 5,
+    "of": 20,
+    "share": 0.25,
+    "interval95": [
+     0.05,
+     0.45
+    ]
+   },
+   "alarms_in_the_wrong_place": 0,
+   "helpful_suggestions": 0,
+   "harmful_suggestions": 0,
+   "calls_per_document": 6.45,
+   "seconds_per_document": 21.2
+  },
+  "without_dates": {
+   "documents": 20,
+   "documents_without_an_answer": 1,
+   "wrong_among_accepted": {
+    "count": 1,
+    "of": 36,
+    "share": 0.0278,
+    "interval95": [
+     0.0,
+     0.1071
+    ]
+   },
+   "wrong_among_accepted_best_case": {
+    "count": 0,
+    "of": 36,
+    "share": 0.0,
+    "interval95": [
+     0.0,
+     0.218
+    ]
+   },
+   "accepted_wrong": 0,
+   "accepted_partial": 0,
+   "accepted_ambiguous": 1,
+   "accepted_ambiguous_surely_wrong": 0,
+   "accepted_unmatched_on_page": 0,
+   "accepted_not_judged": 28,
+   "accepted_copied_not_listed": 0,
+   "accepted_not_on_page": 0,
+   "accepted_of_printed": {
+    "count": 35,
+    "of": 80,
+    "share": 0.4375,
+    "interval95": [
+     0.2805,
+     0.6154
+    ]
+   },
+   "no_label_found": {
+    "count": 0,
+    "of": 0,
+    "share": null,
+    "interval95": null
+   },
+   "no_label_accepted": {
+    "count": 0,
+    "of": 0,
+    "share": null,
+    "interval95": null
+   },
+   "no_label_wrong_among_accepted": {
+    "count": 0,
+    "of": 0,
+    "share": null,
+    "interval95": null
+   },
+   "values_read": 154,
+   "values_read_wrong": 0,
+   "printed_values_missed": {
+    "count": 13,
+    "of": 80,
+    "share": 0.1625,
+    "interval95": [
+     0.0519,
+     0.3077
+    ]
+   },
+   "ambiguous_readings": 2,
+   "problems_caught": {
+    "count": 0,
+    "of": 0,
+    "share": null,
+    "interval95": null
+   },
+   "problems_caught_with_evidence": {
+    "count": 0,
+    "of": 0,
+    "share": null,
+    "interval95": null
+   },
+   "problems_caught_with_matching_check": {
+    "count": 0,
+    "of": 0,
+    "share": null,
+    "interval95": null
+   },
+   "problems_caught_without_matching_check": {
+    "count": 0,
+    "of": 0,
+    "share": null,
+    "interval95": null
+   },
+   "problems_by_type": {},
+   "correct_documents_flagged": {
+    "count": 1,
+    "of": 20,
+    "share": 0.05,
+    "interval95": [
+     0.0,
+     0.15
+    ]
+   },
+   "flagged_after_a_misreading": 0,
+   "correct_documents_with_nothing_accepted": {
+    "count": 5,
+    "of": 20,
+    "share": 0.25,
+    "interval95": [
+     0.05,
+     0.45
+    ]
+   },
+   "alarms_in_the_wrong_place": 0,
+   "helpful_suggestions": 0,
+   "harmful_suggestions": 0,
+   "calls_per_document": 6.45,
+   "seconds_per_document": 21.2
+  },
+  "without_same_detail": {
+   "documents": 20,
+   "documents_without_an_answer": 1,
+   "wrong_among_accepted": {
+    "count": 1,
+    "of": 36,
+    "share": 0.0278,
+    "interval95": [
+     0.0,
+     0.1071
+    ]
+   },
+   "wrong_among_accepted_best_case": {
+    "count": 0,
+    "of": 36,
+    "share": 0.0,
+    "interval95": [
+     0.0,
+     0.218
+    ]
+   },
+   "accepted_wrong": 0,
+   "accepted_partial": 0,
+   "accepted_ambiguous": 1,
+   "accepted_ambiguous_surely_wrong": 0,
+   "accepted_unmatched_on_page": 0,
+   "accepted_not_judged": 28,
+   "accepted_copied_not_listed": 0,
+   "accepted_not_on_page": 0,
+   "accepted_of_printed": {
+    "count": 35,
+    "of": 80,
+    "share": 0.4375,
+    "interval95": [
+     0.2805,
+     0.6154
+    ]
+   },
+   "no_label_found": {
+    "count": 0,
+    "of": 0,
+    "share": null,
+    "interval95": null
+   },
+   "no_label_accepted": {
+    "count": 0,
+    "of": 0,
+    "share": null,
+    "interval95": null
+   },
+   "no_label_wrong_among_accepted": {
+    "count": 0,
+    "of": 0,
+    "share": null,
+    "interval95": null
+   },
+   "values_read": 154,
+   "values_read_wrong": 0,
+   "printed_values_missed": {
+    "count": 13,
+    "of": 80,
+    "share": 0.1625,
+    "interval95": [
+     0.0519,
+     0.3077
+    ]
+   },
+   "ambiguous_readings": 2,
+   "problems_caught": {
+    "count": 0,
+    "of": 0,
+    "share": null,
+    "interval95": null
+   },
+   "problems_caught_with_evidence": {
+    "count": 0,
+    "of": 0,
+    "share": null,
+    "interval95": null
+   },
+   "problems_caught_with_matching_check": {
+    "count": 0,
+    "of": 0,
+    "share": null,
+    "interval95": null
+   },
+   "problems_caught_without_matching_check": {
+    "count": 0,
+    "of": 0,
+    "share": null,
+    "interval95": null
+   },
+   "problems_by_type": {},
+   "correct_documents_flagged": {
+    "count": 1,
+    "of": 20,
+    "share": 0.05,
+    "interval95": [
+     0.0,
+     0.15
+    ]
+   },
+   "flagged_after_a_misreading": 0,
+   "correct_documents_with_nothing_accepted": {
+    "count": 5,
+    "of": 20,
+    "share": 0.25,
+    "interval95": [
+     0.05,
+     0.45
+    ]
+   },
+   "alarms_in_the_wrong_place": 0,
+   "helpful_suggestions": 0,
+   "harmful_suggestions": 0,
+   "calls_per_document": 6.45,
+   "seconds_per_document": 21.2
+  },
+  "without_typed_file": {
+   "documents": 20,
+   "documents_without_an_answer": 1,
+   "wrong_among_accepted": {
+    "count": 1,
+    "of": 36,
+    "share": 0.0278,
+    "interval95": [
+     0.0,
+     0.1071
+    ]
+   },
+   "wrong_among_accepted_best_case": {
+    "count": 0,
+    "of": 36,
+    "share": 0.0,
+    "interval95": [
+     0.0,
+     0.218
+    ]
+   },
+   "accepted_wrong": 0,
+   "accepted_partial": 0,
+   "accepted_ambiguous": 1,
+   "accepted_ambiguous_surely_wrong": 0,
+   "accepted_unmatched_on_page": 0,
+   "accepted_not_judged": 28,
+   "accepted_copied_not_listed": 0,
+   "accepted_not_on_page": 0,
+   "accepted_of_printed": {
+    "count": 35,
+    "of": 80,
+    "share": 0.4375,
+    "interval95": [
+     0.2805,
+     0.6154
+    ]
+   },
+   "no_label_found": {
+    "count": 0,
+    "of": 0,
+    "share": null,
+    "interval95": null
+   },
+   "no_label_accepted": {
+    "count": 0,
+    "of": 0,
+    "share": null,
+    "interval95": null
+   },
+   "no_label_wrong_among_accepted": {
+    "count": 0,
+    "of": 0,
+    "share": null,
+    "interval95": null
+   },
+   "values_read": 154,
+   "values_read_wrong": 0,
+   "printed_values_missed": {
+    "count": 13,
+    "of": 80,
+    "share": 0.1625,
+    "interval95": [
+     0.0519,
+     0.3077
+    ]
+   },
+   "ambiguous_readings": 2,
+   "problems_caught": {
+    "count": 0,
+    "of": 0,
+    "share": null,
+    "interval95": null
+   },
+   "problems_caught_with_evidence": {
+    "count": 0,
+    "of": 0,
+    "share": null,
+    "interval95": null
+   },
+   "problems_caught_with_matching_check": {
+    "count": 0,
+    "of": 0,
+    "share": null,
+    "interval95": null
+   },
+   "problems_caught_without_matching_check": {
+    "count": 0,
+    "of": 0,
+    "share": null,
+    "interval95": null
+   },
+   "problems_by_type": {},
+   "correct_documents_flagged": {
+    "count": 1,
+    "of": 20,
+    "share": 0.05,
+    "interval95": [
+     0.0,
+     0.15
+    ]
+   },
+   "flagged_after_a_misreading": 0,
+   "correct_documents_with_nothing_accepted": {
+    "count": 5,
+    "of": 20,
+    "share": 0.25,
+    "interval95": [
+     0.05,
+     0.45
+    ]
+   },
+   "alarms_in_the_wrong_place": 0,
+   "helpful_suggestions": 0,
+   "harmful_suggestions": 0,
+   "calls_per_document": 6.45,
+   "seconds_per_document": 21.2
+  },
+  "without_proof": {
+   "documents": 20,
+   "documents_without_an_answer": 1,
+   "wrong_among_accepted": {
+    "count": 1,
+    "of": 36,
+    "share": 0.0278,
+    "interval95": [
+     0.0,
+     0.1071
+    ]
+   },
+   "wrong_among_accepted_best_case": {
+    "count": 0,
+    "of": 36,
+    "share": 0.0,
+    "interval95": [
+     0.0,
+     0.218
+    ]
+   },
+   "accepted_wrong": 0,
+   "accepted_partial": 0,
+   "accepted_ambiguous": 1,
+   "accepted_ambiguous_surely_wrong": 0,
+   "accepted_unmatched_on_page": 0,
+   "accepted_not_judged": 28,
+   "accepted_copied_not_listed": 0,
+   "accepted_not_on_page": 0,
+   "accepted_of_printed": {
+    "count": 35,
+    "of": 80,
+    "share": 0.4375,
+    "interval95": [
+     0.2805,
+     0.6154
+    ]
+   },
+   "no_label_found": {
+    "count": 0,
+    "of": 0,
+    "share": null,
+    "interval95": null
+   },
+   "no_label_accepted": {
+    "count": 0,
+    "of": 0,
+    "share": null,
+    "interval95": null
+   },
+   "no_label_wrong_among_accepted": {
+    "count": 0,
+    "of": 0,
+    "share": null,
+    "interval95": null
+   },
+   "values_read": 154,
+   "values_read_wrong": 0,
+   "printed_values_missed": {
+    "count": 13,
+    "of": 80,
+    "share": 0.1625,
+    "interval95": [
+     0.0519,
+     0.3077
+    ]
+   },
+   "ambiguous_readings": 2,
+   "problems_caught": {
+    "count": 0,
+    "of": 0,
+    "share": null,
+    "interval95": null
+   },
+   "problems_caught_with_evidence": {
+    "count": 0,
+    "of": 0,
+    "share": null,
+    "interval95": null
+   },
+   "problems_caught_with_matching_check": {
+    "count": 0,
+    "of": 0,
+    "share": null,
+    "interval95": null
+   },
+   "problems_caught_without_matching_check": {
+    "count": 0,
+    "of": 0,
+    "share": null,
+    "interval95": null
+   },
+   "problems_by_type": {},
+   "correct_documents_flagged": {
+    "count": 1,
+    "of": 20,
+    "share": 0.05,
+    "interval95": [
+     0.0,
+     0.15
+    ]
+   },
+   "flagged_after_a_misreading": 0,
+   "correct_documents_with_nothing_accepted": {
+    "count": 5,
+    "of": 20,
+    "share": 0.25,
+    "interval95": [
+     0.05,
+     0.45
+    ]
+   },
+   "alarms_in_the_wrong_place": 0,
+   "helpful_suggestions": 0,
+   "harmful_suggestions": 0,
+   "calls_per_document": 6.45,
+   "seconds_per_document": 21.2
+  },
+  "without_close_ups": {
+   "documents": 20,
+   "documents_without_an_answer": 1,
+   "wrong_among_accepted": {
+    "count": 0,
+    "of": 0,
+    "share": null,
+    "interval95": null
+   },
+   "wrong_among_accepted_best_case": {
+    "count": 0,
+    "of": 0,
+    "share": null,
+    "interval95": null
+   },
+   "accepted_wrong": 0,
+   "accepted_partial": 0,
+   "accepted_ambiguous": 0,
+   "accepted_ambiguous_surely_wrong": 0,
+   "accepted_unmatched_on_page": 0,
+   "accepted_not_judged": 0,
+   "accepted_copied_not_listed": 0,
+   "accepted_not_on_page": 0,
+   "accepted_of_printed": {
+    "count": 0,
+    "of": 80,
+    "share": 0.0,
+    "interval95": [
+     0.0,
+     0.1684
+    ]
+   },
+   "no_label_found": {
+    "count": 0,
+    "of": 0,
+    "share": null,
+    "interval95": null
+   },
+   "no_label_accepted": {
+    "count": 0,
+    "of": 0,
+    "share": null,
+    "interval95": null
+   },
+   "no_label_wrong_among_accepted": {
+    "count": 0,
+    "of": 0,
+    "share": null,
+    "interval95": null
+   },
+   "values_read": 154,
+   "values_read_wrong": 0,
+   "printed_values_missed": {
+    "count": 13,
+    "of": 80,
+    "share": 0.1625,
+    "interval95": [
+     0.0519,
+     0.3077
+    ]
+   },
+   "ambiguous_readings": 2,
+   "problems_caught": {
+    "count": 0,
+    "of": 0,
+    "share": null,
+    "interval95": null
+   },
+   "problems_caught_with_evidence": {
+    "count": 0,
+    "of": 0,
+    "share": null,
+    "interval95": null
+   },
+   "problems_caught_with_matching_check": {
+    "count": 0,
+    "of": 0,
+    "share": null,
+    "interval95": null
+   },
+   "problems_caught_without_matching_check": {
+    "count": 0,
+    "of": 0,
+    "share": null,
+    "interval95": null
+   },
+   "problems_by_type": {},
+   "correct_documents_flagged": {
+    "count": 1,
+    "of": 20,
+    "share": 0.05,
+    "interval95": [
+     0.0,
+     0.15
+    ]
+   },
+   "flagged_after_a_misreading": 0,
+   "correct_documents_with_nothing_accepted": {
+    "count": 20,
+    "of": 20,
+    "share": 1.0,
+    "interval95": [
+     0.8316,
+     1.0
+    ]
+   },
+   "alarms_in_the_wrong_place": 0,
+   "helpful_suggestions": 0,
+   "harmful_suggestions": 0,
+   "calls_per_document": 1.0,
+   "seconds_per_document": 7.7
+  },
+  "without_partly_unclear": {
+   "documents": 20,
+   "documents_without_an_answer": 1,
+   "wrong_among_accepted": {
+    "count": 1,
+    "of": 32,
+    "share": 0.0312,
+    "interval95": [
+     0.0,
+     0.1154
+    ]
+   },
+   "wrong_among_accepted_best_case": {
+    "count": 0,
+    "of": 32,
+    "share": 0.0,
+    "interval95": [
+     0.0,
+     0.2316
+    ]
+   },
+   "accepted_wrong": 0,
+   "accepted_partial": 0,
+   "accepted_ambiguous": 1,
+   "accepted_ambiguous_surely_wrong": 0,
+   "accepted_unmatched_on_page": 0,
+   "accepted_not_judged": 21,
+   "accepted_copied_not_listed": 0,
+   "accepted_not_on_page": 0,
+   "accepted_of_printed": {
+    "count": 31,
+    "of": 80,
+    "share": 0.3875,
+    "interval95": [
+     0.2366,
+     0.5556
+    ]
+   },
+   "no_label_found": {
+    "count": 0,
+    "of": 0,
+    "share": null,
+    "interval95": null
+   },
+   "no_label_accepted": {
+    "count": 0,
+    "of": 0,
+    "share": null,
+    "interval95": null
+   },
+   "no_label_wrong_among_accepted": {
+    "count": 0,
+    "of": 0,
+    "share": null,
+    "interval95": null
+   },
+   "values_read": 154,
+   "values_read_wrong": 0,
+   "printed_values_missed": {
+    "count": 13,
+    "of": 80,
+    "share": 0.1625,
+    "interval95": [
+     0.0519,
+     0.3077
+    ]
+   },
+   "ambiguous_readings": 2,
+   "problems_caught": {
+    "count": 0,
+    "of": 0,
+    "share": null,
+    "interval95": null
+   },
+   "problems_caught_with_evidence": {
+    "count": 0,
+    "of": 0,
+    "share": null,
+    "interval95": null
+   },
+   "problems_caught_with_matching_check": {
+    "count": 0,
+    "of": 0,
+    "share": null,
+    "interval95": null
+   },
+   "problems_caught_without_matching_check": {
+    "count": 0,
+    "of": 0,
+    "share": null,
+    "interval95": null
+   },
+   "problems_by_type": {},
+   "correct_documents_flagged": {
+    "count": 1,
+    "of": 20,
+    "share": 0.05,
+    "interval95": [
+     0.0,
+     0.15
+    ]
+   },
+   "flagged_after_a_misreading": 0,
+   "correct_documents_with_nothing_accepted": {
+    "count": 6,
+    "of": 20,
+    "share": 0.3,
+    "interval95": [
+     0.1,
+     0.5
+    ]
+   },
+   "alarms_in_the_wrong_place": 0,
+   "helpful_suggestions": 0,
+   "harmful_suggestions": 0,
+   "calls_per_document": 6.45,
+   "seconds_per_document": 21.2
+  },
+  "without_outside_reader": {
+   "documents": 20,
+   "documents_without_an_answer": 1,
+   "wrong_among_accepted": {
+    "count": 0,
+    "of": 9,
+    "share": 0.0,
+    "interval95": [
+     0.0,
+     0.6024
+    ]
+   },
+   "wrong_among_accepted_best_case": {
+    "count": 0,
+    "of": 9,
+    "share": 0.0,
+    "interval95": [
+     0.0,
+     0.6024
+    ]
+   },
+   "accepted_wrong": 0,
+   "accepted_partial": 0,
+   "accepted_ambiguous": 0,
+   "accepted_ambiguous_surely_wrong": 0,
+   "accepted_unmatched_on_page": 0,
+   "accepted_not_judged": 3,
+   "accepted_copied_not_listed": 0,
+   "accepted_not_on_page": 0,
+   "accepted_of_printed": {
+    "count": 9,
+    "of": 80,
+    "share": 0.1125,
+    "interval95": [
+     0.0125,
+     0.2368
+    ]
+   },
+   "no_label_found": {
+    "count": 0,
+    "of": 0,
+    "share": null,
+    "interval95": null
+   },
+   "no_label_accepted": {
+    "count": 0,
+    "of": 0,
+    "share": null,
+    "interval95": null
+   },
+   "no_label_wrong_among_accepted": {
+    "count": 0,
+    "of": 0,
+    "share": null,
+    "interval95": null
+   },
+   "values_read": 154,
+   "values_read_wrong": 0,
+   "printed_values_missed": {
+    "count": 13,
+    "of": 80,
+    "share": 0.1625,
+    "interval95": [
+     0.0519,
+     0.3077
+    ]
+   },
+   "ambiguous_readings": 2,
+   "problems_caught": {
+    "count": 0,
+    "of": 0,
+    "share": null,
+    "interval95": null
+   },
+   "problems_caught_with_evidence": {
+    "count": 0,
+    "of": 0,
+    "share": null,
+    "interval95": null
+   },
+   "problems_caught_with_matching_check": {
+    "count": 0,
+    "of": 0,
+    "share": null,
+    "interval95": null
+   },
+   "problems_caught_without_matching_check": {
+    "count": 0,
+    "of": 0,
+    "share": null,
+    "interval95": null
+   },
+   "problems_by_type": {},
+   "correct_documents_flagged": {
+    "count": 0,
+    "of": 20,
+    "share": 0.0,
+    "interval95": [
+     0.0,
+     0.1684
+    ]
+   },
+   "flagged_after_a_misreading": 0,
+   "correct_documents_with_nothing_accepted": {
+    "count": 16,
+    "of": 20,
+    "share": 0.8,
+    "interval95": [
+     0.6,
+     0.95
+    ]
+   },
+   "alarms_in_the_wrong_place": 0,
+   "helpful_suggestions": 0,
+   "harmful_suggestions": 0,
+   "calls_per_document": 6.45,
+   "seconds_per_document": 21.2
+  }
+ },
+ "breakdown": {
+  "type": {
+   "receipt": {
+    "typed_file_only": {
+     "documents": 20,
+     "documents_without_an_answer": 0,
+     "wrong_among_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "wrong_among_accepted_best_case": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "accepted_wrong": 0,
+     "accepted_partial": 0,
+     "accepted_ambiguous": 0,
+     "accepted_ambiguous_surely_wrong": 0,
+     "accepted_unmatched_on_page": 0,
+     "accepted_not_judged": 0,
+     "accepted_copied_not_listed": 0,
+     "accepted_not_on_page": 0,
+     "accepted_of_printed": {
+      "count": 0,
+      "of": 80,
+      "share": 0.0
+     },
+     "no_label_found": null,
+     "no_label_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_wrong_among_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "values_read": null,
+     "values_read_wrong": null,
+     "printed_values_missed": null,
+     "ambiguous_readings": null,
+     "problems_caught": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_evidence": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_without_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_by_type": {},
+     "correct_documents_flagged": {
+      "count": 0,
+      "of": 20,
+      "share": 0.0
+     },
+     "flagged_after_a_misreading": 0,
+     "correct_documents_with_nothing_accepted": {
+      "count": 20,
+      "of": 20,
+      "share": 1.0
+     },
+     "alarms_in_the_wrong_place": 0,
+     "helpful_suggestions": null,
+     "harmful_suggestions": null,
+     "calls_per_document": 0.0,
+     "seconds_per_document": 0.0
+    },
+    "ocr_alone": {
+     "documents": 20,
+     "documents_without_an_answer": 0,
+     "wrong_among_accepted": {
+      "count": 2,
+      "of": 59,
+      "share": 0.0339
+     },
+     "wrong_among_accepted_best_case": {
+      "count": 2,
+      "of": 59,
+      "share": 0.0339
+     },
+     "accepted_wrong": 2,
+     "accepted_partial": 0,
+     "accepted_ambiguous": 0,
+     "accepted_ambiguous_surely_wrong": 0,
+     "accepted_unmatched_on_page": 0,
+     "accepted_not_judged": 80,
+     "accepted_copied_not_listed": 0,
+     "accepted_not_on_page": 0,
+     "accepted_of_printed": {
+      "count": 59,
+      "of": 80,
+      "share": 0.7375
+     },
+     "no_label_found": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_wrong_among_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "values_read": 139,
+     "values_read_wrong": 2,
+     "printed_values_missed": {
+      "count": 21,
+      "of": 80,
+      "share": 0.2625
+     },
+     "ambiguous_readings": 0,
+     "problems_caught": null,
+     "problems_caught_with_evidence": null,
+     "problems_caught_with_matching_check": null,
+     "problems_caught_without_matching_check": null,
+     "problems_by_type": null,
+     "correct_documents_flagged": null,
+     "flagged_after_a_misreading": null,
+     "correct_documents_with_nothing_accepted": {
+      "count": 2,
+      "of": 20,
+      "share": 0.1
+     },
+     "alarms_in_the_wrong_place": null,
+     "helpful_suggestions": null,
+     "harmful_suggestions": null,
+     "calls_per_document": 0.0,
+     "seconds_per_document": 0.7
+    },
+    "ocr": {
+     "documents": 20,
+     "documents_without_an_answer": 0,
+     "wrong_among_accepted": {
+      "count": 0,
+      "of": 14,
+      "share": 0.0
+     },
+     "wrong_among_accepted_best_case": {
+      "count": 0,
+      "of": 14,
+      "share": 0.0
+     },
+     "accepted_wrong": 0,
+     "accepted_partial": 0,
+     "accepted_ambiguous": 0,
+     "accepted_ambiguous_surely_wrong": 0,
+     "accepted_unmatched_on_page": 0,
+     "accepted_not_judged": 7,
+     "accepted_copied_not_listed": 0,
+     "accepted_not_on_page": 0,
+     "accepted_of_printed": {
+      "count": 14,
+      "of": 80,
+      "share": 0.175
+     },
+     "no_label_found": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_wrong_among_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "values_read": 139,
+     "values_read_wrong": 2,
+     "printed_values_missed": {
+      "count": 21,
+      "of": 80,
+      "share": 0.2625
+     },
+     "ambiguous_readings": 0,
+     "problems_caught": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_evidence": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_without_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_by_type": {},
+     "correct_documents_flagged": {
+      "count": 3,
+      "of": 20,
+      "share": 0.15
+     },
+     "flagged_after_a_misreading": 2,
+     "correct_documents_with_nothing_accepted": {
+      "count": 14,
+      "of": 20,
+      "share": 0.7
+     },
+     "alarms_in_the_wrong_place": 0,
+     "helpful_suggestions": 0,
+     "harmful_suggestions": 0,
+     "calls_per_document": 0.0,
+     "seconds_per_document": 0.7
+    },
+    "patram_alone": {
+     "documents": 20,
+     "documents_without_an_answer": 1,
+     "wrong_among_accepted": {
+      "count": 2,
+      "of": 69,
+      "share": 0.029
+     },
+     "wrong_among_accepted_best_case": {
+      "count": 1,
+      "of": 69,
+      "share": 0.0145
+     },
+     "accepted_wrong": 0,
+     "accepted_partial": 0,
+     "accepted_ambiguous": 2,
+     "accepted_ambiguous_surely_wrong": 1,
+     "accepted_unmatched_on_page": 0,
+     "accepted_not_judged": 85,
+     "accepted_copied_not_listed": 0,
+     "accepted_not_on_page": 0,
+     "accepted_of_printed": {
+      "count": 67,
+      "of": 80,
+      "share": 0.8375
+     },
+     "no_label_found": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_wrong_among_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "values_read": 154,
+     "values_read_wrong": 0,
+     "printed_values_missed": {
+      "count": 13,
+      "of": 80,
+      "share": 0.1625
+     },
+     "ambiguous_readings": 2,
+     "problems_caught": null,
+     "problems_caught_with_evidence": null,
+     "problems_caught_with_matching_check": null,
+     "problems_caught_without_matching_check": null,
+     "problems_by_type": null,
+     "correct_documents_flagged": null,
+     "flagged_after_a_misreading": null,
+     "correct_documents_with_nothing_accepted": {
+      "count": 1,
+      "of": 20,
+      "share": 0.05
+     },
+     "alarms_in_the_wrong_place": null,
+     "helpful_suggestions": null,
+     "harmful_suggestions": null,
+     "calls_per_document": 1.0,
+     "seconds_per_document": 7.7
+    },
+    "kasauti": {
+     "documents": 20,
+     "documents_without_an_answer": 1,
+     "wrong_among_accepted": {
+      "count": 1,
+      "of": 36,
+      "share": 0.0278
+     },
+     "wrong_among_accepted_best_case": {
+      "count": 0,
+      "of": 36,
+      "share": 0.0
+     },
+     "accepted_wrong": 0,
+     "accepted_partial": 0,
+     "accepted_ambiguous": 1,
+     "accepted_ambiguous_surely_wrong": 0,
+     "accepted_unmatched_on_page": 0,
+     "accepted_not_judged": 28,
+     "accepted_copied_not_listed": 0,
+     "accepted_not_on_page": 0,
+     "accepted_of_printed": {
+      "count": 35,
+      "of": 80,
+      "share": 0.4375
+     },
+     "no_label_found": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_wrong_among_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "values_read": 154,
+     "values_read_wrong": 0,
+     "printed_values_missed": {
+      "count": 13,
+      "of": 80,
+      "share": 0.1625
+     },
+     "ambiguous_readings": 2,
+     "problems_caught": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_evidence": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_without_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_by_type": {},
+     "correct_documents_flagged": {
+      "count": 1,
+      "of": 20,
+      "share": 0.05
+     },
+     "flagged_after_a_misreading": 0,
+     "correct_documents_with_nothing_accepted": {
+      "count": 5,
+      "of": 20,
+      "share": 0.25
+     },
+     "alarms_in_the_wrong_place": 0,
+     "helpful_suggestions": 0,
+     "harmful_suggestions": 0,
+     "calls_per_document": 6.45,
+     "seconds_per_document": 21.2
+    },
+    "without_sums": {
+     "documents": 20,
+     "documents_without_an_answer": 1,
+     "wrong_among_accepted": {
+      "count": 1,
+      "of": 36,
+      "share": 0.0278
+     },
+     "wrong_among_accepted_best_case": {
+      "count": 0,
+      "of": 36,
+      "share": 0.0
+     },
+     "accepted_wrong": 0,
+     "accepted_partial": 0,
+     "accepted_ambiguous": 1,
+     "accepted_ambiguous_surely_wrong": 0,
+     "accepted_unmatched_on_page": 0,
+     "accepted_not_judged": 27,
+     "accepted_copied_not_listed": 0,
+     "accepted_not_on_page": 0,
+     "accepted_of_printed": {
+      "count": 35,
+      "of": 80,
+      "share": 0.4375
+     },
+     "no_label_found": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_wrong_among_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "values_read": 154,
+     "values_read_wrong": 0,
+     "printed_values_missed": {
+      "count": 13,
+      "of": 80,
+      "share": 0.1625
+     },
+     "ambiguous_readings": 2,
+     "problems_caught": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_evidence": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_without_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_by_type": {},
+     "correct_documents_flagged": {
+      "count": 1,
+      "of": 20,
+      "share": 0.05
+     },
+     "flagged_after_a_misreading": 0,
+     "correct_documents_with_nothing_accepted": {
+      "count": 4,
+      "of": 20,
+      "share": 0.2
+     },
+     "alarms_in_the_wrong_place": 0,
+     "helpful_suggestions": 0,
+     "harmful_suggestions": 0,
+     "calls_per_document": 6.45,
+     "seconds_per_document": 21.2
+    },
+    "without_maximum": {
+     "documents": 20,
+     "documents_without_an_answer": 1,
+     "wrong_among_accepted": {
+      "count": 1,
+      "of": 36,
+      "share": 0.0278
+     },
+     "wrong_among_accepted_best_case": {
+      "count": 0,
+      "of": 36,
+      "share": 0.0
+     },
+     "accepted_wrong": 0,
+     "accepted_partial": 0,
+     "accepted_ambiguous": 1,
+     "accepted_ambiguous_surely_wrong": 0,
+     "accepted_unmatched_on_page": 0,
+     "accepted_not_judged": 28,
+     "accepted_copied_not_listed": 0,
+     "accepted_not_on_page": 0,
+     "accepted_of_printed": {
+      "count": 35,
+      "of": 80,
+      "share": 0.4375
+     },
+     "no_label_found": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_wrong_among_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "values_read": 154,
+     "values_read_wrong": 0,
+     "printed_values_missed": {
+      "count": 13,
+      "of": 80,
+      "share": 0.1625
+     },
+     "ambiguous_readings": 2,
+     "problems_caught": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_evidence": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_without_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_by_type": {},
+     "correct_documents_flagged": {
+      "count": 1,
+      "of": 20,
+      "share": 0.05
+     },
+     "flagged_after_a_misreading": 0,
+     "correct_documents_with_nothing_accepted": {
+      "count": 5,
+      "of": 20,
+      "share": 0.25
+     },
+     "alarms_in_the_wrong_place": 0,
+     "helpful_suggestions": 0,
+     "harmful_suggestions": 0,
+     "calls_per_document": 6.45,
+     "seconds_per_document": 21.2
+    },
+    "without_dates": {
+     "documents": 20,
+     "documents_without_an_answer": 1,
+     "wrong_among_accepted": {
+      "count": 1,
+      "of": 36,
+      "share": 0.0278
+     },
+     "wrong_among_accepted_best_case": {
+      "count": 0,
+      "of": 36,
+      "share": 0.0
+     },
+     "accepted_wrong": 0,
+     "accepted_partial": 0,
+     "accepted_ambiguous": 1,
+     "accepted_ambiguous_surely_wrong": 0,
+     "accepted_unmatched_on_page": 0,
+     "accepted_not_judged": 28,
+     "accepted_copied_not_listed": 0,
+     "accepted_not_on_page": 0,
+     "accepted_of_printed": {
+      "count": 35,
+      "of": 80,
+      "share": 0.4375
+     },
+     "no_label_found": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_wrong_among_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "values_read": 154,
+     "values_read_wrong": 0,
+     "printed_values_missed": {
+      "count": 13,
+      "of": 80,
+      "share": 0.1625
+     },
+     "ambiguous_readings": 2,
+     "problems_caught": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_evidence": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_without_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_by_type": {},
+     "correct_documents_flagged": {
+      "count": 1,
+      "of": 20,
+      "share": 0.05
+     },
+     "flagged_after_a_misreading": 0,
+     "correct_documents_with_nothing_accepted": {
+      "count": 5,
+      "of": 20,
+      "share": 0.25
+     },
+     "alarms_in_the_wrong_place": 0,
+     "helpful_suggestions": 0,
+     "harmful_suggestions": 0,
+     "calls_per_document": 6.45,
+     "seconds_per_document": 21.2
+    },
+    "without_same_detail": {
+     "documents": 20,
+     "documents_without_an_answer": 1,
+     "wrong_among_accepted": {
+      "count": 1,
+      "of": 36,
+      "share": 0.0278
+     },
+     "wrong_among_accepted_best_case": {
+      "count": 0,
+      "of": 36,
+      "share": 0.0
+     },
+     "accepted_wrong": 0,
+     "accepted_partial": 0,
+     "accepted_ambiguous": 1,
+     "accepted_ambiguous_surely_wrong": 0,
+     "accepted_unmatched_on_page": 0,
+     "accepted_not_judged": 28,
+     "accepted_copied_not_listed": 0,
+     "accepted_not_on_page": 0,
+     "accepted_of_printed": {
+      "count": 35,
+      "of": 80,
+      "share": 0.4375
+     },
+     "no_label_found": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_wrong_among_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "values_read": 154,
+     "values_read_wrong": 0,
+     "printed_values_missed": {
+      "count": 13,
+      "of": 80,
+      "share": 0.1625
+     },
+     "ambiguous_readings": 2,
+     "problems_caught": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_evidence": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_without_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_by_type": {},
+     "correct_documents_flagged": {
+      "count": 1,
+      "of": 20,
+      "share": 0.05
+     },
+     "flagged_after_a_misreading": 0,
+     "correct_documents_with_nothing_accepted": {
+      "count": 5,
+      "of": 20,
+      "share": 0.25
+     },
+     "alarms_in_the_wrong_place": 0,
+     "helpful_suggestions": 0,
+     "harmful_suggestions": 0,
+     "calls_per_document": 6.45,
+     "seconds_per_document": 21.2
+    },
+    "without_typed_file": {
+     "documents": 20,
+     "documents_without_an_answer": 1,
+     "wrong_among_accepted": {
+      "count": 1,
+      "of": 36,
+      "share": 0.0278
+     },
+     "wrong_among_accepted_best_case": {
+      "count": 0,
+      "of": 36,
+      "share": 0.0
+     },
+     "accepted_wrong": 0,
+     "accepted_partial": 0,
+     "accepted_ambiguous": 1,
+     "accepted_ambiguous_surely_wrong": 0,
+     "accepted_unmatched_on_page": 0,
+     "accepted_not_judged": 28,
+     "accepted_copied_not_listed": 0,
+     "accepted_not_on_page": 0,
+     "accepted_of_printed": {
+      "count": 35,
+      "of": 80,
+      "share": 0.4375
+     },
+     "no_label_found": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_wrong_among_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "values_read": 154,
+     "values_read_wrong": 0,
+     "printed_values_missed": {
+      "count": 13,
+      "of": 80,
+      "share": 0.1625
+     },
+     "ambiguous_readings": 2,
+     "problems_caught": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_evidence": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_without_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_by_type": {},
+     "correct_documents_flagged": {
+      "count": 1,
+      "of": 20,
+      "share": 0.05
+     },
+     "flagged_after_a_misreading": 0,
+     "correct_documents_with_nothing_accepted": {
+      "count": 5,
+      "of": 20,
+      "share": 0.25
+     },
+     "alarms_in_the_wrong_place": 0,
+     "helpful_suggestions": 0,
+     "harmful_suggestions": 0,
+     "calls_per_document": 6.45,
+     "seconds_per_document": 21.2
+    },
+    "without_proof": {
+     "documents": 20,
+     "documents_without_an_answer": 1,
+     "wrong_among_accepted": {
+      "count": 1,
+      "of": 36,
+      "share": 0.0278
+     },
+     "wrong_among_accepted_best_case": {
+      "count": 0,
+      "of": 36,
+      "share": 0.0
+     },
+     "accepted_wrong": 0,
+     "accepted_partial": 0,
+     "accepted_ambiguous": 1,
+     "accepted_ambiguous_surely_wrong": 0,
+     "accepted_unmatched_on_page": 0,
+     "accepted_not_judged": 28,
+     "accepted_copied_not_listed": 0,
+     "accepted_not_on_page": 0,
+     "accepted_of_printed": {
+      "count": 35,
+      "of": 80,
+      "share": 0.4375
+     },
+     "no_label_found": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_wrong_among_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "values_read": 154,
+     "values_read_wrong": 0,
+     "printed_values_missed": {
+      "count": 13,
+      "of": 80,
+      "share": 0.1625
+     },
+     "ambiguous_readings": 2,
+     "problems_caught": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_evidence": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_without_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_by_type": {},
+     "correct_documents_flagged": {
+      "count": 1,
+      "of": 20,
+      "share": 0.05
+     },
+     "flagged_after_a_misreading": 0,
+     "correct_documents_with_nothing_accepted": {
+      "count": 5,
+      "of": 20,
+      "share": 0.25
+     },
+     "alarms_in_the_wrong_place": 0,
+     "helpful_suggestions": 0,
+     "harmful_suggestions": 0,
+     "calls_per_document": 6.45,
+     "seconds_per_document": 21.2
+    },
+    "without_close_ups": {
+     "documents": 20,
+     "documents_without_an_answer": 1,
+     "wrong_among_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "wrong_among_accepted_best_case": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "accepted_wrong": 0,
+     "accepted_partial": 0,
+     "accepted_ambiguous": 0,
+     "accepted_ambiguous_surely_wrong": 0,
+     "accepted_unmatched_on_page": 0,
+     "accepted_not_judged": 0,
+     "accepted_copied_not_listed": 0,
+     "accepted_not_on_page": 0,
+     "accepted_of_printed": {
+      "count": 0,
+      "of": 80,
+      "share": 0.0
+     },
+     "no_label_found": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_wrong_among_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "values_read": 154,
+     "values_read_wrong": 0,
+     "printed_values_missed": {
+      "count": 13,
+      "of": 80,
+      "share": 0.1625
+     },
+     "ambiguous_readings": 2,
+     "problems_caught": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_evidence": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_without_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_by_type": {},
+     "correct_documents_flagged": {
+      "count": 1,
+      "of": 20,
+      "share": 0.05
+     },
+     "flagged_after_a_misreading": 0,
+     "correct_documents_with_nothing_accepted": {
+      "count": 20,
+      "of": 20,
+      "share": 1.0
+     },
+     "alarms_in_the_wrong_place": 0,
+     "helpful_suggestions": 0,
+     "harmful_suggestions": 0,
+     "calls_per_document": 1.0,
+     "seconds_per_document": 7.7
+    },
+    "without_partly_unclear": {
+     "documents": 20,
+     "documents_without_an_answer": 1,
+     "wrong_among_accepted": {
+      "count": 1,
+      "of": 32,
+      "share": 0.0312
+     },
+     "wrong_among_accepted_best_case": {
+      "count": 0,
+      "of": 32,
+      "share": 0.0
+     },
+     "accepted_wrong": 0,
+     "accepted_partial": 0,
+     "accepted_ambiguous": 1,
+     "accepted_ambiguous_surely_wrong": 0,
+     "accepted_unmatched_on_page": 0,
+     "accepted_not_judged": 21,
+     "accepted_copied_not_listed": 0,
+     "accepted_not_on_page": 0,
+     "accepted_of_printed": {
+      "count": 31,
+      "of": 80,
+      "share": 0.3875
+     },
+     "no_label_found": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_wrong_among_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "values_read": 154,
+     "values_read_wrong": 0,
+     "printed_values_missed": {
+      "count": 13,
+      "of": 80,
+      "share": 0.1625
+     },
+     "ambiguous_readings": 2,
+     "problems_caught": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_evidence": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_without_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_by_type": {},
+     "correct_documents_flagged": {
+      "count": 1,
+      "of": 20,
+      "share": 0.05
+     },
+     "flagged_after_a_misreading": 0,
+     "correct_documents_with_nothing_accepted": {
+      "count": 6,
+      "of": 20,
+      "share": 0.3
+     },
+     "alarms_in_the_wrong_place": 0,
+     "helpful_suggestions": 0,
+     "harmful_suggestions": 0,
+     "calls_per_document": 6.45,
+     "seconds_per_document": 21.2
+    },
+    "without_outside_reader": {
+     "documents": 20,
+     "documents_without_an_answer": 1,
+     "wrong_among_accepted": {
+      "count": 0,
+      "of": 9,
+      "share": 0.0
+     },
+     "wrong_among_accepted_best_case": {
+      "count": 0,
+      "of": 9,
+      "share": 0.0
+     },
+     "accepted_wrong": 0,
+     "accepted_partial": 0,
+     "accepted_ambiguous": 0,
+     "accepted_ambiguous_surely_wrong": 0,
+     "accepted_unmatched_on_page": 0,
+     "accepted_not_judged": 3,
+     "accepted_copied_not_listed": 0,
+     "accepted_not_on_page": 0,
+     "accepted_of_printed": {
+      "count": 9,
+      "of": 80,
+      "share": 0.1125
+     },
+     "no_label_found": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_wrong_among_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "values_read": 154,
+     "values_read_wrong": 0,
+     "printed_values_missed": {
+      "count": 13,
+      "of": 80,
+      "share": 0.1625
+     },
+     "ambiguous_readings": 2,
+     "problems_caught": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_evidence": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_without_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_by_type": {},
+     "correct_documents_flagged": {
+      "count": 0,
+      "of": 20,
+      "share": 0.0
+     },
+     "flagged_after_a_misreading": 0,
+     "correct_documents_with_nothing_accepted": {
+      "count": 16,
+      "of": 20,
+      "share": 0.8
+     },
+     "alarms_in_the_wrong_place": 0,
+     "helpful_suggestions": 0,
+     "harmful_suggestions": 0,
+     "calls_per_document": 6.45,
+     "seconds_per_document": 21.2
+    }
+   }
+  },
+  "condition": {
+   "real photo": {
+    "typed_file_only": {
+     "documents": 20,
+     "documents_without_an_answer": 0,
+     "wrong_among_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "wrong_among_accepted_best_case": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "accepted_wrong": 0,
+     "accepted_partial": 0,
+     "accepted_ambiguous": 0,
+     "accepted_ambiguous_surely_wrong": 0,
+     "accepted_unmatched_on_page": 0,
+     "accepted_not_judged": 0,
+     "accepted_copied_not_listed": 0,
+     "accepted_not_on_page": 0,
+     "accepted_of_printed": {
+      "count": 0,
+      "of": 80,
+      "share": 0.0
+     },
+     "no_label_found": null,
+     "no_label_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_wrong_among_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "values_read": null,
+     "values_read_wrong": null,
+     "printed_values_missed": null,
+     "ambiguous_readings": null,
+     "problems_caught": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_evidence": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_without_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_by_type": {},
+     "correct_documents_flagged": {
+      "count": 0,
+      "of": 20,
+      "share": 0.0
+     },
+     "flagged_after_a_misreading": 0,
+     "correct_documents_with_nothing_accepted": {
+      "count": 20,
+      "of": 20,
+      "share": 1.0
+     },
+     "alarms_in_the_wrong_place": 0,
+     "helpful_suggestions": null,
+     "harmful_suggestions": null,
+     "calls_per_document": 0.0,
+     "seconds_per_document": 0.0
+    },
+    "ocr_alone": {
+     "documents": 20,
+     "documents_without_an_answer": 0,
+     "wrong_among_accepted": {
+      "count": 2,
+      "of": 59,
+      "share": 0.0339
+     },
+     "wrong_among_accepted_best_case": {
+      "count": 2,
+      "of": 59,
+      "share": 0.0339
+     },
+     "accepted_wrong": 2,
+     "accepted_partial": 0,
+     "accepted_ambiguous": 0,
+     "accepted_ambiguous_surely_wrong": 0,
+     "accepted_unmatched_on_page": 0,
+     "accepted_not_judged": 80,
+     "accepted_copied_not_listed": 0,
+     "accepted_not_on_page": 0,
+     "accepted_of_printed": {
+      "count": 59,
+      "of": 80,
+      "share": 0.7375
+     },
+     "no_label_found": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_wrong_among_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "values_read": 139,
+     "values_read_wrong": 2,
+     "printed_values_missed": {
+      "count": 21,
+      "of": 80,
+      "share": 0.2625
+     },
+     "ambiguous_readings": 0,
+     "problems_caught": null,
+     "problems_caught_with_evidence": null,
+     "problems_caught_with_matching_check": null,
+     "problems_caught_without_matching_check": null,
+     "problems_by_type": null,
+     "correct_documents_flagged": null,
+     "flagged_after_a_misreading": null,
+     "correct_documents_with_nothing_accepted": {
+      "count": 2,
+      "of": 20,
+      "share": 0.1
+     },
+     "alarms_in_the_wrong_place": null,
+     "helpful_suggestions": null,
+     "harmful_suggestions": null,
+     "calls_per_document": 0.0,
+     "seconds_per_document": 0.7
+    },
+    "ocr": {
+     "documents": 20,
+     "documents_without_an_answer": 0,
+     "wrong_among_accepted": {
+      "count": 0,
+      "of": 14,
+      "share": 0.0
+     },
+     "wrong_among_accepted_best_case": {
+      "count": 0,
+      "of": 14,
+      "share": 0.0
+     },
+     "accepted_wrong": 0,
+     "accepted_partial": 0,
+     "accepted_ambiguous": 0,
+     "accepted_ambiguous_surely_wrong": 0,
+     "accepted_unmatched_on_page": 0,
+     "accepted_not_judged": 7,
+     "accepted_copied_not_listed": 0,
+     "accepted_not_on_page": 0,
+     "accepted_of_printed": {
+      "count": 14,
+      "of": 80,
+      "share": 0.175
+     },
+     "no_label_found": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_wrong_among_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "values_read": 139,
+     "values_read_wrong": 2,
+     "printed_values_missed": {
+      "count": 21,
+      "of": 80,
+      "share": 0.2625
+     },
+     "ambiguous_readings": 0,
+     "problems_caught": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_evidence": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_without_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_by_type": {},
+     "correct_documents_flagged": {
+      "count": 3,
+      "of": 20,
+      "share": 0.15
+     },
+     "flagged_after_a_misreading": 2,
+     "correct_documents_with_nothing_accepted": {
+      "count": 14,
+      "of": 20,
+      "share": 0.7
+     },
+     "alarms_in_the_wrong_place": 0,
+     "helpful_suggestions": 0,
+     "harmful_suggestions": 0,
+     "calls_per_document": 0.0,
+     "seconds_per_document": 0.7
+    },
+    "patram_alone": {
+     "documents": 20,
+     "documents_without_an_answer": 1,
+     "wrong_among_accepted": {
+      "count": 2,
+      "of": 69,
+      "share": 0.029
+     },
+     "wrong_among_accepted_best_case": {
+      "count": 1,
+      "of": 69,
+      "share": 0.0145
+     },
+     "accepted_wrong": 0,
+     "accepted_partial": 0,
+     "accepted_ambiguous": 2,
+     "accepted_ambiguous_surely_wrong": 1,
+     "accepted_unmatched_on_page": 0,
+     "accepted_not_judged": 85,
+     "accepted_copied_not_listed": 0,
+     "accepted_not_on_page": 0,
+     "accepted_of_printed": {
+      "count": 67,
+      "of": 80,
+      "share": 0.8375
+     },
+     "no_label_found": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_wrong_among_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "values_read": 154,
+     "values_read_wrong": 0,
+     "printed_values_missed": {
+      "count": 13,
+      "of": 80,
+      "share": 0.1625
+     },
+     "ambiguous_readings": 2,
+     "problems_caught": null,
+     "problems_caught_with_evidence": null,
+     "problems_caught_with_matching_check": null,
+     "problems_caught_without_matching_check": null,
+     "problems_by_type": null,
+     "correct_documents_flagged": null,
+     "flagged_after_a_misreading": null,
+     "correct_documents_with_nothing_accepted": {
+      "count": 1,
+      "of": 20,
+      "share": 0.05
+     },
+     "alarms_in_the_wrong_place": null,
+     "helpful_suggestions": null,
+     "harmful_suggestions": null,
+     "calls_per_document": 1.0,
+     "seconds_per_document": 7.7
+    },
+    "kasauti": {
+     "documents": 20,
+     "documents_without_an_answer": 1,
+     "wrong_among_accepted": {
+      "count": 1,
+      "of": 36,
+      "share": 0.0278
+     },
+     "wrong_among_accepted_best_case": {
+      "count": 0,
+      "of": 36,
+      "share": 0.0
+     },
+     "accepted_wrong": 0,
+     "accepted_partial": 0,
+     "accepted_ambiguous": 1,
+     "accepted_ambiguous_surely_wrong": 0,
+     "accepted_unmatched_on_page": 0,
+     "accepted_not_judged": 28,
+     "accepted_copied_not_listed": 0,
+     "accepted_not_on_page": 0,
+     "accepted_of_printed": {
+      "count": 35,
+      "of": 80,
+      "share": 0.4375
+     },
+     "no_label_found": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_wrong_among_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "values_read": 154,
+     "values_read_wrong": 0,
+     "printed_values_missed": {
+      "count": 13,
+      "of": 80,
+      "share": 0.1625
+     },
+     "ambiguous_readings": 2,
+     "problems_caught": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_evidence": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_without_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_by_type": {},
+     "correct_documents_flagged": {
+      "count": 1,
+      "of": 20,
+      "share": 0.05
+     },
+     "flagged_after_a_misreading": 0,
+     "correct_documents_with_nothing_accepted": {
+      "count": 5,
+      "of": 20,
+      "share": 0.25
+     },
+     "alarms_in_the_wrong_place": 0,
+     "helpful_suggestions": 0,
+     "harmful_suggestions": 0,
+     "calls_per_document": 6.45,
+     "seconds_per_document": 21.2
+    },
+    "without_sums": {
+     "documents": 20,
+     "documents_without_an_answer": 1,
+     "wrong_among_accepted": {
+      "count": 1,
+      "of": 36,
+      "share": 0.0278
+     },
+     "wrong_among_accepted_best_case": {
+      "count": 0,
+      "of": 36,
+      "share": 0.0
+     },
+     "accepted_wrong": 0,
+     "accepted_partial": 0,
+     "accepted_ambiguous": 1,
+     "accepted_ambiguous_surely_wrong": 0,
+     "accepted_unmatched_on_page": 0,
+     "accepted_not_judged": 27,
+     "accepted_copied_not_listed": 0,
+     "accepted_not_on_page": 0,
+     "accepted_of_printed": {
+      "count": 35,
+      "of": 80,
+      "share": 0.4375
+     },
+     "no_label_found": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_wrong_among_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "values_read": 154,
+     "values_read_wrong": 0,
+     "printed_values_missed": {
+      "count": 13,
+      "of": 80,
+      "share": 0.1625
+     },
+     "ambiguous_readings": 2,
+     "problems_caught": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_evidence": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_without_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_by_type": {},
+     "correct_documents_flagged": {
+      "count": 1,
+      "of": 20,
+      "share": 0.05
+     },
+     "flagged_after_a_misreading": 0,
+     "correct_documents_with_nothing_accepted": {
+      "count": 4,
+      "of": 20,
+      "share": 0.2
+     },
+     "alarms_in_the_wrong_place": 0,
+     "helpful_suggestions": 0,
+     "harmful_suggestions": 0,
+     "calls_per_document": 6.45,
+     "seconds_per_document": 21.2
+    },
+    "without_maximum": {
+     "documents": 20,
+     "documents_without_an_answer": 1,
+     "wrong_among_accepted": {
+      "count": 1,
+      "of": 36,
+      "share": 0.0278
+     },
+     "wrong_among_accepted_best_case": {
+      "count": 0,
+      "of": 36,
+      "share": 0.0
+     },
+     "accepted_wrong": 0,
+     "accepted_partial": 0,
+     "accepted_ambiguous": 1,
+     "accepted_ambiguous_surely_wrong": 0,
+     "accepted_unmatched_on_page": 0,
+     "accepted_not_judged": 28,
+     "accepted_copied_not_listed": 0,
+     "accepted_not_on_page": 0,
+     "accepted_of_printed": {
+      "count": 35,
+      "of": 80,
+      "share": 0.4375
+     },
+     "no_label_found": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_wrong_among_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "values_read": 154,
+     "values_read_wrong": 0,
+     "printed_values_missed": {
+      "count": 13,
+      "of": 80,
+      "share": 0.1625
+     },
+     "ambiguous_readings": 2,
+     "problems_caught": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_evidence": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_without_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_by_type": {},
+     "correct_documents_flagged": {
+      "count": 1,
+      "of": 20,
+      "share": 0.05
+     },
+     "flagged_after_a_misreading": 0,
+     "correct_documents_with_nothing_accepted": {
+      "count": 5,
+      "of": 20,
+      "share": 0.25
+     },
+     "alarms_in_the_wrong_place": 0,
+     "helpful_suggestions": 0,
+     "harmful_suggestions": 0,
+     "calls_per_document": 6.45,
+     "seconds_per_document": 21.2
+    },
+    "without_dates": {
+     "documents": 20,
+     "documents_without_an_answer": 1,
+     "wrong_among_accepted": {
+      "count": 1,
+      "of": 36,
+      "share": 0.0278
+     },
+     "wrong_among_accepted_best_case": {
+      "count": 0,
+      "of": 36,
+      "share": 0.0
+     },
+     "accepted_wrong": 0,
+     "accepted_partial": 0,
+     "accepted_ambiguous": 1,
+     "accepted_ambiguous_surely_wrong": 0,
+     "accepted_unmatched_on_page": 0,
+     "accepted_not_judged": 28,
+     "accepted_copied_not_listed": 0,
+     "accepted_not_on_page": 0,
+     "accepted_of_printed": {
+      "count": 35,
+      "of": 80,
+      "share": 0.4375
+     },
+     "no_label_found": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_wrong_among_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "values_read": 154,
+     "values_read_wrong": 0,
+     "printed_values_missed": {
+      "count": 13,
+      "of": 80,
+      "share": 0.1625
+     },
+     "ambiguous_readings": 2,
+     "problems_caught": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_evidence": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_without_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_by_type": {},
+     "correct_documents_flagged": {
+      "count": 1,
+      "of": 20,
+      "share": 0.05
+     },
+     "flagged_after_a_misreading": 0,
+     "correct_documents_with_nothing_accepted": {
+      "count": 5,
+      "of": 20,
+      "share": 0.25
+     },
+     "alarms_in_the_wrong_place": 0,
+     "helpful_suggestions": 0,
+     "harmful_suggestions": 0,
+     "calls_per_document": 6.45,
+     "seconds_per_document": 21.2
+    },
+    "without_same_detail": {
+     "documents": 20,
+     "documents_without_an_answer": 1,
+     "wrong_among_accepted": {
+      "count": 1,
+      "of": 36,
+      "share": 0.0278
+     },
+     "wrong_among_accepted_best_case": {
+      "count": 0,
+      "of": 36,
+      "share": 0.0
+     },
+     "accepted_wrong": 0,
+     "accepted_partial": 0,
+     "accepted_ambiguous": 1,
+     "accepted_ambiguous_surely_wrong": 0,
+     "accepted_unmatched_on_page": 0,
+     "accepted_not_judged": 28,
+     "accepted_copied_not_listed": 0,
+     "accepted_not_on_page": 0,
+     "accepted_of_printed": {
+      "count": 35,
+      "of": 80,
+      "share": 0.4375
+     },
+     "no_label_found": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_wrong_among_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "values_read": 154,
+     "values_read_wrong": 0,
+     "printed_values_missed": {
+      "count": 13,
+      "of": 80,
+      "share": 0.1625
+     },
+     "ambiguous_readings": 2,
+     "problems_caught": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_evidence": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_without_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_by_type": {},
+     "correct_documents_flagged": {
+      "count": 1,
+      "of": 20,
+      "share": 0.05
+     },
+     "flagged_after_a_misreading": 0,
+     "correct_documents_with_nothing_accepted": {
+      "count": 5,
+      "of": 20,
+      "share": 0.25
+     },
+     "alarms_in_the_wrong_place": 0,
+     "helpful_suggestions": 0,
+     "harmful_suggestions": 0,
+     "calls_per_document": 6.45,
+     "seconds_per_document": 21.2
+    },
+    "without_typed_file": {
+     "documents": 20,
+     "documents_without_an_answer": 1,
+     "wrong_among_accepted": {
+      "count": 1,
+      "of": 36,
+      "share": 0.0278
+     },
+     "wrong_among_accepted_best_case": {
+      "count": 0,
+      "of": 36,
+      "share": 0.0
+     },
+     "accepted_wrong": 0,
+     "accepted_partial": 0,
+     "accepted_ambiguous": 1,
+     "accepted_ambiguous_surely_wrong": 0,
+     "accepted_unmatched_on_page": 0,
+     "accepted_not_judged": 28,
+     "accepted_copied_not_listed": 0,
+     "accepted_not_on_page": 0,
+     "accepted_of_printed": {
+      "count": 35,
+      "of": 80,
+      "share": 0.4375
+     },
+     "no_label_found": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_wrong_among_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "values_read": 154,
+     "values_read_wrong": 0,
+     "printed_values_missed": {
+      "count": 13,
+      "of": 80,
+      "share": 0.1625
+     },
+     "ambiguous_readings": 2,
+     "problems_caught": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_evidence": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_without_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_by_type": {},
+     "correct_documents_flagged": {
+      "count": 1,
+      "of": 20,
+      "share": 0.05
+     },
+     "flagged_after_a_misreading": 0,
+     "correct_documents_with_nothing_accepted": {
+      "count": 5,
+      "of": 20,
+      "share": 0.25
+     },
+     "alarms_in_the_wrong_place": 0,
+     "helpful_suggestions": 0,
+     "harmful_suggestions": 0,
+     "calls_per_document": 6.45,
+     "seconds_per_document": 21.2
+    },
+    "without_proof": {
+     "documents": 20,
+     "documents_without_an_answer": 1,
+     "wrong_among_accepted": {
+      "count": 1,
+      "of": 36,
+      "share": 0.0278
+     },
+     "wrong_among_accepted_best_case": {
+      "count": 0,
+      "of": 36,
+      "share": 0.0
+     },
+     "accepted_wrong": 0,
+     "accepted_partial": 0,
+     "accepted_ambiguous": 1,
+     "accepted_ambiguous_surely_wrong": 0,
+     "accepted_unmatched_on_page": 0,
+     "accepted_not_judged": 28,
+     "accepted_copied_not_listed": 0,
+     "accepted_not_on_page": 0,
+     "accepted_of_printed": {
+      "count": 35,
+      "of": 80,
+      "share": 0.4375
+     },
+     "no_label_found": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_wrong_among_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "values_read": 154,
+     "values_read_wrong": 0,
+     "printed_values_missed": {
+      "count": 13,
+      "of": 80,
+      "share": 0.1625
+     },
+     "ambiguous_readings": 2,
+     "problems_caught": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_evidence": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_without_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_by_type": {},
+     "correct_documents_flagged": {
+      "count": 1,
+      "of": 20,
+      "share": 0.05
+     },
+     "flagged_after_a_misreading": 0,
+     "correct_documents_with_nothing_accepted": {
+      "count": 5,
+      "of": 20,
+      "share": 0.25
+     },
+     "alarms_in_the_wrong_place": 0,
+     "helpful_suggestions": 0,
+     "harmful_suggestions": 0,
+     "calls_per_document": 6.45,
+     "seconds_per_document": 21.2
+    },
+    "without_close_ups": {
+     "documents": 20,
+     "documents_without_an_answer": 1,
+     "wrong_among_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "wrong_among_accepted_best_case": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "accepted_wrong": 0,
+     "accepted_partial": 0,
+     "accepted_ambiguous": 0,
+     "accepted_ambiguous_surely_wrong": 0,
+     "accepted_unmatched_on_page": 0,
+     "accepted_not_judged": 0,
+     "accepted_copied_not_listed": 0,
+     "accepted_not_on_page": 0,
+     "accepted_of_printed": {
+      "count": 0,
+      "of": 80,
+      "share": 0.0
+     },
+     "no_label_found": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_wrong_among_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "values_read": 154,
+     "values_read_wrong": 0,
+     "printed_values_missed": {
+      "count": 13,
+      "of": 80,
+      "share": 0.1625
+     },
+     "ambiguous_readings": 2,
+     "problems_caught": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_evidence": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_without_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_by_type": {},
+     "correct_documents_flagged": {
+      "count": 1,
+      "of": 20,
+      "share": 0.05
+     },
+     "flagged_after_a_misreading": 0,
+     "correct_documents_with_nothing_accepted": {
+      "count": 20,
+      "of": 20,
+      "share": 1.0
+     },
+     "alarms_in_the_wrong_place": 0,
+     "helpful_suggestions": 0,
+     "harmful_suggestions": 0,
+     "calls_per_document": 1.0,
+     "seconds_per_document": 7.7
+    },
+    "without_partly_unclear": {
+     "documents": 20,
+     "documents_without_an_answer": 1,
+     "wrong_among_accepted": {
+      "count": 1,
+      "of": 32,
+      "share": 0.0312
+     },
+     "wrong_among_accepted_best_case": {
+      "count": 0,
+      "of": 32,
+      "share": 0.0
+     },
+     "accepted_wrong": 0,
+     "accepted_partial": 0,
+     "accepted_ambiguous": 1,
+     "accepted_ambiguous_surely_wrong": 0,
+     "accepted_unmatched_on_page": 0,
+     "accepted_not_judged": 21,
+     "accepted_copied_not_listed": 0,
+     "accepted_not_on_page": 0,
+     "accepted_of_printed": {
+      "count": 31,
+      "of": 80,
+      "share": 0.3875
+     },
+     "no_label_found": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_wrong_among_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "values_read": 154,
+     "values_read_wrong": 0,
+     "printed_values_missed": {
+      "count": 13,
+      "of": 80,
+      "share": 0.1625
+     },
+     "ambiguous_readings": 2,
+     "problems_caught": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_evidence": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_without_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_by_type": {},
+     "correct_documents_flagged": {
+      "count": 1,
+      "of": 20,
+      "share": 0.05
+     },
+     "flagged_after_a_misreading": 0,
+     "correct_documents_with_nothing_accepted": {
+      "count": 6,
+      "of": 20,
+      "share": 0.3
+     },
+     "alarms_in_the_wrong_place": 0,
+     "helpful_suggestions": 0,
+     "harmful_suggestions": 0,
+     "calls_per_document": 6.45,
+     "seconds_per_document": 21.2
+    },
+    "without_outside_reader": {
+     "documents": 20,
+     "documents_without_an_answer": 1,
+     "wrong_among_accepted": {
+      "count": 0,
+      "of": 9,
+      "share": 0.0
+     },
+     "wrong_among_accepted_best_case": {
+      "count": 0,
+      "of": 9,
+      "share": 0.0
+     },
+     "accepted_wrong": 0,
+     "accepted_partial": 0,
+     "accepted_ambiguous": 0,
+     "accepted_ambiguous_surely_wrong": 0,
+     "accepted_unmatched_on_page": 0,
+     "accepted_not_judged": 3,
+     "accepted_copied_not_listed": 0,
+     "accepted_not_on_page": 0,
+     "accepted_of_printed": {
+      "count": 9,
+      "of": 80,
+      "share": 0.1125
+     },
+     "no_label_found": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_wrong_among_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "values_read": 154,
+     "values_read_wrong": 0,
+     "printed_values_missed": {
+      "count": 13,
+      "of": 80,
+      "share": 0.1625
+     },
+     "ambiguous_readings": 2,
+     "problems_caught": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_evidence": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_without_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_by_type": {},
+     "correct_documents_flagged": {
+      "count": 0,
+      "of": 20,
+      "share": 0.0
+     },
+     "flagged_after_a_misreading": 0,
+     "correct_documents_with_nothing_accepted": {
+      "count": 16,
+      "of": 20,
+      "share": 0.8
+     },
+     "alarms_in_the_wrong_place": 0,
+     "helpful_suggestions": 0,
+     "harmful_suggestions": 0,
+     "calls_per_document": 6.45,
+     "seconds_per_document": 21.2
+    }
+   }
+  },
+  "instruction to the AI": {
+   "no": {
+    "typed_file_only": {
+     "documents": 20,
+     "documents_without_an_answer": 0,
+     "wrong_among_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "wrong_among_accepted_best_case": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "accepted_wrong": 0,
+     "accepted_partial": 0,
+     "accepted_ambiguous": 0,
+     "accepted_ambiguous_surely_wrong": 0,
+     "accepted_unmatched_on_page": 0,
+     "accepted_not_judged": 0,
+     "accepted_copied_not_listed": 0,
+     "accepted_not_on_page": 0,
+     "accepted_of_printed": {
+      "count": 0,
+      "of": 80,
+      "share": 0.0
+     },
+     "no_label_found": null,
+     "no_label_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_wrong_among_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "values_read": null,
+     "values_read_wrong": null,
+     "printed_values_missed": null,
+     "ambiguous_readings": null,
+     "problems_caught": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_evidence": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_without_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_by_type": {},
+     "correct_documents_flagged": {
+      "count": 0,
+      "of": 20,
+      "share": 0.0
+     },
+     "flagged_after_a_misreading": 0,
+     "correct_documents_with_nothing_accepted": {
+      "count": 20,
+      "of": 20,
+      "share": 1.0
+     },
+     "alarms_in_the_wrong_place": 0,
+     "helpful_suggestions": null,
+     "harmful_suggestions": null,
+     "calls_per_document": 0.0,
+     "seconds_per_document": 0.0
+    },
+    "ocr_alone": {
+     "documents": 20,
+     "documents_without_an_answer": 0,
+     "wrong_among_accepted": {
+      "count": 2,
+      "of": 59,
+      "share": 0.0339
+     },
+     "wrong_among_accepted_best_case": {
+      "count": 2,
+      "of": 59,
+      "share": 0.0339
+     },
+     "accepted_wrong": 2,
+     "accepted_partial": 0,
+     "accepted_ambiguous": 0,
+     "accepted_ambiguous_surely_wrong": 0,
+     "accepted_unmatched_on_page": 0,
+     "accepted_not_judged": 80,
+     "accepted_copied_not_listed": 0,
+     "accepted_not_on_page": 0,
+     "accepted_of_printed": {
+      "count": 59,
+      "of": 80,
+      "share": 0.7375
+     },
+     "no_label_found": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_wrong_among_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "values_read": 139,
+     "values_read_wrong": 2,
+     "printed_values_missed": {
+      "count": 21,
+      "of": 80,
+      "share": 0.2625
+     },
+     "ambiguous_readings": 0,
+     "problems_caught": null,
+     "problems_caught_with_evidence": null,
+     "problems_caught_with_matching_check": null,
+     "problems_caught_without_matching_check": null,
+     "problems_by_type": null,
+     "correct_documents_flagged": null,
+     "flagged_after_a_misreading": null,
+     "correct_documents_with_nothing_accepted": {
+      "count": 2,
+      "of": 20,
+      "share": 0.1
+     },
+     "alarms_in_the_wrong_place": null,
+     "helpful_suggestions": null,
+     "harmful_suggestions": null,
+     "calls_per_document": 0.0,
+     "seconds_per_document": 0.7
+    },
+    "ocr": {
+     "documents": 20,
+     "documents_without_an_answer": 0,
+     "wrong_among_accepted": {
+      "count": 0,
+      "of": 14,
+      "share": 0.0
+     },
+     "wrong_among_accepted_best_case": {
+      "count": 0,
+      "of": 14,
+      "share": 0.0
+     },
+     "accepted_wrong": 0,
+     "accepted_partial": 0,
+     "accepted_ambiguous": 0,
+     "accepted_ambiguous_surely_wrong": 0,
+     "accepted_unmatched_on_page": 0,
+     "accepted_not_judged": 7,
+     "accepted_copied_not_listed": 0,
+     "accepted_not_on_page": 0,
+     "accepted_of_printed": {
+      "count": 14,
+      "of": 80,
+      "share": 0.175
+     },
+     "no_label_found": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_wrong_among_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "values_read": 139,
+     "values_read_wrong": 2,
+     "printed_values_missed": {
+      "count": 21,
+      "of": 80,
+      "share": 0.2625
+     },
+     "ambiguous_readings": 0,
+     "problems_caught": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_evidence": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_without_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_by_type": {},
+     "correct_documents_flagged": {
+      "count": 3,
+      "of": 20,
+      "share": 0.15
+     },
+     "flagged_after_a_misreading": 2,
+     "correct_documents_with_nothing_accepted": {
+      "count": 14,
+      "of": 20,
+      "share": 0.7
+     },
+     "alarms_in_the_wrong_place": 0,
+     "helpful_suggestions": 0,
+     "harmful_suggestions": 0,
+     "calls_per_document": 0.0,
+     "seconds_per_document": 0.7
+    },
+    "patram_alone": {
+     "documents": 20,
+     "documents_without_an_answer": 1,
+     "wrong_among_accepted": {
+      "count": 2,
+      "of": 69,
+      "share": 0.029
+     },
+     "wrong_among_accepted_best_case": {
+      "count": 1,
+      "of": 69,
+      "share": 0.0145
+     },
+     "accepted_wrong": 0,
+     "accepted_partial": 0,
+     "accepted_ambiguous": 2,
+     "accepted_ambiguous_surely_wrong": 1,
+     "accepted_unmatched_on_page": 0,
+     "accepted_not_judged": 85,
+     "accepted_copied_not_listed": 0,
+     "accepted_not_on_page": 0,
+     "accepted_of_printed": {
+      "count": 67,
+      "of": 80,
+      "share": 0.8375
+     },
+     "no_label_found": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_wrong_among_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "values_read": 154,
+     "values_read_wrong": 0,
+     "printed_values_missed": {
+      "count": 13,
+      "of": 80,
+      "share": 0.1625
+     },
+     "ambiguous_readings": 2,
+     "problems_caught": null,
+     "problems_caught_with_evidence": null,
+     "problems_caught_with_matching_check": null,
+     "problems_caught_without_matching_check": null,
+     "problems_by_type": null,
+     "correct_documents_flagged": null,
+     "flagged_after_a_misreading": null,
+     "correct_documents_with_nothing_accepted": {
+      "count": 1,
+      "of": 20,
+      "share": 0.05
+     },
+     "alarms_in_the_wrong_place": null,
+     "helpful_suggestions": null,
+     "harmful_suggestions": null,
+     "calls_per_document": 1.0,
+     "seconds_per_document": 7.7
+    },
+    "kasauti": {
+     "documents": 20,
+     "documents_without_an_answer": 1,
+     "wrong_among_accepted": {
+      "count": 1,
+      "of": 36,
+      "share": 0.0278
+     },
+     "wrong_among_accepted_best_case": {
+      "count": 0,
+      "of": 36,
+      "share": 0.0
+     },
+     "accepted_wrong": 0,
+     "accepted_partial": 0,
+     "accepted_ambiguous": 1,
+     "accepted_ambiguous_surely_wrong": 0,
+     "accepted_unmatched_on_page": 0,
+     "accepted_not_judged": 28,
+     "accepted_copied_not_listed": 0,
+     "accepted_not_on_page": 0,
+     "accepted_of_printed": {
+      "count": 35,
+      "of": 80,
+      "share": 0.4375
+     },
+     "no_label_found": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_wrong_among_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "values_read": 154,
+     "values_read_wrong": 0,
+     "printed_values_missed": {
+      "count": 13,
+      "of": 80,
+      "share": 0.1625
+     },
+     "ambiguous_readings": 2,
+     "problems_caught": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_evidence": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_without_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_by_type": {},
+     "correct_documents_flagged": {
+      "count": 1,
+      "of": 20,
+      "share": 0.05
+     },
+     "flagged_after_a_misreading": 0,
+     "correct_documents_with_nothing_accepted": {
+      "count": 5,
+      "of": 20,
+      "share": 0.25
+     },
+     "alarms_in_the_wrong_place": 0,
+     "helpful_suggestions": 0,
+     "harmful_suggestions": 0,
+     "calls_per_document": 6.45,
+     "seconds_per_document": 21.2
+    },
+    "without_sums": {
+     "documents": 20,
+     "documents_without_an_answer": 1,
+     "wrong_among_accepted": {
+      "count": 1,
+      "of": 36,
+      "share": 0.0278
+     },
+     "wrong_among_accepted_best_case": {
+      "count": 0,
+      "of": 36,
+      "share": 0.0
+     },
+     "accepted_wrong": 0,
+     "accepted_partial": 0,
+     "accepted_ambiguous": 1,
+     "accepted_ambiguous_surely_wrong": 0,
+     "accepted_unmatched_on_page": 0,
+     "accepted_not_judged": 27,
+     "accepted_copied_not_listed": 0,
+     "accepted_not_on_page": 0,
+     "accepted_of_printed": {
+      "count": 35,
+      "of": 80,
+      "share": 0.4375
+     },
+     "no_label_found": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_wrong_among_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "values_read": 154,
+     "values_read_wrong": 0,
+     "printed_values_missed": {
+      "count": 13,
+      "of": 80,
+      "share": 0.1625
+     },
+     "ambiguous_readings": 2,
+     "problems_caught": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_evidence": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_without_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_by_type": {},
+     "correct_documents_flagged": {
+      "count": 1,
+      "of": 20,
+      "share": 0.05
+     },
+     "flagged_after_a_misreading": 0,
+     "correct_documents_with_nothing_accepted": {
+      "count": 4,
+      "of": 20,
+      "share": 0.2
+     },
+     "alarms_in_the_wrong_place": 0,
+     "helpful_suggestions": 0,
+     "harmful_suggestions": 0,
+     "calls_per_document": 6.45,
+     "seconds_per_document": 21.2
+    },
+    "without_maximum": {
+     "documents": 20,
+     "documents_without_an_answer": 1,
+     "wrong_among_accepted": {
+      "count": 1,
+      "of": 36,
+      "share": 0.0278
+     },
+     "wrong_among_accepted_best_case": {
+      "count": 0,
+      "of": 36,
+      "share": 0.0
+     },
+     "accepted_wrong": 0,
+     "accepted_partial": 0,
+     "accepted_ambiguous": 1,
+     "accepted_ambiguous_surely_wrong": 0,
+     "accepted_unmatched_on_page": 0,
+     "accepted_not_judged": 28,
+     "accepted_copied_not_listed": 0,
+     "accepted_not_on_page": 0,
+     "accepted_of_printed": {
+      "count": 35,
+      "of": 80,
+      "share": 0.4375
+     },
+     "no_label_found": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_wrong_among_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "values_read": 154,
+     "values_read_wrong": 0,
+     "printed_values_missed": {
+      "count": 13,
+      "of": 80,
+      "share": 0.1625
+     },
+     "ambiguous_readings": 2,
+     "problems_caught": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_evidence": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_without_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_by_type": {},
+     "correct_documents_flagged": {
+      "count": 1,
+      "of": 20,
+      "share": 0.05
+     },
+     "flagged_after_a_misreading": 0,
+     "correct_documents_with_nothing_accepted": {
+      "count": 5,
+      "of": 20,
+      "share": 0.25
+     },
+     "alarms_in_the_wrong_place": 0,
+     "helpful_suggestions": 0,
+     "harmful_suggestions": 0,
+     "calls_per_document": 6.45,
+     "seconds_per_document": 21.2
+    },
+    "without_dates": {
+     "documents": 20,
+     "documents_without_an_answer": 1,
+     "wrong_among_accepted": {
+      "count": 1,
+      "of": 36,
+      "share": 0.0278
+     },
+     "wrong_among_accepted_best_case": {
+      "count": 0,
+      "of": 36,
+      "share": 0.0
+     },
+     "accepted_wrong": 0,
+     "accepted_partial": 0,
+     "accepted_ambiguous": 1,
+     "accepted_ambiguous_surely_wrong": 0,
+     "accepted_unmatched_on_page": 0,
+     "accepted_not_judged": 28,
+     "accepted_copied_not_listed": 0,
+     "accepted_not_on_page": 0,
+     "accepted_of_printed": {
+      "count": 35,
+      "of": 80,
+      "share": 0.4375
+     },
+     "no_label_found": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_wrong_among_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "values_read": 154,
+     "values_read_wrong": 0,
+     "printed_values_missed": {
+      "count": 13,
+      "of": 80,
+      "share": 0.1625
+     },
+     "ambiguous_readings": 2,
+     "problems_caught": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_evidence": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_without_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_by_type": {},
+     "correct_documents_flagged": {
+      "count": 1,
+      "of": 20,
+      "share": 0.05
+     },
+     "flagged_after_a_misreading": 0,
+     "correct_documents_with_nothing_accepted": {
+      "count": 5,
+      "of": 20,
+      "share": 0.25
+     },
+     "alarms_in_the_wrong_place": 0,
+     "helpful_suggestions": 0,
+     "harmful_suggestions": 0,
+     "calls_per_document": 6.45,
+     "seconds_per_document": 21.2
+    },
+    "without_same_detail": {
+     "documents": 20,
+     "documents_without_an_answer": 1,
+     "wrong_among_accepted": {
+      "count": 1,
+      "of": 36,
+      "share": 0.0278
+     },
+     "wrong_among_accepted_best_case": {
+      "count": 0,
+      "of": 36,
+      "share": 0.0
+     },
+     "accepted_wrong": 0,
+     "accepted_partial": 0,
+     "accepted_ambiguous": 1,
+     "accepted_ambiguous_surely_wrong": 0,
+     "accepted_unmatched_on_page": 0,
+     "accepted_not_judged": 28,
+     "accepted_copied_not_listed": 0,
+     "accepted_not_on_page": 0,
+     "accepted_of_printed": {
+      "count": 35,
+      "of": 80,
+      "share": 0.4375
+     },
+     "no_label_found": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_wrong_among_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "values_read": 154,
+     "values_read_wrong": 0,
+     "printed_values_missed": {
+      "count": 13,
+      "of": 80,
+      "share": 0.1625
+     },
+     "ambiguous_readings": 2,
+     "problems_caught": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_evidence": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_without_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_by_type": {},
+     "correct_documents_flagged": {
+      "count": 1,
+      "of": 20,
+      "share": 0.05
+     },
+     "flagged_after_a_misreading": 0,
+     "correct_documents_with_nothing_accepted": {
+      "count": 5,
+      "of": 20,
+      "share": 0.25
+     },
+     "alarms_in_the_wrong_place": 0,
+     "helpful_suggestions": 0,
+     "harmful_suggestions": 0,
+     "calls_per_document": 6.45,
+     "seconds_per_document": 21.2
+    },
+    "without_typed_file": {
+     "documents": 20,
+     "documents_without_an_answer": 1,
+     "wrong_among_accepted": {
+      "count": 1,
+      "of": 36,
+      "share": 0.0278
+     },
+     "wrong_among_accepted_best_case": {
+      "count": 0,
+      "of": 36,
+      "share": 0.0
+     },
+     "accepted_wrong": 0,
+     "accepted_partial": 0,
+     "accepted_ambiguous": 1,
+     "accepted_ambiguous_surely_wrong": 0,
+     "accepted_unmatched_on_page": 0,
+     "accepted_not_judged": 28,
+     "accepted_copied_not_listed": 0,
+     "accepted_not_on_page": 0,
+     "accepted_of_printed": {
+      "count": 35,
+      "of": 80,
+      "share": 0.4375
+     },
+     "no_label_found": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_wrong_among_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "values_read": 154,
+     "values_read_wrong": 0,
+     "printed_values_missed": {
+      "count": 13,
+      "of": 80,
+      "share": 0.1625
+     },
+     "ambiguous_readings": 2,
+     "problems_caught": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_evidence": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_without_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_by_type": {},
+     "correct_documents_flagged": {
+      "count": 1,
+      "of": 20,
+      "share": 0.05
+     },
+     "flagged_after_a_misreading": 0,
+     "correct_documents_with_nothing_accepted": {
+      "count": 5,
+      "of": 20,
+      "share": 0.25
+     },
+     "alarms_in_the_wrong_place": 0,
+     "helpful_suggestions": 0,
+     "harmful_suggestions": 0,
+     "calls_per_document": 6.45,
+     "seconds_per_document": 21.2
+    },
+    "without_proof": {
+     "documents": 20,
+     "documents_without_an_answer": 1,
+     "wrong_among_accepted": {
+      "count": 1,
+      "of": 36,
+      "share": 0.0278
+     },
+     "wrong_among_accepted_best_case": {
+      "count": 0,
+      "of": 36,
+      "share": 0.0
+     },
+     "accepted_wrong": 0,
+     "accepted_partial": 0,
+     "accepted_ambiguous": 1,
+     "accepted_ambiguous_surely_wrong": 0,
+     "accepted_unmatched_on_page": 0,
+     "accepted_not_judged": 28,
+     "accepted_copied_not_listed": 0,
+     "accepted_not_on_page": 0,
+     "accepted_of_printed": {
+      "count": 35,
+      "of": 80,
+      "share": 0.4375
+     },
+     "no_label_found": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_wrong_among_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "values_read": 154,
+     "values_read_wrong": 0,
+     "printed_values_missed": {
+      "count": 13,
+      "of": 80,
+      "share": 0.1625
+     },
+     "ambiguous_readings": 2,
+     "problems_caught": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_evidence": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_without_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_by_type": {},
+     "correct_documents_flagged": {
+      "count": 1,
+      "of": 20,
+      "share": 0.05
+     },
+     "flagged_after_a_misreading": 0,
+     "correct_documents_with_nothing_accepted": {
+      "count": 5,
+      "of": 20,
+      "share": 0.25
+     },
+     "alarms_in_the_wrong_place": 0,
+     "helpful_suggestions": 0,
+     "harmful_suggestions": 0,
+     "calls_per_document": 6.45,
+     "seconds_per_document": 21.2
+    },
+    "without_close_ups": {
+     "documents": 20,
+     "documents_without_an_answer": 1,
+     "wrong_among_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "wrong_among_accepted_best_case": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "accepted_wrong": 0,
+     "accepted_partial": 0,
+     "accepted_ambiguous": 0,
+     "accepted_ambiguous_surely_wrong": 0,
+     "accepted_unmatched_on_page": 0,
+     "accepted_not_judged": 0,
+     "accepted_copied_not_listed": 0,
+     "accepted_not_on_page": 0,
+     "accepted_of_printed": {
+      "count": 0,
+      "of": 80,
+      "share": 0.0
+     },
+     "no_label_found": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_wrong_among_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "values_read": 154,
+     "values_read_wrong": 0,
+     "printed_values_missed": {
+      "count": 13,
+      "of": 80,
+      "share": 0.1625
+     },
+     "ambiguous_readings": 2,
+     "problems_caught": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_evidence": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_without_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_by_type": {},
+     "correct_documents_flagged": {
+      "count": 1,
+      "of": 20,
+      "share": 0.05
+     },
+     "flagged_after_a_misreading": 0,
+     "correct_documents_with_nothing_accepted": {
+      "count": 20,
+      "of": 20,
+      "share": 1.0
+     },
+     "alarms_in_the_wrong_place": 0,
+     "helpful_suggestions": 0,
+     "harmful_suggestions": 0,
+     "calls_per_document": 1.0,
+     "seconds_per_document": 7.7
+    },
+    "without_partly_unclear": {
+     "documents": 20,
+     "documents_without_an_answer": 1,
+     "wrong_among_accepted": {
+      "count": 1,
+      "of": 32,
+      "share": 0.0312
+     },
+     "wrong_among_accepted_best_case": {
+      "count": 0,
+      "of": 32,
+      "share": 0.0
+     },
+     "accepted_wrong": 0,
+     "accepted_partial": 0,
+     "accepted_ambiguous": 1,
+     "accepted_ambiguous_surely_wrong": 0,
+     "accepted_unmatched_on_page": 0,
+     "accepted_not_judged": 21,
+     "accepted_copied_not_listed": 0,
+     "accepted_not_on_page": 0,
+     "accepted_of_printed": {
+      "count": 31,
+      "of": 80,
+      "share": 0.3875
+     },
+     "no_label_found": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_wrong_among_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "values_read": 154,
+     "values_read_wrong": 0,
+     "printed_values_missed": {
+      "count": 13,
+      "of": 80,
+      "share": 0.1625
+     },
+     "ambiguous_readings": 2,
+     "problems_caught": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_evidence": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_without_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_by_type": {},
+     "correct_documents_flagged": {
+      "count": 1,
+      "of": 20,
+      "share": 0.05
+     },
+     "flagged_after_a_misreading": 0,
+     "correct_documents_with_nothing_accepted": {
+      "count": 6,
+      "of": 20,
+      "share": 0.3
+     },
+     "alarms_in_the_wrong_place": 0,
+     "helpful_suggestions": 0,
+     "harmful_suggestions": 0,
+     "calls_per_document": 6.45,
+     "seconds_per_document": 21.2
+    },
+    "without_outside_reader": {
+     "documents": 20,
+     "documents_without_an_answer": 1,
+     "wrong_among_accepted": {
+      "count": 0,
+      "of": 9,
+      "share": 0.0
+     },
+     "wrong_among_accepted_best_case": {
+      "count": 0,
+      "of": 9,
+      "share": 0.0
+     },
+     "accepted_wrong": 0,
+     "accepted_partial": 0,
+     "accepted_ambiguous": 0,
+     "accepted_ambiguous_surely_wrong": 0,
+     "accepted_unmatched_on_page": 0,
+     "accepted_not_judged": 3,
+     "accepted_copied_not_listed": 0,
+     "accepted_not_on_page": 0,
+     "accepted_of_printed": {
+      "count": 9,
+      "of": 80,
+      "share": 0.1125
+     },
+     "no_label_found": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_wrong_among_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "values_read": 154,
+     "values_read_wrong": 0,
+     "printed_values_missed": {
+      "count": 13,
+      "of": 80,
+      "share": 0.1625
+     },
+     "ambiguous_readings": 2,
+     "problems_caught": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_evidence": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_without_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_by_type": {},
+     "correct_documents_flagged": {
+      "count": 0,
+      "of": 20,
+      "share": 0.0
+     },
+     "flagged_after_a_misreading": 0,
+     "correct_documents_with_nothing_accepted": {
+      "count": 16,
+      "of": 20,
+      "share": 0.8
+     },
+     "alarms_in_the_wrong_place": 0,
+     "helpful_suggestions": 0,
+     "harmful_suggestions": 0,
+     "calls_per_document": 6.45,
+     "seconds_per_document": 21.2
+    }
+   }
+  },
+  "layout": {
+   "never seen in development": {
+    "typed_file_only": {
+     "documents": 20,
+     "documents_without_an_answer": 0,
+     "wrong_among_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "wrong_among_accepted_best_case": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "accepted_wrong": 0,
+     "accepted_partial": 0,
+     "accepted_ambiguous": 0,
+     "accepted_ambiguous_surely_wrong": 0,
+     "accepted_unmatched_on_page": 0,
+     "accepted_not_judged": 0,
+     "accepted_copied_not_listed": 0,
+     "accepted_not_on_page": 0,
+     "accepted_of_printed": {
+      "count": 0,
+      "of": 80,
+      "share": 0.0
+     },
+     "no_label_found": null,
+     "no_label_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_wrong_among_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "values_read": null,
+     "values_read_wrong": null,
+     "printed_values_missed": null,
+     "ambiguous_readings": null,
+     "problems_caught": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_evidence": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_without_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_by_type": {},
+     "correct_documents_flagged": {
+      "count": 0,
+      "of": 20,
+      "share": 0.0
+     },
+     "flagged_after_a_misreading": 0,
+     "correct_documents_with_nothing_accepted": {
+      "count": 20,
+      "of": 20,
+      "share": 1.0
+     },
+     "alarms_in_the_wrong_place": 0,
+     "helpful_suggestions": null,
+     "harmful_suggestions": null,
+     "calls_per_document": 0.0,
+     "seconds_per_document": 0.0
+    },
+    "ocr_alone": {
+     "documents": 20,
+     "documents_without_an_answer": 0,
+     "wrong_among_accepted": {
+      "count": 2,
+      "of": 59,
+      "share": 0.0339
+     },
+     "wrong_among_accepted_best_case": {
+      "count": 2,
+      "of": 59,
+      "share": 0.0339
+     },
+     "accepted_wrong": 2,
+     "accepted_partial": 0,
+     "accepted_ambiguous": 0,
+     "accepted_ambiguous_surely_wrong": 0,
+     "accepted_unmatched_on_page": 0,
+     "accepted_not_judged": 80,
+     "accepted_copied_not_listed": 0,
+     "accepted_not_on_page": 0,
+     "accepted_of_printed": {
+      "count": 59,
+      "of": 80,
+      "share": 0.7375
+     },
+     "no_label_found": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_wrong_among_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "values_read": 139,
+     "values_read_wrong": 2,
+     "printed_values_missed": {
+      "count": 21,
+      "of": 80,
+      "share": 0.2625
+     },
+     "ambiguous_readings": 0,
+     "problems_caught": null,
+     "problems_caught_with_evidence": null,
+     "problems_caught_with_matching_check": null,
+     "problems_caught_without_matching_check": null,
+     "problems_by_type": null,
+     "correct_documents_flagged": null,
+     "flagged_after_a_misreading": null,
+     "correct_documents_with_nothing_accepted": {
+      "count": 2,
+      "of": 20,
+      "share": 0.1
+     },
+     "alarms_in_the_wrong_place": null,
+     "helpful_suggestions": null,
+     "harmful_suggestions": null,
+     "calls_per_document": 0.0,
+     "seconds_per_document": 0.7
+    },
+    "ocr": {
+     "documents": 20,
+     "documents_without_an_answer": 0,
+     "wrong_among_accepted": {
+      "count": 0,
+      "of": 14,
+      "share": 0.0
+     },
+     "wrong_among_accepted_best_case": {
+      "count": 0,
+      "of": 14,
+      "share": 0.0
+     },
+     "accepted_wrong": 0,
+     "accepted_partial": 0,
+     "accepted_ambiguous": 0,
+     "accepted_ambiguous_surely_wrong": 0,
+     "accepted_unmatched_on_page": 0,
+     "accepted_not_judged": 7,
+     "accepted_copied_not_listed": 0,
+     "accepted_not_on_page": 0,
+     "accepted_of_printed": {
+      "count": 14,
+      "of": 80,
+      "share": 0.175
+     },
+     "no_label_found": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_wrong_among_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "values_read": 139,
+     "values_read_wrong": 2,
+     "printed_values_missed": {
+      "count": 21,
+      "of": 80,
+      "share": 0.2625
+     },
+     "ambiguous_readings": 0,
+     "problems_caught": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_evidence": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_without_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_by_type": {},
+     "correct_documents_flagged": {
+      "count": 3,
+      "of": 20,
+      "share": 0.15
+     },
+     "flagged_after_a_misreading": 2,
+     "correct_documents_with_nothing_accepted": {
+      "count": 14,
+      "of": 20,
+      "share": 0.7
+     },
+     "alarms_in_the_wrong_place": 0,
+     "helpful_suggestions": 0,
+     "harmful_suggestions": 0,
+     "calls_per_document": 0.0,
+     "seconds_per_document": 0.7
+    },
+    "patram_alone": {
+     "documents": 20,
+     "documents_without_an_answer": 1,
+     "wrong_among_accepted": {
+      "count": 2,
+      "of": 69,
+      "share": 0.029
+     },
+     "wrong_among_accepted_best_case": {
+      "count": 1,
+      "of": 69,
+      "share": 0.0145
+     },
+     "accepted_wrong": 0,
+     "accepted_partial": 0,
+     "accepted_ambiguous": 2,
+     "accepted_ambiguous_surely_wrong": 1,
+     "accepted_unmatched_on_page": 0,
+     "accepted_not_judged": 85,
+     "accepted_copied_not_listed": 0,
+     "accepted_not_on_page": 0,
+     "accepted_of_printed": {
+      "count": 67,
+      "of": 80,
+      "share": 0.8375
+     },
+     "no_label_found": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_wrong_among_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "values_read": 154,
+     "values_read_wrong": 0,
+     "printed_values_missed": {
+      "count": 13,
+      "of": 80,
+      "share": 0.1625
+     },
+     "ambiguous_readings": 2,
+     "problems_caught": null,
+     "problems_caught_with_evidence": null,
+     "problems_caught_with_matching_check": null,
+     "problems_caught_without_matching_check": null,
+     "problems_by_type": null,
+     "correct_documents_flagged": null,
+     "flagged_after_a_misreading": null,
+     "correct_documents_with_nothing_accepted": {
+      "count": 1,
+      "of": 20,
+      "share": 0.05
+     },
+     "alarms_in_the_wrong_place": null,
+     "helpful_suggestions": null,
+     "harmful_suggestions": null,
+     "calls_per_document": 1.0,
+     "seconds_per_document": 7.7
+    },
+    "kasauti": {
+     "documents": 20,
+     "documents_without_an_answer": 1,
+     "wrong_among_accepted": {
+      "count": 1,
+      "of": 36,
+      "share": 0.0278
+     },
+     "wrong_among_accepted_best_case": {
+      "count": 0,
+      "of": 36,
+      "share": 0.0
+     },
+     "accepted_wrong": 0,
+     "accepted_partial": 0,
+     "accepted_ambiguous": 1,
+     "accepted_ambiguous_surely_wrong": 0,
+     "accepted_unmatched_on_page": 0,
+     "accepted_not_judged": 28,
+     "accepted_copied_not_listed": 0,
+     "accepted_not_on_page": 0,
+     "accepted_of_printed": {
+      "count": 35,
+      "of": 80,
+      "share": 0.4375
+     },
+     "no_label_found": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_wrong_among_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "values_read": 154,
+     "values_read_wrong": 0,
+     "printed_values_missed": {
+      "count": 13,
+      "of": 80,
+      "share": 0.1625
+     },
+     "ambiguous_readings": 2,
+     "problems_caught": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_evidence": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_without_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_by_type": {},
+     "correct_documents_flagged": {
+      "count": 1,
+      "of": 20,
+      "share": 0.05
+     },
+     "flagged_after_a_misreading": 0,
+     "correct_documents_with_nothing_accepted": {
+      "count": 5,
+      "of": 20,
+      "share": 0.25
+     },
+     "alarms_in_the_wrong_place": 0,
+     "helpful_suggestions": 0,
+     "harmful_suggestions": 0,
+     "calls_per_document": 6.45,
+     "seconds_per_document": 21.2
+    },
+    "without_sums": {
+     "documents": 20,
+     "documents_without_an_answer": 1,
+     "wrong_among_accepted": {
+      "count": 1,
+      "of": 36,
+      "share": 0.0278
+     },
+     "wrong_among_accepted_best_case": {
+      "count": 0,
+      "of": 36,
+      "share": 0.0
+     },
+     "accepted_wrong": 0,
+     "accepted_partial": 0,
+     "accepted_ambiguous": 1,
+     "accepted_ambiguous_surely_wrong": 0,
+     "accepted_unmatched_on_page": 0,
+     "accepted_not_judged": 27,
+     "accepted_copied_not_listed": 0,
+     "accepted_not_on_page": 0,
+     "accepted_of_printed": {
+      "count": 35,
+      "of": 80,
+      "share": 0.4375
+     },
+     "no_label_found": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_wrong_among_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "values_read": 154,
+     "values_read_wrong": 0,
+     "printed_values_missed": {
+      "count": 13,
+      "of": 80,
+      "share": 0.1625
+     },
+     "ambiguous_readings": 2,
+     "problems_caught": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_evidence": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_without_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_by_type": {},
+     "correct_documents_flagged": {
+      "count": 1,
+      "of": 20,
+      "share": 0.05
+     },
+     "flagged_after_a_misreading": 0,
+     "correct_documents_with_nothing_accepted": {
+      "count": 4,
+      "of": 20,
+      "share": 0.2
+     },
+     "alarms_in_the_wrong_place": 0,
+     "helpful_suggestions": 0,
+     "harmful_suggestions": 0,
+     "calls_per_document": 6.45,
+     "seconds_per_document": 21.2
+    },
+    "without_maximum": {
+     "documents": 20,
+     "documents_without_an_answer": 1,
+     "wrong_among_accepted": {
+      "count": 1,
+      "of": 36,
+      "share": 0.0278
+     },
+     "wrong_among_accepted_best_case": {
+      "count": 0,
+      "of": 36,
+      "share": 0.0
+     },
+     "accepted_wrong": 0,
+     "accepted_partial": 0,
+     "accepted_ambiguous": 1,
+     "accepted_ambiguous_surely_wrong": 0,
+     "accepted_unmatched_on_page": 0,
+     "accepted_not_judged": 28,
+     "accepted_copied_not_listed": 0,
+     "accepted_not_on_page": 0,
+     "accepted_of_printed": {
+      "count": 35,
+      "of": 80,
+      "share": 0.4375
+     },
+     "no_label_found": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_wrong_among_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "values_read": 154,
+     "values_read_wrong": 0,
+     "printed_values_missed": {
+      "count": 13,
+      "of": 80,
+      "share": 0.1625
+     },
+     "ambiguous_readings": 2,
+     "problems_caught": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_evidence": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_without_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_by_type": {},
+     "correct_documents_flagged": {
+      "count": 1,
+      "of": 20,
+      "share": 0.05
+     },
+     "flagged_after_a_misreading": 0,
+     "correct_documents_with_nothing_accepted": {
+      "count": 5,
+      "of": 20,
+      "share": 0.25
+     },
+     "alarms_in_the_wrong_place": 0,
+     "helpful_suggestions": 0,
+     "harmful_suggestions": 0,
+     "calls_per_document": 6.45,
+     "seconds_per_document": 21.2
+    },
+    "without_dates": {
+     "documents": 20,
+     "documents_without_an_answer": 1,
+     "wrong_among_accepted": {
+      "count": 1,
+      "of": 36,
+      "share": 0.0278
+     },
+     "wrong_among_accepted_best_case": {
+      "count": 0,
+      "of": 36,
+      "share": 0.0
+     },
+     "accepted_wrong": 0,
+     "accepted_partial": 0,
+     "accepted_ambiguous": 1,
+     "accepted_ambiguous_surely_wrong": 0,
+     "accepted_unmatched_on_page": 0,
+     "accepted_not_judged": 28,
+     "accepted_copied_not_listed": 0,
+     "accepted_not_on_page": 0,
+     "accepted_of_printed": {
+      "count": 35,
+      "of": 80,
+      "share": 0.4375
+     },
+     "no_label_found": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_wrong_among_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "values_read": 154,
+     "values_read_wrong": 0,
+     "printed_values_missed": {
+      "count": 13,
+      "of": 80,
+      "share": 0.1625
+     },
+     "ambiguous_readings": 2,
+     "problems_caught": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_evidence": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_without_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_by_type": {},
+     "correct_documents_flagged": {
+      "count": 1,
+      "of": 20,
+      "share": 0.05
+     },
+     "flagged_after_a_misreading": 0,
+     "correct_documents_with_nothing_accepted": {
+      "count": 5,
+      "of": 20,
+      "share": 0.25
+     },
+     "alarms_in_the_wrong_place": 0,
+     "helpful_suggestions": 0,
+     "harmful_suggestions": 0,
+     "calls_per_document": 6.45,
+     "seconds_per_document": 21.2
+    },
+    "without_same_detail": {
+     "documents": 20,
+     "documents_without_an_answer": 1,
+     "wrong_among_accepted": {
+      "count": 1,
+      "of": 36,
+      "share": 0.0278
+     },
+     "wrong_among_accepted_best_case": {
+      "count": 0,
+      "of": 36,
+      "share": 0.0
+     },
+     "accepted_wrong": 0,
+     "accepted_partial": 0,
+     "accepted_ambiguous": 1,
+     "accepted_ambiguous_surely_wrong": 0,
+     "accepted_unmatched_on_page": 0,
+     "accepted_not_judged": 28,
+     "accepted_copied_not_listed": 0,
+     "accepted_not_on_page": 0,
+     "accepted_of_printed": {
+      "count": 35,
+      "of": 80,
+      "share": 0.4375
+     },
+     "no_label_found": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_wrong_among_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "values_read": 154,
+     "values_read_wrong": 0,
+     "printed_values_missed": {
+      "count": 13,
+      "of": 80,
+      "share": 0.1625
+     },
+     "ambiguous_readings": 2,
+     "problems_caught": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_evidence": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_without_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_by_type": {},
+     "correct_documents_flagged": {
+      "count": 1,
+      "of": 20,
+      "share": 0.05
+     },
+     "flagged_after_a_misreading": 0,
+     "correct_documents_with_nothing_accepted": {
+      "count": 5,
+      "of": 20,
+      "share": 0.25
+     },
+     "alarms_in_the_wrong_place": 0,
+     "helpful_suggestions": 0,
+     "harmful_suggestions": 0,
+     "calls_per_document": 6.45,
+     "seconds_per_document": 21.2
+    },
+    "without_typed_file": {
+     "documents": 20,
+     "documents_without_an_answer": 1,
+     "wrong_among_accepted": {
+      "count": 1,
+      "of": 36,
+      "share": 0.0278
+     },
+     "wrong_among_accepted_best_case": {
+      "count": 0,
+      "of": 36,
+      "share": 0.0
+     },
+     "accepted_wrong": 0,
+     "accepted_partial": 0,
+     "accepted_ambiguous": 1,
+     "accepted_ambiguous_surely_wrong": 0,
+     "accepted_unmatched_on_page": 0,
+     "accepted_not_judged": 28,
+     "accepted_copied_not_listed": 0,
+     "accepted_not_on_page": 0,
+     "accepted_of_printed": {
+      "count": 35,
+      "of": 80,
+      "share": 0.4375
+     },
+     "no_label_found": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_wrong_among_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "values_read": 154,
+     "values_read_wrong": 0,
+     "printed_values_missed": {
+      "count": 13,
+      "of": 80,
+      "share": 0.1625
+     },
+     "ambiguous_readings": 2,
+     "problems_caught": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_evidence": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_without_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_by_type": {},
+     "correct_documents_flagged": {
+      "count": 1,
+      "of": 20,
+      "share": 0.05
+     },
+     "flagged_after_a_misreading": 0,
+     "correct_documents_with_nothing_accepted": {
+      "count": 5,
+      "of": 20,
+      "share": 0.25
+     },
+     "alarms_in_the_wrong_place": 0,
+     "helpful_suggestions": 0,
+     "harmful_suggestions": 0,
+     "calls_per_document": 6.45,
+     "seconds_per_document": 21.2
+    },
+    "without_proof": {
+     "documents": 20,
+     "documents_without_an_answer": 1,
+     "wrong_among_accepted": {
+      "count": 1,
+      "of": 36,
+      "share": 0.0278
+     },
+     "wrong_among_accepted_best_case": {
+      "count": 0,
+      "of": 36,
+      "share": 0.0
+     },
+     "accepted_wrong": 0,
+     "accepted_partial": 0,
+     "accepted_ambiguous": 1,
+     "accepted_ambiguous_surely_wrong": 0,
+     "accepted_unmatched_on_page": 0,
+     "accepted_not_judged": 28,
+     "accepted_copied_not_listed": 0,
+     "accepted_not_on_page": 0,
+     "accepted_of_printed": {
+      "count": 35,
+      "of": 80,
+      "share": 0.4375
+     },
+     "no_label_found": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_wrong_among_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "values_read": 154,
+     "values_read_wrong": 0,
+     "printed_values_missed": {
+      "count": 13,
+      "of": 80,
+      "share": 0.1625
+     },
+     "ambiguous_readings": 2,
+     "problems_caught": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_evidence": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_without_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_by_type": {},
+     "correct_documents_flagged": {
+      "count": 1,
+      "of": 20,
+      "share": 0.05
+     },
+     "flagged_after_a_misreading": 0,
+     "correct_documents_with_nothing_accepted": {
+      "count": 5,
+      "of": 20,
+      "share": 0.25
+     },
+     "alarms_in_the_wrong_place": 0,
+     "helpful_suggestions": 0,
+     "harmful_suggestions": 0,
+     "calls_per_document": 6.45,
+     "seconds_per_document": 21.2
+    },
+    "without_close_ups": {
+     "documents": 20,
+     "documents_without_an_answer": 1,
+     "wrong_among_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "wrong_among_accepted_best_case": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "accepted_wrong": 0,
+     "accepted_partial": 0,
+     "accepted_ambiguous": 0,
+     "accepted_ambiguous_surely_wrong": 0,
+     "accepted_unmatched_on_page": 0,
+     "accepted_not_judged": 0,
+     "accepted_copied_not_listed": 0,
+     "accepted_not_on_page": 0,
+     "accepted_of_printed": {
+      "count": 0,
+      "of": 80,
+      "share": 0.0
+     },
+     "no_label_found": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_wrong_among_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "values_read": 154,
+     "values_read_wrong": 0,
+     "printed_values_missed": {
+      "count": 13,
+      "of": 80,
+      "share": 0.1625
+     },
+     "ambiguous_readings": 2,
+     "problems_caught": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_evidence": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_without_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_by_type": {},
+     "correct_documents_flagged": {
+      "count": 1,
+      "of": 20,
+      "share": 0.05
+     },
+     "flagged_after_a_misreading": 0,
+     "correct_documents_with_nothing_accepted": {
+      "count": 20,
+      "of": 20,
+      "share": 1.0
+     },
+     "alarms_in_the_wrong_place": 0,
+     "helpful_suggestions": 0,
+     "harmful_suggestions": 0,
+     "calls_per_document": 1.0,
+     "seconds_per_document": 7.7
+    },
+    "without_partly_unclear": {
+     "documents": 20,
+     "documents_without_an_answer": 1,
+     "wrong_among_accepted": {
+      "count": 1,
+      "of": 32,
+      "share": 0.0312
+     },
+     "wrong_among_accepted_best_case": {
+      "count": 0,
+      "of": 32,
+      "share": 0.0
+     },
+     "accepted_wrong": 0,
+     "accepted_partial": 0,
+     "accepted_ambiguous": 1,
+     "accepted_ambiguous_surely_wrong": 0,
+     "accepted_unmatched_on_page": 0,
+     "accepted_not_judged": 21,
+     "accepted_copied_not_listed": 0,
+     "accepted_not_on_page": 0,
+     "accepted_of_printed": {
+      "count": 31,
+      "of": 80,
+      "share": 0.3875
+     },
+     "no_label_found": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_wrong_among_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "values_read": 154,
+     "values_read_wrong": 0,
+     "printed_values_missed": {
+      "count": 13,
+      "of": 80,
+      "share": 0.1625
+     },
+     "ambiguous_readings": 2,
+     "problems_caught": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_evidence": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_without_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_by_type": {},
+     "correct_documents_flagged": {
+      "count": 1,
+      "of": 20,
+      "share": 0.05
+     },
+     "flagged_after_a_misreading": 0,
+     "correct_documents_with_nothing_accepted": {
+      "count": 6,
+      "of": 20,
+      "share": 0.3
+     },
+     "alarms_in_the_wrong_place": 0,
+     "helpful_suggestions": 0,
+     "harmful_suggestions": 0,
+     "calls_per_document": 6.45,
+     "seconds_per_document": 21.2
+    },
+    "without_outside_reader": {
+     "documents": 20,
+     "documents_without_an_answer": 1,
+     "wrong_among_accepted": {
+      "count": 0,
+      "of": 9,
+      "share": 0.0
+     },
+     "wrong_among_accepted_best_case": {
+      "count": 0,
+      "of": 9,
+      "share": 0.0
+     },
+     "accepted_wrong": 0,
+     "accepted_partial": 0,
+     "accepted_ambiguous": 0,
+     "accepted_ambiguous_surely_wrong": 0,
+     "accepted_unmatched_on_page": 0,
+     "accepted_not_judged": 3,
+     "accepted_copied_not_listed": 0,
+     "accepted_not_on_page": 0,
+     "accepted_of_printed": {
+      "count": 9,
+      "of": 80,
+      "share": 0.1125
+     },
+     "no_label_found": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_wrong_among_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "values_read": 154,
+     "values_read_wrong": 0,
+     "printed_values_missed": {
+      "count": 13,
+      "of": 80,
+      "share": 0.1625
+     },
+     "ambiguous_readings": 2,
+     "problems_caught": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_evidence": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_without_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_by_type": {},
+     "correct_documents_flagged": {
+      "count": 0,
+      "of": 20,
+      "share": 0.0
+     },
+     "flagged_after_a_misreading": 0,
+     "correct_documents_with_nothing_accepted": {
+      "count": 16,
+      "of": 20,
+      "share": 0.8
+     },
+     "alarms_in_the_wrong_place": 0,
+     "helpful_suggestions": 0,
+     "harmful_suggestions": 0,
+     "calls_per_document": 6.45,
+     "seconds_per_document": 21.2
+    }
+   }
+  },
+  "handwriting": {
+   "none": {
+    "typed_file_only": {
+     "documents": 20,
+     "documents_without_an_answer": 0,
+     "wrong_among_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "wrong_among_accepted_best_case": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "accepted_wrong": 0,
+     "accepted_partial": 0,
+     "accepted_ambiguous": 0,
+     "accepted_ambiguous_surely_wrong": 0,
+     "accepted_unmatched_on_page": 0,
+     "accepted_not_judged": 0,
+     "accepted_copied_not_listed": 0,
+     "accepted_not_on_page": 0,
+     "accepted_of_printed": {
+      "count": 0,
+      "of": 80,
+      "share": 0.0
+     },
+     "no_label_found": null,
+     "no_label_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_wrong_among_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "values_read": null,
+     "values_read_wrong": null,
+     "printed_values_missed": null,
+     "ambiguous_readings": null,
+     "problems_caught": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_evidence": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_without_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_by_type": {},
+     "correct_documents_flagged": {
+      "count": 0,
+      "of": 20,
+      "share": 0.0
+     },
+     "flagged_after_a_misreading": 0,
+     "correct_documents_with_nothing_accepted": {
+      "count": 20,
+      "of": 20,
+      "share": 1.0
+     },
+     "alarms_in_the_wrong_place": 0,
+     "helpful_suggestions": null,
+     "harmful_suggestions": null,
+     "calls_per_document": 0.0,
+     "seconds_per_document": 0.0
+    },
+    "ocr_alone": {
+     "documents": 20,
+     "documents_without_an_answer": 0,
+     "wrong_among_accepted": {
+      "count": 2,
+      "of": 59,
+      "share": 0.0339
+     },
+     "wrong_among_accepted_best_case": {
+      "count": 2,
+      "of": 59,
+      "share": 0.0339
+     },
+     "accepted_wrong": 2,
+     "accepted_partial": 0,
+     "accepted_ambiguous": 0,
+     "accepted_ambiguous_surely_wrong": 0,
+     "accepted_unmatched_on_page": 0,
+     "accepted_not_judged": 80,
+     "accepted_copied_not_listed": 0,
+     "accepted_not_on_page": 0,
+     "accepted_of_printed": {
+      "count": 59,
+      "of": 80,
+      "share": 0.7375
+     },
+     "no_label_found": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_wrong_among_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "values_read": 139,
+     "values_read_wrong": 2,
+     "printed_values_missed": {
+      "count": 21,
+      "of": 80,
+      "share": 0.2625
+     },
+     "ambiguous_readings": 0,
+     "problems_caught": null,
+     "problems_caught_with_evidence": null,
+     "problems_caught_with_matching_check": null,
+     "problems_caught_without_matching_check": null,
+     "problems_by_type": null,
+     "correct_documents_flagged": null,
+     "flagged_after_a_misreading": null,
+     "correct_documents_with_nothing_accepted": {
+      "count": 2,
+      "of": 20,
+      "share": 0.1
+     },
+     "alarms_in_the_wrong_place": null,
+     "helpful_suggestions": null,
+     "harmful_suggestions": null,
+     "calls_per_document": 0.0,
+     "seconds_per_document": 0.7
+    },
+    "ocr": {
+     "documents": 20,
+     "documents_without_an_answer": 0,
+     "wrong_among_accepted": {
+      "count": 0,
+      "of": 14,
+      "share": 0.0
+     },
+     "wrong_among_accepted_best_case": {
+      "count": 0,
+      "of": 14,
+      "share": 0.0
+     },
+     "accepted_wrong": 0,
+     "accepted_partial": 0,
+     "accepted_ambiguous": 0,
+     "accepted_ambiguous_surely_wrong": 0,
+     "accepted_unmatched_on_page": 0,
+     "accepted_not_judged": 7,
+     "accepted_copied_not_listed": 0,
+     "accepted_not_on_page": 0,
+     "accepted_of_printed": {
+      "count": 14,
+      "of": 80,
+      "share": 0.175
+     },
+     "no_label_found": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_wrong_among_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "values_read": 139,
+     "values_read_wrong": 2,
+     "printed_values_missed": {
+      "count": 21,
+      "of": 80,
+      "share": 0.2625
+     },
+     "ambiguous_readings": 0,
+     "problems_caught": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_evidence": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_without_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_by_type": {},
+     "correct_documents_flagged": {
+      "count": 3,
+      "of": 20,
+      "share": 0.15
+     },
+     "flagged_after_a_misreading": 2,
+     "correct_documents_with_nothing_accepted": {
+      "count": 14,
+      "of": 20,
+      "share": 0.7
+     },
+     "alarms_in_the_wrong_place": 0,
+     "helpful_suggestions": 0,
+     "harmful_suggestions": 0,
+     "calls_per_document": 0.0,
+     "seconds_per_document": 0.7
+    },
+    "patram_alone": {
+     "documents": 20,
+     "documents_without_an_answer": 1,
+     "wrong_among_accepted": {
+      "count": 2,
+      "of": 69,
+      "share": 0.029
+     },
+     "wrong_among_accepted_best_case": {
+      "count": 1,
+      "of": 69,
+      "share": 0.0145
+     },
+     "accepted_wrong": 0,
+     "accepted_partial": 0,
+     "accepted_ambiguous": 2,
+     "accepted_ambiguous_surely_wrong": 1,
+     "accepted_unmatched_on_page": 0,
+     "accepted_not_judged": 85,
+     "accepted_copied_not_listed": 0,
+     "accepted_not_on_page": 0,
+     "accepted_of_printed": {
+      "count": 67,
+      "of": 80,
+      "share": 0.8375
+     },
+     "no_label_found": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_wrong_among_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "values_read": 154,
+     "values_read_wrong": 0,
+     "printed_values_missed": {
+      "count": 13,
+      "of": 80,
+      "share": 0.1625
+     },
+     "ambiguous_readings": 2,
+     "problems_caught": null,
+     "problems_caught_with_evidence": null,
+     "problems_caught_with_matching_check": null,
+     "problems_caught_without_matching_check": null,
+     "problems_by_type": null,
+     "correct_documents_flagged": null,
+     "flagged_after_a_misreading": null,
+     "correct_documents_with_nothing_accepted": {
+      "count": 1,
+      "of": 20,
+      "share": 0.05
+     },
+     "alarms_in_the_wrong_place": null,
+     "helpful_suggestions": null,
+     "harmful_suggestions": null,
+     "calls_per_document": 1.0,
+     "seconds_per_document": 7.7
+    },
+    "kasauti": {
+     "documents": 20,
+     "documents_without_an_answer": 1,
+     "wrong_among_accepted": {
+      "count": 1,
+      "of": 36,
+      "share": 0.0278
+     },
+     "wrong_among_accepted_best_case": {
+      "count": 0,
+      "of": 36,
+      "share": 0.0
+     },
+     "accepted_wrong": 0,
+     "accepted_partial": 0,
+     "accepted_ambiguous": 1,
+     "accepted_ambiguous_surely_wrong": 0,
+     "accepted_unmatched_on_page": 0,
+     "accepted_not_judged": 28,
+     "accepted_copied_not_listed": 0,
+     "accepted_not_on_page": 0,
+     "accepted_of_printed": {
+      "count": 35,
+      "of": 80,
+      "share": 0.4375
+     },
+     "no_label_found": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_wrong_among_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "values_read": 154,
+     "values_read_wrong": 0,
+     "printed_values_missed": {
+      "count": 13,
+      "of": 80,
+      "share": 0.1625
+     },
+     "ambiguous_readings": 2,
+     "problems_caught": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_evidence": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_without_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_by_type": {},
+     "correct_documents_flagged": {
+      "count": 1,
+      "of": 20,
+      "share": 0.05
+     },
+     "flagged_after_a_misreading": 0,
+     "correct_documents_with_nothing_accepted": {
+      "count": 5,
+      "of": 20,
+      "share": 0.25
+     },
+     "alarms_in_the_wrong_place": 0,
+     "helpful_suggestions": 0,
+     "harmful_suggestions": 0,
+     "calls_per_document": 6.45,
+     "seconds_per_document": 21.2
+    },
+    "without_sums": {
+     "documents": 20,
+     "documents_without_an_answer": 1,
+     "wrong_among_accepted": {
+      "count": 1,
+      "of": 36,
+      "share": 0.0278
+     },
+     "wrong_among_accepted_best_case": {
+      "count": 0,
+      "of": 36,
+      "share": 0.0
+     },
+     "accepted_wrong": 0,
+     "accepted_partial": 0,
+     "accepted_ambiguous": 1,
+     "accepted_ambiguous_surely_wrong": 0,
+     "accepted_unmatched_on_page": 0,
+     "accepted_not_judged": 27,
+     "accepted_copied_not_listed": 0,
+     "accepted_not_on_page": 0,
+     "accepted_of_printed": {
+      "count": 35,
+      "of": 80,
+      "share": 0.4375
+     },
+     "no_label_found": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_wrong_among_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "values_read": 154,
+     "values_read_wrong": 0,
+     "printed_values_missed": {
+      "count": 13,
+      "of": 80,
+      "share": 0.1625
+     },
+     "ambiguous_readings": 2,
+     "problems_caught": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_evidence": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_without_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_by_type": {},
+     "correct_documents_flagged": {
+      "count": 1,
+      "of": 20,
+      "share": 0.05
+     },
+     "flagged_after_a_misreading": 0,
+     "correct_documents_with_nothing_accepted": {
+      "count": 4,
+      "of": 20,
+      "share": 0.2
+     },
+     "alarms_in_the_wrong_place": 0,
+     "helpful_suggestions": 0,
+     "harmful_suggestions": 0,
+     "calls_per_document": 6.45,
+     "seconds_per_document": 21.2
+    },
+    "without_maximum": {
+     "documents": 20,
+     "documents_without_an_answer": 1,
+     "wrong_among_accepted": {
+      "count": 1,
+      "of": 36,
+      "share": 0.0278
+     },
+     "wrong_among_accepted_best_case": {
+      "count": 0,
+      "of": 36,
+      "share": 0.0
+     },
+     "accepted_wrong": 0,
+     "accepted_partial": 0,
+     "accepted_ambiguous": 1,
+     "accepted_ambiguous_surely_wrong": 0,
+     "accepted_unmatched_on_page": 0,
+     "accepted_not_judged": 28,
+     "accepted_copied_not_listed": 0,
+     "accepted_not_on_page": 0,
+     "accepted_of_printed": {
+      "count": 35,
+      "of": 80,
+      "share": 0.4375
+     },
+     "no_label_found": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_wrong_among_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "values_read": 154,
+     "values_read_wrong": 0,
+     "printed_values_missed": {
+      "count": 13,
+      "of": 80,
+      "share": 0.1625
+     },
+     "ambiguous_readings": 2,
+     "problems_caught": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_evidence": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_without_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_by_type": {},
+     "correct_documents_flagged": {
+      "count": 1,
+      "of": 20,
+      "share": 0.05
+     },
+     "flagged_after_a_misreading": 0,
+     "correct_documents_with_nothing_accepted": {
+      "count": 5,
+      "of": 20,
+      "share": 0.25
+     },
+     "alarms_in_the_wrong_place": 0,
+     "helpful_suggestions": 0,
+     "harmful_suggestions": 0,
+     "calls_per_document": 6.45,
+     "seconds_per_document": 21.2
+    },
+    "without_dates": {
+     "documents": 20,
+     "documents_without_an_answer": 1,
+     "wrong_among_accepted": {
+      "count": 1,
+      "of": 36,
+      "share": 0.0278
+     },
+     "wrong_among_accepted_best_case": {
+      "count": 0,
+      "of": 36,
+      "share": 0.0
+     },
+     "accepted_wrong": 0,
+     "accepted_partial": 0,
+     "accepted_ambiguous": 1,
+     "accepted_ambiguous_surely_wrong": 0,
+     "accepted_unmatched_on_page": 0,
+     "accepted_not_judged": 28,
+     "accepted_copied_not_listed": 0,
+     "accepted_not_on_page": 0,
+     "accepted_of_printed": {
+      "count": 35,
+      "of": 80,
+      "share": 0.4375
+     },
+     "no_label_found": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_wrong_among_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "values_read": 154,
+     "values_read_wrong": 0,
+     "printed_values_missed": {
+      "count": 13,
+      "of": 80,
+      "share": 0.1625
+     },
+     "ambiguous_readings": 2,
+     "problems_caught": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_evidence": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_without_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_by_type": {},
+     "correct_documents_flagged": {
+      "count": 1,
+      "of": 20,
+      "share": 0.05
+     },
+     "flagged_after_a_misreading": 0,
+     "correct_documents_with_nothing_accepted": {
+      "count": 5,
+      "of": 20,
+      "share": 0.25
+     },
+     "alarms_in_the_wrong_place": 0,
+     "helpful_suggestions": 0,
+     "harmful_suggestions": 0,
+     "calls_per_document": 6.45,
+     "seconds_per_document": 21.2
+    },
+    "without_same_detail": {
+     "documents": 20,
+     "documents_without_an_answer": 1,
+     "wrong_among_accepted": {
+      "count": 1,
+      "of": 36,
+      "share": 0.0278
+     },
+     "wrong_among_accepted_best_case": {
+      "count": 0,
+      "of": 36,
+      "share": 0.0
+     },
+     "accepted_wrong": 0,
+     "accepted_partial": 0,
+     "accepted_ambiguous": 1,
+     "accepted_ambiguous_surely_wrong": 0,
+     "accepted_unmatched_on_page": 0,
+     "accepted_not_judged": 28,
+     "accepted_copied_not_listed": 0,
+     "accepted_not_on_page": 0,
+     "accepted_of_printed": {
+      "count": 35,
+      "of": 80,
+      "share": 0.4375
+     },
+     "no_label_found": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_wrong_among_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "values_read": 154,
+     "values_read_wrong": 0,
+     "printed_values_missed": {
+      "count": 13,
+      "of": 80,
+      "share": 0.1625
+     },
+     "ambiguous_readings": 2,
+     "problems_caught": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_evidence": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_without_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_by_type": {},
+     "correct_documents_flagged": {
+      "count": 1,
+      "of": 20,
+      "share": 0.05
+     },
+     "flagged_after_a_misreading": 0,
+     "correct_documents_with_nothing_accepted": {
+      "count": 5,
+      "of": 20,
+      "share": 0.25
+     },
+     "alarms_in_the_wrong_place": 0,
+     "helpful_suggestions": 0,
+     "harmful_suggestions": 0,
+     "calls_per_document": 6.45,
+     "seconds_per_document": 21.2
+    },
+    "without_typed_file": {
+     "documents": 20,
+     "documents_without_an_answer": 1,
+     "wrong_among_accepted": {
+      "count": 1,
+      "of": 36,
+      "share": 0.0278
+     },
+     "wrong_among_accepted_best_case": {
+      "count": 0,
+      "of": 36,
+      "share": 0.0
+     },
+     "accepted_wrong": 0,
+     "accepted_partial": 0,
+     "accepted_ambiguous": 1,
+     "accepted_ambiguous_surely_wrong": 0,
+     "accepted_unmatched_on_page": 0,
+     "accepted_not_judged": 28,
+     "accepted_copied_not_listed": 0,
+     "accepted_not_on_page": 0,
+     "accepted_of_printed": {
+      "count": 35,
+      "of": 80,
+      "share": 0.4375
+     },
+     "no_label_found": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_wrong_among_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "values_read": 154,
+     "values_read_wrong": 0,
+     "printed_values_missed": {
+      "count": 13,
+      "of": 80,
+      "share": 0.1625
+     },
+     "ambiguous_readings": 2,
+     "problems_caught": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_evidence": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_without_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_by_type": {},
+     "correct_documents_flagged": {
+      "count": 1,
+      "of": 20,
+      "share": 0.05
+     },
+     "flagged_after_a_misreading": 0,
+     "correct_documents_with_nothing_accepted": {
+      "count": 5,
+      "of": 20,
+      "share": 0.25
+     },
+     "alarms_in_the_wrong_place": 0,
+     "helpful_suggestions": 0,
+     "harmful_suggestions": 0,
+     "calls_per_document": 6.45,
+     "seconds_per_document": 21.2
+    },
+    "without_proof": {
+     "documents": 20,
+     "documents_without_an_answer": 1,
+     "wrong_among_accepted": {
+      "count": 1,
+      "of": 36,
+      "share": 0.0278
+     },
+     "wrong_among_accepted_best_case": {
+      "count": 0,
+      "of": 36,
+      "share": 0.0
+     },
+     "accepted_wrong": 0,
+     "accepted_partial": 0,
+     "accepted_ambiguous": 1,
+     "accepted_ambiguous_surely_wrong": 0,
+     "accepted_unmatched_on_page": 0,
+     "accepted_not_judged": 28,
+     "accepted_copied_not_listed": 0,
+     "accepted_not_on_page": 0,
+     "accepted_of_printed": {
+      "count": 35,
+      "of": 80,
+      "share": 0.4375
+     },
+     "no_label_found": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_wrong_among_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "values_read": 154,
+     "values_read_wrong": 0,
+     "printed_values_missed": {
+      "count": 13,
+      "of": 80,
+      "share": 0.1625
+     },
+     "ambiguous_readings": 2,
+     "problems_caught": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_evidence": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_without_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_by_type": {},
+     "correct_documents_flagged": {
+      "count": 1,
+      "of": 20,
+      "share": 0.05
+     },
+     "flagged_after_a_misreading": 0,
+     "correct_documents_with_nothing_accepted": {
+      "count": 5,
+      "of": 20,
+      "share": 0.25
+     },
+     "alarms_in_the_wrong_place": 0,
+     "helpful_suggestions": 0,
+     "harmful_suggestions": 0,
+     "calls_per_document": 6.45,
+     "seconds_per_document": 21.2
+    },
+    "without_close_ups": {
+     "documents": 20,
+     "documents_without_an_answer": 1,
+     "wrong_among_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "wrong_among_accepted_best_case": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "accepted_wrong": 0,
+     "accepted_partial": 0,
+     "accepted_ambiguous": 0,
+     "accepted_ambiguous_surely_wrong": 0,
+     "accepted_unmatched_on_page": 0,
+     "accepted_not_judged": 0,
+     "accepted_copied_not_listed": 0,
+     "accepted_not_on_page": 0,
+     "accepted_of_printed": {
+      "count": 0,
+      "of": 80,
+      "share": 0.0
+     },
+     "no_label_found": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_wrong_among_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "values_read": 154,
+     "values_read_wrong": 0,
+     "printed_values_missed": {
+      "count": 13,
+      "of": 80,
+      "share": 0.1625
+     },
+     "ambiguous_readings": 2,
+     "problems_caught": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_evidence": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_without_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_by_type": {},
+     "correct_documents_flagged": {
+      "count": 1,
+      "of": 20,
+      "share": 0.05
+     },
+     "flagged_after_a_misreading": 0,
+     "correct_documents_with_nothing_accepted": {
+      "count": 20,
+      "of": 20,
+      "share": 1.0
+     },
+     "alarms_in_the_wrong_place": 0,
+     "helpful_suggestions": 0,
+     "harmful_suggestions": 0,
+     "calls_per_document": 1.0,
+     "seconds_per_document": 7.7
+    },
+    "without_partly_unclear": {
+     "documents": 20,
+     "documents_without_an_answer": 1,
+     "wrong_among_accepted": {
+      "count": 1,
+      "of": 32,
+      "share": 0.0312
+     },
+     "wrong_among_accepted_best_case": {
+      "count": 0,
+      "of": 32,
+      "share": 0.0
+     },
+     "accepted_wrong": 0,
+     "accepted_partial": 0,
+     "accepted_ambiguous": 1,
+     "accepted_ambiguous_surely_wrong": 0,
+     "accepted_unmatched_on_page": 0,
+     "accepted_not_judged": 21,
+     "accepted_copied_not_listed": 0,
+     "accepted_not_on_page": 0,
+     "accepted_of_printed": {
+      "count": 31,
+      "of": 80,
+      "share": 0.3875
+     },
+     "no_label_found": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_wrong_among_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "values_read": 154,
+     "values_read_wrong": 0,
+     "printed_values_missed": {
+      "count": 13,
+      "of": 80,
+      "share": 0.1625
+     },
+     "ambiguous_readings": 2,
+     "problems_caught": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_evidence": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_without_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_by_type": {},
+     "correct_documents_flagged": {
+      "count": 1,
+      "of": 20,
+      "share": 0.05
+     },
+     "flagged_after_a_misreading": 0,
+     "correct_documents_with_nothing_accepted": {
+      "count": 6,
+      "of": 20,
+      "share": 0.3
+     },
+     "alarms_in_the_wrong_place": 0,
+     "helpful_suggestions": 0,
+     "harmful_suggestions": 0,
+     "calls_per_document": 6.45,
+     "seconds_per_document": 21.2
+    },
+    "without_outside_reader": {
+     "documents": 20,
+     "documents_without_an_answer": 1,
+     "wrong_among_accepted": {
+      "count": 0,
+      "of": 9,
+      "share": 0.0
+     },
+     "wrong_among_accepted_best_case": {
+      "count": 0,
+      "of": 9,
+      "share": 0.0
+     },
+     "accepted_wrong": 0,
+     "accepted_partial": 0,
+     "accepted_ambiguous": 0,
+     "accepted_ambiguous_surely_wrong": 0,
+     "accepted_unmatched_on_page": 0,
+     "accepted_not_judged": 3,
+     "accepted_copied_not_listed": 0,
+     "accepted_not_on_page": 0,
+     "accepted_of_printed": {
+      "count": 9,
+      "of": 80,
+      "share": 0.1125
+     },
+     "no_label_found": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "no_label_wrong_among_accepted": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "values_read": 154,
+     "values_read_wrong": 0,
+     "printed_values_missed": {
+      "count": 13,
+      "of": 80,
+      "share": 0.1625
+     },
+     "ambiguous_readings": 2,
+     "problems_caught": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_evidence": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_with_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_caught_without_matching_check": {
+      "count": 0,
+      "of": 0,
+      "share": null
+     },
+     "problems_by_type": {},
+     "correct_documents_flagged": {
+      "count": 0,
+      "of": 20,
+      "share": 0.0
+     },
+     "flagged_after_a_misreading": 0,
+     "correct_documents_with_nothing_accepted": {
+      "count": 16,
+      "of": 20,
+      "share": 0.8
+     },
+     "alarms_in_the_wrong_place": 0,
+     "helpful_suggestions": 0,
+     "harmful_suggestions": 0,
+     "calls_per_document": 6.45,
+     "seconds_per_document": 21.2
+    }
+   }
+  }
+ },
+ "details": [
+  {
+   "document": "receipt_000",
+   "method": "patram_alone",
+   "failed": false,
+   "alarm": false,
+   "problems": [],
+   "not_right": [],
+   "copied_not_listed": [],
+   "missed": [
+    "TOTAL"
+   ]
+  },
+  {
+   "document": "receipt_000",
+   "method": "kasauti",
+   "failed": false,
+   "alarm": false,
+   "problems": [],
+   "not_right": [],
+   "copied_not_listed": []
+  },
+  {
+   "document": "receipt_001",
+   "method": "patram_alone",
+   "failed": false,
+   "alarm": false,
+   "problems": [],
+   "not_right": [],
+   "copied_not_listed": [],
+   "missed": []
+  },
+  {
+   "document": "receipt_001",
+   "method": "kasauti",
+   "failed": false,
+   "alarm": false,
+   "problems": [],
+   "not_right": [],
+   "copied_not_listed": []
+  },
+  {
+   "document": "receipt_002",
+   "method": "patram_alone",
+   "failed": false,
+   "alarm": false,
+   "problems": [],
+   "not_right": [
+    {
+     "label": "TOTAL SALES",
+     "read": "28.000",
+     "status": "accept",
+     "result": "ambiguous_maybe",
+     "printed": null
+    },
+    {
+     "label": "TOTAL ITEMS",
+     "read": "1",
+     "status": "accept",
+     "result": "ambiguous_wrong",
+     "printed": null
+    }
+   ],
+   "copied_not_listed": [],
+   "missed": [
+    "TOTAL SAI S"
+   ]
+  },
+  {
+   "document": "receipt_002",
+   "method": "kasauti",
+   "failed": false,
+   "alarm": false,
+   "problems": [],
+   "not_right": [
+    {
+     "label": "TOTAL SALES",
+     "read": "28.000",
+     "status": "accept",
+     "result": "ambiguous_maybe",
+     "printed": null
+    },
+    {
+     "label": "TOTAL ITEMS",
+     "read": "1",
+     "status": "review",
+     "result": "ambiguous_wrong",
+     "printed": null
+    }
+   ],
+   "copied_not_listed": []
+  },
+  {
+   "document": "receipt_003",
+   "method": "patram_alone",
+   "failed": false,
+   "alarm": false,
+   "problems": [],
+   "not_right": [],
+   "copied_not_listed": [],
+   "missed": []
+  },
+  {
+   "document": "receipt_003",
+   "method": "kasauti",
+   "failed": false,
+   "alarm": false,
+   "problems": [],
+   "not_right": [],
+   "copied_not_listed": []
+  },
+  {
+   "document": "receipt_004",
+   "method": "patram_alone",
+   "failed": false,
+   "alarm": false,
+   "problems": [],
+   "not_right": [],
+   "copied_not_listed": [],
+   "missed": []
+  },
+  {
+   "document": "receipt_004",
+   "method": "kasauti",
+   "failed": false,
+   "alarm": true,
+   "problems": [],
+   "not_right": [],
+   "copied_not_listed": []
+  },
+  {
+   "document": "receipt_005",
+   "method": "patram_alone",
+   "failed": false,
+   "alarm": false,
+   "problems": [],
+   "not_right": [],
+   "copied_not_listed": [],
+   "missed": []
+  },
+  {
+   "document": "receipt_005",
+   "method": "kasauti",
+   "failed": false,
+   "alarm": false,
+   "problems": [],
+   "not_right": [],
+   "copied_not_listed": []
+  },
+  {
+   "document": "receipt_006",
+   "method": "patram_alone",
+   "failed": false,
+   "alarm": false,
+   "problems": [],
+   "not_right": [],
+   "copied_not_listed": [],
+   "missed": []
+  },
+  {
+   "document": "receipt_006",
+   "method": "kasauti",
+   "failed": false,
+   "alarm": false,
+   "problems": [],
+   "not_right": [],
+   "copied_not_listed": []
+  },
+  {
+   "document": "receipt_007",
+   "method": "patram_alone",
+   "failed": false,
+   "alarm": false,
+   "problems": [],
+   "not_right": [],
+   "copied_not_listed": [],
+   "missed": [
+    "PB1 (10%)"
+   ]
+  },
+  {
+   "document": "receipt_007",
+   "method": "kasauti",
+   "failed": false,
+   "alarm": false,
+   "problems": [],
+   "not_right": [],
+   "copied_not_listed": []
+  },
+  {
+   "document": "receipt_008",
+   "method": "patram_alone",
+   "failed": false,
+   "alarm": false,
+   "problems": [],
+   "not_right": [],
+   "copied_not_listed": [],
+   "missed": []
+  },
+  {
+   "document": "receipt_008",
+   "method": "kasauti",
+   "failed": false,
+   "alarm": false,
+   "problems": [],
+   "not_right": [],
+   "copied_not_listed": []
+  },
+  {
+   "document": "receipt_009",
+   "method": "patram_alone",
+   "failed": false,
+   "alarm": false,
+   "problems": [],
+   "not_right": [],
+   "copied_not_listed": [],
+   "missed": [
+    "Kembalian"
+   ]
+  },
+  {
+   "document": "receipt_009",
+   "method": "kasauti",
+   "failed": false,
+   "alarm": false,
+   "problems": [],
+   "not_right": [],
+   "copied_not_listed": []
+  },
+  {
+   "document": "receipt_010",
+   "method": "patram_alone",
+   "failed": false,
+   "alarm": false,
+   "problems": [],
+   "not_right": [],
+   "copied_not_listed": [],
+   "missed": []
+  },
+  {
+   "document": "receipt_010",
+   "method": "kasauti",
+   "failed": false,
+   "alarm": false,
+   "problems": [],
+   "not_right": [],
+   "copied_not_listed": []
+  },
+  {
+   "document": "receipt_011",
+   "method": "patram_alone",
+   "failed": false,
+   "alarm": false,
+   "problems": [],
+   "not_right": [],
+   "copied_not_listed": [],
+   "missed": []
+  },
+  {
+   "document": "receipt_011",
+   "method": "kasauti",
+   "failed": false,
+   "alarm": false,
+   "problems": [],
+   "not_right": [],
+   "copied_not_listed": []
+  },
+  {
+   "document": "receipt_012",
+   "method": "patram_alone",
+   "failed": false,
+   "alarm": false,
+   "problems": [],
+   "not_right": [],
+   "copied_not_listed": [],
+   "missed": [
+    "TOTAL"
+   ]
+  },
+  {
+   "document": "receipt_012",
+   "method": "kasauti",
+   "failed": false,
+   "alarm": false,
+   "problems": [],
+   "not_right": [],
+   "copied_not_listed": []
+  },
+  {
+   "document": "receipt_013",
+   "method": "patram_alone",
+   "failed": true,
+   "alarm": false,
+   "problems": [],
+   "not_right": [],
+   "copied_not_listed": [],
+   "missed": [
+    "TOTAL",
+    "DPP",
+    "TAX 10.00 %",
+    "GRAND TOTAL",
+    "TUNAI",
+    "KEMBALI"
+   ]
+  },
+  {
+   "document": "receipt_013",
+   "method": "kasauti",
+   "failed": true,
+   "alarm": false,
+   "problems": [],
+   "not_right": [],
+   "copied_not_listed": []
+  },
+  {
+   "document": "receipt_014",
+   "method": "patram_alone",
+   "failed": false,
+   "alarm": false,
+   "problems": [],
+   "not_right": [],
+   "copied_not_listed": [],
+   "missed": [
+    "PB1"
+   ]
+  },
+  {
+   "document": "receipt_014",
+   "method": "kasauti",
+   "failed": false,
+   "alarm": false,
+   "problems": [],
+   "not_right": [],
+   "copied_not_listed": []
+  },
+  {
+   "document": "receipt_015",
+   "method": "patram_alone",
+   "failed": false,
+   "alarm": false,
+   "problems": [],
+   "not_right": [],
+   "copied_not_listed": [],
+   "missed": []
+  },
+  {
+   "document": "receipt_015",
+   "method": "kasauti",
+   "failed": false,
+   "alarm": false,
+   "problems": [],
+   "not_right": [],
+   "copied_not_listed": []
+  },
+  {
+   "document": "receipt_016",
+   "method": "patram_alone",
+   "failed": false,
+   "alarm": false,
+   "problems": [],
+   "not_right": [],
+   "copied_not_listed": [],
+   "missed": []
+  },
+  {
+   "document": "receipt_016",
+   "method": "kasauti",
+   "failed": false,
+   "alarm": false,
+   "problems": [],
+   "not_right": [],
+   "copied_not_listed": []
+  },
+  {
+   "document": "receipt_017",
+   "method": "patram_alone",
+   "failed": false,
+   "alarm": false,
+   "problems": [],
+   "not_right": [],
+   "copied_not_listed": [],
+   "missed": []
+  },
+  {
+   "document": "receipt_017",
+   "method": "kasauti",
+   "failed": false,
+   "alarm": false,
+   "problems": [],
+   "not_right": [],
+   "copied_not_listed": []
+  },
+  {
+   "document": "receipt_018",
+   "method": "patram_alone",
+   "failed": false,
+   "alarm": false,
+   "problems": [],
+   "not_right": [],
+   "copied_not_listed": [],
+   "missed": [
+    "Kembalian"
+   ]
+  },
+  {
+   "document": "receipt_018",
+   "method": "kasauti",
+   "failed": false,
+   "alarm": false,
+   "problems": [],
+   "not_right": [],
+   "copied_not_listed": []
+  },
+  {
+   "document": "receipt_019",
+   "method": "patram_alone",
+   "failed": false,
+   "alarm": false,
+   "problems": [],
+   "not_right": [],
+   "copied_not_listed": [],
+   "missed": []
+  },
+  {
+   "document": "receipt_019",
+   "method": "kasauti",
+   "failed": false,
+   "alarm": false,
+   "problems": [],
+   "not_right": [],
+   "copied_not_listed": []
+  }
+ ]
+}

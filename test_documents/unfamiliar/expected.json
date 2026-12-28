@@ -1,0 +1,103 @@
+{
+ "note": "Written before any test. Neither Patram nor Kasauti is given this file.",
+ "pages": {
+  "1_electricity_bill.png": {
+   "mistakes": [],
+   "values": {
+    "Consumer name": "Meenal Tadvi",
+    "Consumer number": "4471 0926 35",
+    "Bill date": "04-11-2026",
+    "Due date": "25-11-2026",
+    "Previous reading": "18342",
+    "Present reading": "18517",
+    "Units used": "175",
+    "Energy charge": "1,032.50",
+    "Fixed charge": "120.00",
+    "Electricity duty": "184.40",
+    "Meter rent": "15.00",
+    "Total payable (Rs)": "1,351.90"
+   }
+  },
+  "2_travel_claim_wrong_total.jpg": {
+   "mistakes": [
+    "The total says 9,875, but the amounts add up to 8,975."
+   ],
+   "values": {
+    "Claimed by": "Rohit Saikia",
+    "Department": "Soil Science",
+    "Claim no.": "TA/2026/0388",
+    "Journey from": "09/09/2026",
+    "Journey to": "12/09/2026",
+    "Train fare": "2,340",
+    "Hotel": "4,500",
+    "Local taxi": "860",
+    "Food": "1,275",
+    "Total": "9,875"
+   }
+  },
+  "3_bus_ticket.png": {
+   "mistakes": [],
+   "values": {
+    "Ticket No": "GV5520817",
+    "Passenger": "Farida Contractor",
+    "From": "Ambernath",
+    "To": "Sawantwadi",
+    "Date": "17 Oct 2026",
+    "Departure": "21:45",
+    "Seat": "L7",
+    "Base fare": "940.00",
+    "Service fee": "35.00",
+    "GST": "48.75",
+    "Total Rs": "1023.75"
+   }
+  },
+  "4_hindi_fee_receipt.png": {
+   "mistakes": [],
+   "values": {
+    "रसीद संख्या": "1186",
+    "दिनांक": "06/07/2026",
+    "छात्र का नाम": "कविता राठौर",
+    "कक्षा": "9",
+    "शिक्षण शुल्क": "1800",
+    "पुस्तकालय शुल्क": "250",
+    "खेल शुल्क": "300",
+    "कुल योग": "2350"
+   }
+  },
+  "5_library_card.jpg": {
+   "mistakes": [
+    "The card expires (14-06-2025) before it was issued (15-06-2026)."
+   ],
+   "values": {
+    "Name": "Meenal Tadvi",
+    "Date of birth": "21-03-1994",
+    "Member ID": "KDL-20417",
+    "Issued on": "15-06-2026",
+    "Valid until": "14-06-2025"
+   }
+  },
+  "6_join_letter.png": {
+   "mistakes": [
+    "The notice period is 30 days in one place and 45 days in another."
+   ],
+   "values": {
+    "Name": "Meenal Tadvi",
+    "Post": "Quality Assistant",
+    "Join on": "1 December 2026",
+    "Monthly pay": "Rs 27,400",
+    "Notice period": "30 days / 45 days",
+    "Date of birth": "21-03-1991"
+   }
+  }
+ },
+ "set": {
+  "files": [
+   "1_electricity_bill.png",
+   "5_library_card.jpg",
+   "6_join_letter.png"
+  ],
+  "mistakes": [
+   "Meenal Tadvi's birth date is 21-03-1994 on the card and 21-03-1991 in the letter."
+  ]
+ }
+}

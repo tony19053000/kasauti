@@ -1,0 +1,261 @@
+[{"stream_name":"stderr","time":9.089636294,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.089691812,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.089699067,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.089703574,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":9.742215769,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.742250787,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.742255985,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.742260249,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":11.88136458,"data":"warning: The `--system` flag has no effect, `uv venv` always ignores virtual environments when finding a Python interpreter; did you mean `--no-managed-python`?\n"}
+,{"stream_name":"stderr","time":12.04408961,"data":"Using CPython 3.13.16 interpreter at: /usr/bin/python3\n"}
+,{"stream_name":"stderr","time":12.045451982,"data":"Creating virtual environment at: .venv\n"}
+,{"stream_name":"stderr","time":12.054011233,"data":"Activate with: source .venv/bin/activate\n"}
+,{"stream_name":"stderr","time":12.082909213,"data":"warning: The `--system` flag has no effect, `uv venv` always ignores virtual environments when finding a Python interpreter; did you mean `--no-managed-python`?\n"}
+,{"stream_name":"stderr","time":12.082926513,"data":"Using CPython 3.13.16 interpreter at: /usr/bin/python3\n"}
+,{"stream_name":"stderr","time":12.082930912,"data":"Creating virtual environment at: .venv\n"}
+,{"stream_name":"stderr","time":12.082934437,"data":"Activate with: source .venv/bin/activate\n"}
+,{"stream_name":"stderr","time":12.082939803,"data":"\n"}
+,{"stream_name":"stderr","time":12.082947147,"data":"warning: The `--system` flag has no effect, `uv venv` always ignores virtual environments when finding a Python interpreter; did you mean `--no-managed-python`?\n"}
+,{"stream_name":"stderr","time":12.082949681,"data":"Using CPython 3.13.16 interpreter at: /usr/bin/python3\n"}
+,{"stream_name":"stderr","time":12.082952002,"data":"Creating virtual environment at: .venv\n"}
+,{"stream_name":"stderr","time":12.082954312,"data":"Activate with: source .venv/bin/activate\n"}
+,{"stream_name":"stderr","time":12.628529099,"data":"Resolved 42 packages in 444ms\n"}
+,{"stream_name":"stderr","time":12.653271853,"data":"Downloading opencv-python-headless (60.8MiB)\n"}
+,{"stream_name":"stderr","time":12.662419916,"data":"Downloading numpy (15.0MiB)\n"}
+,{"stream_name":"stderr","time":12.666706873,"data":"Downloading pillow (6.8MiB)\n"}
+,{"stream_name":"stderr","time":12.668396949,"data":"Downloading rapidocr (26.0MiB)\n"}
+,{"stream_name":"stderr","time":12.668525912,"data":"Downloading pydantic-core (2.2MiB)\n"}
+,{"stream_name":"stderr","time":12.672310357,"data":"Downloading onnxruntime (26.5MiB)\n"}
+,{"stream_name":"stderr","time":12.672866349,"data":"Downloading pygments (1.2MiB)\n"}
+,{"stream_name":"stderr","time":12.683190789,"data":"Downloading shapely (2.2MiB)\n"}
+,{"stream_name":"stderr","time":12.831513414,"data":"Resolved 42 packages in 444ms\n"}
+,{"stream_name":"stderr","time":12.831533245,"data":"Downloading opencv-python-headless (60.8MiB)\n"}
+,{"stream_name":"stderr","time":12.831563091,"data":"Downloading numpy (15.0MiB)\n"}
+,{"stream_name":"stderr","time":12.831568128,"data":"Downloading pillow (6.8MiB)\n"}
+,{"stream_name":"stderr","time":12.831572333,"data":"Downloading rapidocr (26.0MiB)\n"}
+,{"stream_name":"stderr","time":12.831576296,"data":"Downloading pydantic-core (2.2MiB)\n"}
+,{"stream_name":"stderr","time":12.831579542,"data":"Downloading onnxruntime (26.5MiB)\n"}
+,{"stream_name":"stderr","time":12.831583178,"data":"Downloading pygments (1.2MiB)\n"}
+,{"stream_name":"stderr","time":12.831586843,"data":"Downloading shapely (2.2MiB)\n"}
+,{"stream_name":"stderr","time":12.831590549,"data":"\n"}
+,{"stream_name":"stderr","time":12.831594198,"data":"Resolved 42 packages in 444ms\n"}
+,{"stream_name":"stderr","time":12.831597554,"data":"Downloading opencv-python-headless (60.8MiB)\n"}
+,{"stream_name":"stderr","time":12.83160096,"data":"Downloading numpy (15.0MiB)\n"}
+,{"stream_name":"stderr","time":12.831604289,"data":"Downloading pillow (6.8MiB)\n"}
+,{"stream_name":"stderr","time":12.831607614,"data":"Downloading rapidocr (26.0MiB)\n"}
+,{"stream_name":"stderr","time":12.831610917,"data":"Downloading pydantic-core (2.2MiB)\n"}
+,{"stream_name":"stderr","time":12.831614312,"data":"Downloading onnxruntime (26.5MiB)\n"}
+,{"stream_name":"stderr","time":12.831617689,"data":"Downloading pygments (1.2MiB)\n"}
+,{"stream_name":"stderr","time":12.831621039,"data":"Downloading shapely (2.2MiB)\n"}
+,{"stream_name":"stderr","time":12.904819688,"data":" Downloaded pygments\n"}
+,{"stream_name":"stderr","time":12.953419858,"data":" Downloaded pydantic-core\n"}
+,{"stream_name":"stderr","time":12.986625355,"data":" Downloaded shapely\n"}
+,{"stream_name":"stderr","time":13.106972985,"data":" Downloaded pygments\n"}
+,{"stream_name":"stderr","time":13.106997009,"data":" Downloaded pydantic-core\n"}
+,{"stream_name":"stderr","time":13.107001292,"data":" Downloaded shapely\n"}
+,{"stream_name":"stderr","time":13.107004764,"data":"\n"}
+,{"stream_name":"stderr","time":13.107009724,"data":" Downloaded pygments\n"}
+,{"stream_name":"stderr","time":13.107016872,"data":" Downloaded pydantic-core\n"}
+,{"stream_name":"stderr","time":13.107020124,"data":" Downloaded shapely\n"}
+,{"stream_name":"stderr","time":13.183252668,"data":" Downloaded pillow\n"}
+,{"stream_name":"stderr","time":13.385706839000001,"data":" Downloaded pillow\n"}
+,{"stream_name":"stderr","time":13.385727898,"data":"\n"}
+,{"stream_name":"stderr","time":13.385732301,"data":" Downloaded pillow\n"}
+,{"stream_name":"stderr","time":13.451596843,"data":" Downloaded numpy\n"}
+,{"stream_name":"stderr","time":13.654235258,"data":" Downloaded numpy\n"}
+,{"stream_name":"stderr","time":13.654262752,"data":"\n"}
+,{"stream_name":"stderr","time":13.654267225,"data":" Downloaded numpy\n"}
+,{"stream_name":"stderr","time":13.775046811,"data":" Downloaded rapidocr\n"}
+,{"stream_name":"stderr","time":13.805584763,"data":" Downloaded onnxruntime\n"}
+,{"stream_name":"stderr","time":13.977591,"data":" Downloaded rapidocr\n"}
+,{"stream_name":"stderr","time":13.977615865,"data":" Downloaded onnxruntime\n"}
+,{"stream_name":"stderr","time":13.977620012,"data":"\n"}
+,{"stream_name":"stderr","time":13.977623343,"data":" Downloaded rapidocr\n"}
+,{"stream_name":"stderr","time":13.977626772,"data":" Downloaded onnxruntime\n"}
+,{"stream_name":"stderr","time":14.092855575,"data":" Downloaded opencv-python-headless\n"}
+,{"stream_name":"stderr","time":14.093193869,"data":"Prepared 42 packages in 1.46s\n"}
+,{"stream_name":"stderr","time":14.141012242,"data":"Installed 42 packages in 45ms\n"}
+,{"stream_name":"stderr","time":14.141188608,"data":" + annotated-doc==0.0.7\n"}
+,{"stream_name":"stderr","time":14.141200297,"data":" + annotated-types==0.8.0\n"}
+,{"stream_name":"stderr","time":14.141204131,"data":" + anyio==4.16.0\n"}
+,{"stream_name":"stderr","time":14.141236598,"data":" + certifi==2026.11.20\n"}
+,{"stream_name":"stderr","time":14.141296771,"data":" + charset-normalizer==3.5.3\n"}
+,{"stream_name":"stderr","time":14.141382548,"data":" + click==8.5.1\n"}
+,{"stream_name":"stderr","time":14.141407701,"data":" + colorlog==6.12.0\n"}
+,{"stream_name":"stderr","time":14.141473389,"data":" + et-xmlfile==2.0.0\n"}
+,{"stream_name":"stderr","time":14.141492011,"data":" + fastapi==0.168.4\n"}
+,{"stream_name":"stderr","time":14.14156367,"data":" + flatbuffers==26.12.11\n"}
+,{"stream_name":"stderr","time":14.141646741,"data":" + h11==0.16.0\n"}
+,{"stream_name":"stderr","time":14.141818116,"data":" + httpcore==1.0.9\n"}
+,{"stream_name":"stderr","time":14.141825893,"data":" + httpx==0.29.0\n"}
+,{"stream_name":"stderr","time":14.141830433,"data":" + idna==3.22\n"}
+,{"stream_name":"stderr","time":14.141885397,"data":" + iniconfig==2.3.1\n"}
+,{"stream_name":"stderr","time":14.141951802,"data":" + numpy==2.5.5\n"}
+,{"stream_name":"stderr","time":14.142055103,"data":" + omegaconf==2.4.0\n"}
+,{"stream_name":"stderr","time":14.142099827,"data":" + onnxruntime==1.32.0\n"}
+,{"stream_name":"stderr","time":14.14218606,"data":" + opencv-python-headless==5.1.0.95\n"}
+,{"stream_name":"stderr","time":14.142208142,"data":" + openpyxl==3.1.5\n"}
+,{"stream_name":"stderr","time":14.142311607,"data":" + opentelemetry-api==1.46.2\n"}
+,{"stream_name":"stderr","time":14.142401229,"data":" + packaging==26.4\n"}
+,{"stream_name":"stderr","time":14.142407524,"data":" + pillow==13.0.0\n"}
+,{"stream_name":"stderr","time":14.14245762,"data":" + pluggy==1.7.0\n"}
+,{"stream_name":"stderr","time":14.142545373,"data":" + protobuf==7.37.1\n"}
+,{"stream_name":"stderr","time":14.142596169,"data":" + pyclipper==1.4.0\n"}
+,{"stream_name":"stderr","time":14.142703193,"data":" + pydantic==2.14.4\n"}
+,{"stream_name":"stderr","time":14.142755391,"data":" + pydantic-core==2.50.5\n"}
+,{"stream_name":"stderr","time":14.142772708,"data":" + pygments==2.21.1\n"}
+,{"stream_name":"stderr","time":14.142862174,"data":" + pytest==9.2.0\n"}
+,{"stream_name":"stderr","time":14.143026206,"data":" + python-multipart==0.0.37\n"}
+,{"stream_name":"stderr","time":14.143046203,"data":" + pyyaml==6.0.5\n"}
+,{"stream_name":"stderr","time":14.143090942,"data":" + rapidocr==3.10.1\n"}
+,{"stream_name":"stderr","time":14.143748832,"data":" + requests==2.34.2\n"}
+,{"stream_name":"stderr","time":14.143761404,"data":" + shapely==2.2.0\n"}
+,{"stream_name":"stderr","time":14.143766412,"data":" + six==1.17.0\n"}
+,{"stream_name":"stderr","time":14.143771107,"data":" + starlette==1.11.2\n"}
+,{"stream_name":"stderr","time":14.143775871,"data":" + tqdm==4.70.2\n"}
+,{"stream_name":"stderr","time":14.14378041,"data":" + typing-extensions==4.16.0\n"}
+,{"stream_name":"stderr","time":14.143784603,"data":" + typing-inspection==0.4.5\n"}
+,{"stream_name":"stderr","time":14.143857097,"data":" + urllib3==2.8.1\n"}
+,{"stream_name":"stderr","time":14.143867206,"data":" + uvicorn==0.58.0\n"}
+,{"stream_name":"stderr","time":14.20680357,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stderr","time":14.206824518,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stderr","time":14.295264999,"data":" Downloaded opencv-python-headless\n"}
+,{"stream_name":"stderr","time":14.29528964,"data":"Prepared 42 packages in 1.46s\n"}
+,{"stream_name":"stderr","time":14.295295387,"data":"Installed 42 packages in 45ms\n"}
+,{"stream_name":"stderr","time":14.295299443,"data":" + annotated-doc==0.0.7\n"}
+,{"stream_name":"stderr","time":14.295303039,"data":" + annotated-types==0.8.0\n"}
+,{"stream_name":"stderr","time":14.295306547,"data":" + anyio==4.16.0\n"}
+,{"stream_name":"stderr","time":14.295310051,"data":" + certifi==2026.11.20\n"}
+,{"stream_name":"stderr","time":14.295313479,"data":" + charset-normalizer==3.5.3\n"}
+,{"stream_name":"stderr","time":14.295316961,"data":" + click==8.5.1\n"}
+,{"stream_name":"stderr","time":14.295320344,"data":" + colorlog==6.12.0\n"}
+,{"stream_name":"stderr","time":14.295323735,"data":" + et-xmlfile==2.0.0\n"}
+,{"stream_name":"stderr","time":14.295328621,"data":" + fastapi==0.168.4\n"}
+,{"stream_name":"stderr","time":14.295336566,"data":" + flatbuffers==26.12.11\n"}
+,{"stream_name":"stderr","time":14.295340591,"data":" + h11==0.16.0\n"}
+,{"stream_name":"stderr","time":14.295342939,"data":" + httpcore==1.0.9\n"}
+,{"stream_name":"stderr","time":14.295345253,"data":" + httpx==0.29.0\n"}
+,{"stream_name":"stderr","time":14.295347854,"data":" + idna==3.22\n"}
+,{"stream_name":"stderr","time":14.295350181,"data":" + iniconfig==2.3.1\n"}
+,{"stream_name":"stderr","time":14.295352485,"data":" + numpy==2.5.5\n"}
+,{"stream_name":"stderr","time":14.295354734,"data":" + omegaconf==2.4.0\n"}
+,{"stream_name":"stderr","time":14.295357063,"data":" + onnxruntime==1.32.0\n"}
+,{"stream_name":"stderr","time":14.295359371,"data":" + opencv-python-headless==5.1.0.95\n"}
+,{"stream_name":"stderr","time":14.295361738,"data":" + openpyxl==3.1.5\n"}
+,{"stream_name":"stderr","time":14.295363998,"data":" + opentelemetry-api==1.46.2\n"}
+,{"stream_name":"stderr","time":14.295366375,"data":" + packaging==26.4\n"}
+,{"stream_name":"stderr","time":14.295368655,"data":" + pillow==13.0.0\n"}
+,{"stream_name":"stderr","time":14.295370913,"data":" + pluggy==1.7.0\n"}
+,{"stream_name":"stderr","time":14.295373157,"data":" + protobuf==7.37.1\n"}
+,{"stream_name":"stderr","time":14.295375512,"data":" + pyclipper==1.4.0\n"}
+,{"stream_name":"stderr","time":14.295377756,"data":" + pydantic==2.14.4\n"}
+,{"stream_name":"stderr","time":14.295380014,"data":" + pydantic-core==2.50.5\n"}
+,{"stream_name":"stderr","time":14.295382289,"data":" + pygments==2.21.1\n"}
+,{"stream_name":"stderr","time":14.295384619,"data":" + pytest==9.2.0\n"}
+,{"stream_name":"stderr","time":14.295386848,"data":" + python-multipart==0.0.37\n"}
+,{"stream_name":"stderr","time":14.295389132,"data":" + pyyaml==6.0.5\n"}
+,{"stream_name":"stderr","time":14.29539137,"data":" + rapidocr==3.10.1\n"}
+,{"stream_name":"stderr","time":14.29539363,"data":" + requests==2.34.2\n"}
+,{"stream_name":"stderr","time":14.29539626,"data":" + shapely==2.2.0\n"}
+,{"stream_name":"stderr","time":14.295398544,"data":" + six==1.17.0\n"}
+,{"stream_name":"stderr","time":14.295400778,"data":" + starlette==1.11.2\n"}
+,{"stream_name":"stderr","time":14.295403042,"data":" + tqdm==4.70.2\n"}
+,{"stream_name":"stderr","time":14.295405334,"data":" + typing-extensions==4.16.0\n"}
+,{"stream_name":"stderr","time":14.295407598,"data":" + typing-inspection==0.4.5\n"}
+,{"stream_name":"stderr","time":14.295409882,"data":" + urllib3==2.8.1\n"}
+,{"stream_name":"stderr","time":14.295420047,"data":" + uvicorn==0.58.0\n"}
+,{"stream_name":"stderr","time":14.295422558,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stderr","time":14.295424934,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stderr","time":14.295427259,"data":"\n"}
+,{"stream_name":"stderr","time":14.295429514,"data":" Downloaded opencv-python-headless\n"}
+,{"stream_name":"stderr","time":14.295431864,"data":"Prepared 42 packages in 1.46s\n"}
+,{"stream_name":"stderr","time":14.295434224,"data":"Installed 42 packages in 45ms\n"}
+,{"stream_name":"stderr","time":14.295436524,"data":" + annotated-doc==0.0.7\n"}
+,{"stream_name":"stderr","time":14.295438829,"data":" + annotated-types==0.8.0\n"}
+,{"stream_name":"stderr","time":14.295441139,"data":" + anyio==4.16.0\n"}
+,{"stream_name":"stderr","time":14.295443404,"data":" + certifi==2026.11.20\n"}
+,{"stream_name":"stderr","time":14.295445703,"data":" + charset-normalizer==3.5.3\n"}
+,{"stream_name":"stderr","time":14.295448232,"data":" + click==8.5.1\n"}
+,{"stream_name":"stderr","time":14.29545055,"data":" + colorlog==6.12.0\n"}
+,{"stream_name":"stderr","time":14.295452842,"data":" + et-xmlfile==2.0.0\n"}
+,{"stream_name":"stderr","time":14.295455134000001,"data":" + fastapi==0.168.4\n"}
+,{"stream_name":"stderr","time":14.295457502,"data":" + flatbuffers==26.12.11\n"}
+,{"stream_name":"stderr","time":14.295459803,"data":" + h11==0.16.0\n"}
+,{"stream_name":"stderr","time":14.295462073,"data":" + httpcore==1.0.9\n"}
+,{"stream_name":"stderr","time":14.295464356,"data":" + httpx==0.29.0\n"}
+,{"stream_name":"stderr","time":14.295466719,"data":" + idna==3.22\n"}
+,{"stream_name":"stderr","time":14.29546898,"data":" + iniconfig==2.3.1\n"}
+,{"stream_name":"stderr","time":14.295471268,"data":" + numpy==2.5.5\n"}
+,{"stream_name":"stderr","time":14.29547355,"data":" + omegaconf==2.4.0\n"}
+,{"stream_name":"stderr","time":14.29547593,"data":" + onnxruntime==1.32.0\n"}
+,{"stream_name":"stderr","time":14.295478242,"data":" + opencv-python-headless==5.1.0.95\n"}
+,{"stream_name":"stderr","time":14.295480563,"data":" + openpyxl==3.1.5\n"}
+,{"stream_name":"stderr","time":14.295482906,"data":" + opentelemetry-api==1.46.2\n"}
+,{"stream_name":"stderr","time":14.295485299,"data":" + packaging==26.4\n"}
+,{"stream_name":"stderr","time":14.295487583,"data":" + pillow==13.0.0\n"}
+,{"stream_name":"stderr","time":14.295489882,"data":" + pluggy==1.7.0\n"}
+,{"stream_name":"stderr","time":14.295492152,"data":" + protobuf==7.37.1\n"}
+,{"stream_name":"stderr","time":14.295494516,"data":" + pyclipper==1.4.0\n"}
+,{"stream_name":"stderr","time":14.295496888,"data":" + pydantic==2.14.4\n"}
+,{"stream_name":"stderr","time":14.295513061,"data":" + pydantic-core==2.50.5\n"}
+,{"stream_name":"stderr","time":14.295515184,"data":" + pygments==2.21.1\n"}
+,{"stream_name":"stderr","time":14.295517299,"data":" + pytest==9.2.0\n"}
+,{"stream_name":"stderr","time":14.295519381,"data":" + python-multipart==0.0.37\n"}
+,{"stream_name":"stderr","time":14.295521532,"data":" + pyyaml==6.0.5\n"}
+,{"stream_name":"stderr","time":14.295523629,"data":" + rapidocr==3.10.1\n"}
+,{"stream_name":"stderr","time":14.295525735,"data":" + requests==2.34.2\n"}
+,{"stream_name":"stderr","time":14.295527834,"data":" + shapely==2.2.0\n"}
+,{"stream_name":"stderr","time":14.295529961,"data":" + six==1.17.0\n"}
+,{"stream_name":"stderr","time":14.295532051,"data":" + starlette==1.11.2\n"}
+,{"stream_name":"stderr","time":14.295534176,"data":" + tqdm==4.70.2\n"}
+,{"stream_name":"stderr","time":14.295539133,"data":" + typing-extensions==4.16.0\n"}
+,{"stream_name":"stderr","time":14.295541381,"data":" + typing-inspection==0.4.5\n"}
+,{"stream_name":"stderr","time":14.295543512,"data":" + urllib3==2.8.1\n"}
+,{"stream_name":"stderr","time":14.295545724,"data":" + uvicorn==0.58.0\n"}
+,{"stream_name":"stderr","time":14.295549366,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stderr","time":14.295551668,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stdout","time":15.297192465,"data":"The app is ready on Python 3.13.16\n"}
+,{"stream_name":"stdout","time":15.363669904,"data":"The app is ready on Python 3.13.16\n"}
+,{"stream_name":"stdout","time":92.074917187,"data":"Copied 15.5 GB in 77 s\n"}
+,{"stream_name":"stdout","time":92.27367404,"data":"Model: /tmp/patram | revision 02bef1fe7f87ee19288aacca852a7314567e3d96\n"}
+,{"stream_name":"stderr","time":131.066269177,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+,{"stream_name":"stderr","time":131.06632061,"data":"gradio-client 2.7.2 requires huggingface-hub\u003c3.0,\u003e=1.16.0, but you have huggingface-hub 0.36.2 which is incompatible.\n"}
+,{"stream_name":"stderr","time":131.066328867,"data":"gradio 6.30.0 requires huggingface-hub\u003c3.0,\u003e=1.16.0, but you have huggingface-hub 0.36.2 which is incompatible.\n"}
+,{"stream_name":"stderr","time":131.066334578,"data":"gradio 6.30.0 requires pillow\u003c13.0,\u003e=8.0, but you have pillow 13.0.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":131.066339421,"data":"diffusers 0.42.0 requires huggingface-hub\u003c3.0,\u003e=1.32.0, but you have huggingface-hub 0.36.2 which is incompatible.\n"}
+,{"stream_name":"stderr","time":131.270180039,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+,{"stream_name":"stderr","time":131.270209471,"data":"gradio-client 2.7.2 requires huggingface-hub\u003c3.0,\u003e=1.16.0, but you have huggingface-hub 0.36.2 which is incompatible.\n"}
+,{"stream_name":"stderr","time":131.270215545,"data":"gradio 6.30.0 requires huggingface-hub\u003c3.0,\u003e=1.16.0, but you have huggingface-hub 0.36.2 which is incompatible.\n"}
+,{"stream_name":"stderr","time":131.270220245,"data":"gradio 6.30.0 requires pillow\u003c13.0,\u003e=8.0, but you have pillow 13.0.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":131.270224974,"data":"diffusers 0.42.0 requires huggingface-hub\u003c3.0,\u003e=1.32.0, but you have huggingface-hub 0.36.2 which is incompatible.\n"}
+,{"stream_name":"stderr","time":131.270231416,"data":"\n"}
+,{"stream_name":"stderr","time":131.270240145,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+,{"stream_name":"stderr","time":131.270243737,"data":"gradio-client 2.7.2 requires huggingface-hub\u003c3.0,\u003e=1.16.0, but you have huggingface-hub 0.36.2 which is incompatible.\n"}
+,{"stream_name":"stderr","time":131.270246934,"data":"gradio 6.30.0 requires huggingface-hub\u003c3.0,\u003e=1.16.0, but you have huggingface-hub 0.36.2 which is incompatible.\n"}
+,{"stream_name":"stderr","time":131.270250301,"data":"gradio 6.30.0 requires pillow\u003c13.0,\u003e=8.0, but you have pillow 13.0.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":131.270253567,"data":"diffusers 0.42.0 requires huggingface-hub\u003c3.0,\u003e=1.32.0, but you have huggingface-hub 0.36.2 which is incompatible.\n"}
+,{"stream_name":"stdout","time":139.071591509,"data":"{'python': '3.13.16', 'torch': '2.11.0+cu130', 'cuda': '13.0', 'transformers': '4.57.6', 'accelerate': '1.15.0', 'torchvision': '0.26.0+cu130'}\n"}
+,{"stream_name":"stdout","time":233.163916021,"data":"http://127.0.0.1:8311/v1/models answers after 94 s\n"}
+,{"stream_name":"stdout","time":234.224381113,"data":"http://127.0.0.1:8310/api/health answers after 1 s\n"}
+,{"stream_name":"stdout","time":242.804232256,"data":"recorded call 1 (point): 8.6 s\n"}
+,{"stream_name":"stdout","time":244.490363303,"data":"recorded call 2 (number close-up): 1.7 s\n"}
+,{"stream_name":"stdout","time":246.272972341,"data":"recorded call 3 (spelled name): 1.8 s\n"}
+,{"stream_name":"stdout","time":262.892606935,"data":"recorded call 4 (page reading): 16.6 s\n"}
+,{"stream_name":"stdout","time":280.976883342,"data":"recorded call 5 (tilted page reading): 18.1 s\n"}
+,{"stream_name":"stdout","time":336.454475582,"data":"1_electricity_bill.png: 55.5 s\n"}
+,{"stream_name":"stdout","time":370.781170957,"data":"2_travel_claim_wrong_total.jpg: 34.3 s\n"}
+,{"stream_name":"stdout","time":401.882579902,"data":"3_bus_ticket.png: 31.1 s\n"}
+,{"stream_name":"stdout","time":467.936611703,"data":"4_hindi_fee_receipt.png: 66.1 s\n"}
+,{"stream_name":"stdout","time":487.397335569,"data":"5_library_card.jpg: 19.5 s\n"}
+,{"stream_name":"stdout","time":520.86476173,"data":"6_join_letter.png: 33.5 s\n"}
+,{"stream_name":"stdout","time":628.901831713,"data":"set: 108.0 s\n"}
+,{"stream_name":"stdout","time":629.486869868,"data":"LIVE TEST ENDED, 6 pages, 100 Patram calls, 0 errors\n"}
+,{"stream_name":"stderr","time":635.008413066,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":635.008447904,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":635.176413762,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":635.176440097,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":635.95868656,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":636.042120019,"data":"[NbConvertApp] Writing 288974 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":638.5218643,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":639.050445584,"data":"[NbConvertApp] Writing 595911 bytes to __results__.html\n"}
+]

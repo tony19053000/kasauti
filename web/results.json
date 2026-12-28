@@ -1,0 +1,629 @@
+{
+ "test": {
+  "pages": 132,
+  "correct_pages": 72,
+  "groups": {
+   "all": {
+    "pages": 132,
+    "accepted": {
+     "count": 1016,
+     "of": 1715,
+     "share": 0.5924
+    },
+    "named": {
+     "count": 22,
+     "of": 67,
+     "share": 0.3284
+    },
+    "false_alarms": {
+     "count": 9,
+     "of": 72,
+     "share": 0.125
+    },
+    "wrong_totals_accepted": {
+     "count": 4,
+     "of": 16,
+     "share": 0.25
+    },
+    "misread": {
+     "patram_alone": {
+      "misread": 25,
+      "of": 2037,
+      "share": 0.0123,
+      "interval95": [
+       0.0074,
+       0.0176
+      ],
+      "pages_with_one": 21,
+      "pages": 132,
+      "pages_up_to95": 0.2328
+     },
+     "kasauti": {
+      "misread": 0,
+      "of": 1052,
+      "share": 0.0,
+      "interval95": null,
+      "pages_with_one": 0,
+      "pages": 131,
+      "pages_up_to95": 0.0278
+     }
+    }
+   },
+   "known_layouts": {
+    "pages": 48,
+    "accepted": {
+     "count": 419,
+     "of": 639,
+     "share": 0.6557
+    },
+    "named": {
+     "count": 16,
+     "of": 21,
+     "share": 0.7619
+    },
+    "false_alarms": {
+     "count": 2,
+     "of": 28,
+     "share": 0.0714
+    },
+    "wrong_totals_accepted": {
+     "count": 0,
+     "of": 3,
+     "share": 0.0
+    }
+   },
+   "new_layouts": {
+    "pages": 84,
+    "accepted": {
+     "count": 597,
+     "of": 1076,
+     "share": 0.5548
+    },
+    "named": {
+     "count": 6,
+     "of": 46,
+     "share": 0.1304
+    },
+    "false_alarms": {
+     "count": 7,
+     "of": 44,
+     "share": 0.1591
+    },
+    "wrong_totals_accepted": {
+     "count": 4,
+     "of": 13,
+     "share": 0.3077
+    }
+   },
+   "printed": {
+    "pages": 72,
+    "accepted": {
+     "count": 509,
+     "of": 920,
+     "share": 0.5533
+    },
+    "named": {
+     "count": 15,
+     "of": 43,
+     "share": 0.3488
+    },
+    "false_alarms": {
+     "count": 4,
+     "of": 36,
+     "share": 0.1111
+    },
+    "wrong_totals_accepted": {
+     "count": 4,
+     "of": 7,
+     "share": 0.5714
+    },
+    "misread": {
+     "patram_alone": {
+      "misread": 10,
+      "of": 1052,
+      "share": 0.0095,
+      "interval95": [
+       0.0036,
+       0.0167
+      ],
+      "pages_with_one": 8,
+      "pages": 72,
+      "pages_up_to95": 0.2072
+     },
+     "kasauti": {
+      "misread": 0,
+      "of": 545,
+      "share": 0.0,
+      "interval95": null,
+      "pages_with_one": 0,
+      "pages": 72,
+      "pages_up_to95": 0.0499
+     }
+    }
+   },
+   "handwriting": {
+    "pages": 60,
+    "accepted": {
+     "count": 507,
+     "of": 795,
+     "share": 0.6377
+    },
+    "named": {
+     "count": 7,
+     "of": 24,
+     "share": 0.2917
+    },
+    "false_alarms": {
+     "count": 5,
+     "of": 36,
+     "share": 0.1389
+    },
+    "wrong_totals_accepted": {
+     "count": 0,
+     "of": 9,
+     "share": 0.0
+    },
+    "misread": {
+     "patram_alone": {
+      "misread": 15,
+      "of": 985,
+      "share": 0.0152,
+      "interval95": [
+       0.0081,
+       0.0236
+      ],
+      "pages_with_one": 13,
+      "pages": 60,
+      "pages_up_to95": 0.342
+     },
+     "kasauti": {
+      "misread": 0,
+      "of": 507,
+      "share": 0.0,
+      "interval95": null,
+      "pages_with_one": 0,
+      "pages": 59,
+      "pages_up_to95": 0.0606
+     }
+    }
+   }
+  },
+  "written_by_hand": {
+   "numbers": 420,
+   "not_returned": 2,
+   "read_right": 405,
+   "patram_alone": {
+    "misread": 13,
+    "of": 418,
+    "share": 0.0311,
+    "interval95": [
+     0.0163,
+     0.0498
+    ],
+    "pages_with_one": 12,
+    "pages": 60,
+    "pages_up_to95": 0.3233
+   },
+   "kasauti": {
+    "misread": 0,
+    "of": 213,
+    "share": 0.0,
+    "interval95": null,
+    "pages_with_one": 0,
+    "pages": 51,
+    "pages_up_to95": 0.0698
+   }
+  },
+  "without_typed_file": {
+   "pages_with_a_file": {
+    "all": 72,
+    "printed": 12,
+    "handwritten_sheets": 60
+   },
+   "replies_missing": 0,
+   "sets": {
+    "all": {
+     "misread": 1,
+     "of": 1045,
+     "share": 0.001,
+     "interval95": [
+      0.0,
+      0.0036
+     ],
+     "pages_with_one": 1,
+     "pages": 129,
+     "pages_up_to95": 0.0424
+    },
+    "printed": {
+     "misread": 0,
+     "of": 545,
+     "share": 0.0,
+     "interval95": null,
+     "pages_with_one": 0,
+     "pages": 72,
+     "pages_up_to95": 0.0499
+    },
+    "handwritten_sheets": {
+     "misread": 1,
+     "of": 500,
+     "share": 0.002,
+     "interval95": [
+      0.0,
+      0.0068
+     ],
+     "pages_with_one": 1,
+     "pages": 57,
+     "pages_up_to95": 0.0939
+    }
+   },
+   "no_longer_accepted": 10
+  },
+  "misreadings": [
+   {
+    "page": "new-006",
+    "label": "Dear",
+    "page_says": "Mr. Ojas Lokhaned",
+    "read": "Mr. Ojas Lokhande",
+    "kasauti": "review",
+    "kasauti_without_typed_file": "review",
+    "written_by_hand": false,
+    "hard_for_a_person": false,
+    "reason": "The greeting is misspelt on purpose. Patram wrote the usual spelling, so the planted mistake disappeared."
+   },
+   {
+    "page": "new-018",
+    "label": "Address",
+    "page_says": "66 Clock Tower Road, Dhauliganj",
+    "read": "66 Clock Tower Road, Dhauigani",
+    "kasauti": "review",
+    "kasauti_without_typed_file": "review",
+    "written_by_hand": false,
+    "hard_for_a_person": false,
+    "reason": "Letters changed in the place name."
+   },
+   {
+    "page": "new-026",
+    "label": "Address",
+    "page_says": "72 Fort Road, Gulmohar",
+    "read": "72 Fort Road, Guimohar",
+    "kasauti": "review",
+    "kasauti_without_typed_file": "review",
+    "written_by_hand": false,
+    "hard_for_a_person": false,
+    "reason": "One letter changed: l read as i."
+   },
+   {
+    "page": "new-040",
+    "label": "Address",
+    "page_says": "54 Fort Road, Chitrakuti",
+    "read": "54 Fort Road, Chitrakoti",
+    "kasauti": "review",
+    "kasauti_without_typed_file": "review",
+    "written_by_hand": false,
+    "hard_for_a_person": false,
+    "reason": "One letter changed: u read as o."
+   },
+   {
+    "page": "new-057",
+    "label": "Address",
+    "page_says": "98 College Cross, Jalvihar",
+    "read": "98 College Crom, Jalvihar",
+    "kasauti": "review",
+    "kasauti_without_typed_file": "review",
+    "written_by_hand": false,
+    "hard_for_a_person": true,
+    "reason": "Cross read as Crom. The print is small and blurred, and the ss runs together."
+   },
+   {
+    "page": "new-057",
+    "label": "Beneficiary",
+    "page_says": "Hemangi Kapaida",
+    "read": "Hemangi Kapadia",
+    "kasauti": "review",
+    "kasauti_without_typed_file": "review",
+    "written_by_hand": false,
+    "hard_for_a_person": false,
+    "reason": "Misspelt on purpose on the page. Patram wrote the spelling of the first mention."
+   },
+   {
+    "page": "new-060",
+    "label": "Address",
+    "page_says": "90 College Cross, Hastinagar",
+    "read": "96 College Cross, Hastinagar",
+    "kasauti": "review",
+    "kasauti_without_typed_file": "review",
+    "written_by_hand": false,
+    "hard_for_a_person": true,
+    "reason": "The zero has a dot inside and is blurred, so it also looks like 6 or 8."
+   },
+   {
+    "page": "new-060",
+    "label": "Value without a label 2",
+    "page_says": "606.00",
+    "read": "686.00",
+    "kasauti": "review",
+    "kasauti_without_typed_file": "review",
+    "written_by_hand": false,
+    "hard_for_a_person": true,
+    "reason": "The page prints a wrong line amount, 606.00. Patram read 686.00. The zero has a dot inside and is blurred."
+   },
+   {
+    "page": "new-063",
+    "label": "कक्षा",
+    "page_says": "आठवीं",
+    "read": "आह्वी",
+    "kasauti": "review",
+    "kasauti_without_typed_file": "review",
+    "written_by_hand": false,
+    "hard_for_a_person": false,
+    "reason": "Clear print. The word was read as another word that does not exist."
+   },
+   {
+    "page": "new-070",
+    "label": "कक्षा",
+    "page_says": "आठवीं",
+    "read": "आह्वी",
+    "kasauti": "review",
+    "kasauti_without_typed_file": "review",
+    "written_by_hand": false,
+    "hard_for_a_person": false,
+    "reason": "Clear print. The word was read as another word that does not exist."
+   },
+   {
+    "page": "hand-NA03-1",
+    "label": "Roll number",
+    "page_says": "8887",
+    "read": "8897",
+    "kasauti": "review",
+    "kasauti_without_typed_file": "review",
+    "written_by_hand": true,
+    "hard_for_a_person": true,
+    "reason": "The third digit is an 8 (known from the public digit set), but its lower loop is almost closed and a person would also read 9."
+   },
+   {
+    "page": "hand-NA03-1",
+    "label": "Question 4, Marks",
+    "page_says": "19",
+    "read": "14",
+    "kasauti": "review",
+    "kasauti_without_typed_file": "review",
+    "written_by_hand": true,
+    "hard_for_a_person": false,
+    "reason": "The 9 is open at the top and was read as 4."
+   },
+   {
+    "page": "hand-NA04-2",
+    "label": "Name",
+    "page_says": "Sunil Chawla",
+    "read": "Sunil Charwla",
+    "kasauti": "review",
+    "kasauti_without_typed_file": "review",
+    "written_by_hand": false,
+    "hard_for_a_person": false,
+    "reason": "A letter r was added. The name is in a computer font, not handwriting."
+   },
+   {
+    "page": "hand-NA04-4",
+    "label": "Roll number",
+    "page_says": "9519",
+    "read": "95/9",
+    "kasauti": "review",
+    "kasauti_without_typed_file": "review",
+    "written_by_hand": true,
+    "hard_for_a_person": true,
+    "reason": "The 1 was read as a slash. The stroke leans, and a person who does not know that only digits stand here could do the same."
+   },
+   {
+    "page": "hand-NA05-4",
+    "label": "Question 1, Marks",
+    "page_says": "2",
+    "read": "7",
+    "kasauti": "review",
+    "kasauti_without_typed_file": "review",
+    "written_by_hand": true,
+    "hard_for_a_person": false,
+    "reason": "The 2 was read as 7."
+   },
+   {
+    "page": "hand-NB06-3",
+    "label": "Seat number",
+    "page_says": "8865",
+    "read": "8845",
+    "kasauti": "review",
+    "kasauti_without_typed_file": "accept",
+    "written_by_hand": true,
+    "hard_for_a_person": true,
+    "reason": "The 6 has a small loop and was read as 4. The sheet is dark there."
+   },
+   {
+    "page": "hand-NB06-4",
+    "label": "Value without a label 11",
+    "page_says": "14",
+    "read": "4",
+    "kasauti": "review",
+    "kasauti_without_typed_file": "review",
+    "written_by_hand": true,
+    "hard_for_a_person": false,
+    "reason": "The 1 is missing. The scorer did not see it, because a 4 stands elsewhere on the page."
+   },
+   {
+    "page": "hand-NB09-4",
+    "label": "Candidate",
+    "page_says": "Anil Chawla",
+    "read": "Anil Charwla",
+    "kasauti": "review",
+    "kasauti_without_typed_file": "review",
+    "written_by_hand": false,
+    "hard_for_a_person": false,
+    "reason": "A letter r was added. The name is in a computer font, not handwriting."
+   },
+   {
+    "page": "hand-NB09-4",
+    "label": "Seat number",
+    "page_says": "8535",
+    "read": "8035",
+    "kasauti": "review",
+    "kasauti_without_typed_file": "review",
+    "written_by_hand": true,
+    "hard_for_a_person": false,
+    "reason": "The 5 was read as 0."
+   },
+   {
+    "page": "hand-NB10-4",
+    "label": "Seat number",
+    "page_says": "7408",
+    "read": "7908",
+    "kasauti": "review",
+    "kasauti_without_typed_file": "review",
+    "written_by_hand": true,
+    "hard_for_a_person": true,
+    "reason": "The 4 is closed at the top (known from the public digit set), and a person would also read 9."
+   },
+   {
+    "page": "hand-NC11-1",
+    "label": "Register",
+    "page_says": "8975",
+    "read": "8475",
+    "kasauti": "review",
+    "kasauti_without_typed_file": "review",
+    "written_by_hand": true,
+    "hard_for_a_person": false,
+    "reason": "The 9 was read as 4."
+   },
+   {
+    "page": "hand-NC12-4",
+    "label": "Register",
+    "page_says": "7927",
+    "read": "7027",
+    "kasauti": "review",
+    "kasauti_without_typed_file": "review",
+    "written_by_hand": true,
+    "hard_for_a_person": false,
+    "reason": "The 9 was read as 0."
+   },
+   {
+    "page": "hand-NC13-3",
+    "label": "Awarded in all",
+    "page_says": "61 out of 100",
+    "read": "6/ out of 100",
+    "kasauti": "review",
+    "kasauti_without_typed_file": "review",
+    "written_by_hand": true,
+    "hard_for_a_person": true,
+    "reason": "The 1 was read as a slash. The stroke leans, and a person who does not know that only digits stand here could do the same."
+   },
+   {
+    "page": "hand-NC14-2",
+    "label": "Register",
+    "page_says": "7701",
+    "read": "2701",
+    "kasauti": "review",
+    "kasauti_without_typed_file": "review",
+    "written_by_hand": true,
+    "hard_for_a_person": false,
+    "reason": "The first 7 has a cross stroke and was read as 2."
+   },
+   {
+    "page": "hand-NC14-3",
+    "label": "Awarded in all",
+    "page_says": "66",
+    "read": "46",
+    "kasauti": "review",
+    "kasauti_without_typed_file": "review",
+    "written_by_hand": true,
+    "hard_for_a_person": true,
+    "reason": "The first 6 is written small, without a loop, and is hard to read. It was read as 4."
+   }
+  ],
+  "kinds": {
+   "matched": {
+    "patram_alone": 1507,
+    "kasauti": 1013
+   },
+   "no_label": {
+    "patram_alone": 222,
+    "kasauti": 0
+   },
+   "label_unclear": {
+    "patram_alone": 112,
+    "kasauti": 0
+   },
+   "not_in_list": {
+    "patram_alone": 35,
+    "kasauti": 23
+   },
+   "longer": {
+    "patram_alone": 8,
+    "kasauti": 5
+   },
+   "heading": {
+    "patram_alone": 119,
+    "kasauti": 11
+   },
+   "other_text": {
+    "patram_alone": 9,
+    "kasauti": 0
+   },
+   "misread": {
+    "patram_alone": 25,
+    "kasauti": 0
+   }
+  },
+  "wrong_totals": [
+   {
+    "page": "new-011",
+    "type": "salary_slip",
+    "mistake": "29450 less 3940 is 25510, not 52510."
+   },
+   {
+    "page": "new-043",
+    "type": "agreement_or_notice",
+    "mistake": "The stages add up to 34000, not 34700."
+   },
+   {
+    "page": "new-061",
+    "type": "bill",
+    "mistake": "The parts come to 5544.00, not 5454.00."
+   },
+   {
+    "page": "new-068",
+    "type": "salary_slip",
+    "mistake": "49850 less 5470 is 44380, not 44308."
+   }
+  ]
+ },
+ "receipts": {
+  "practice": true,
+  "pages": 80,
+  "accepted": {
+   "count": 120,
+   "of": 292,
+   "share": 0.411,
+   "interval95": [
+    0.3377,
+    0.4896
+   ]
+  },
+  "not_the_answer": {
+   "count": 6,
+   "of": 125,
+   "share": 0.048,
+   "interval95": [
+    0.0155,
+    0.0862
+   ]
+  },
+  "false_alarms": {
+   "count": 2,
+   "of": 80,
+   "share": 0.025,
+   "interval95": [
+    0.0,
+    0.0625
+   ]
+  },
+  "not_judged": 83,
+  "model_revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+  "engine_code": "ae92202274a7716aa12d3847d0dc938ad487cfa98c71c3da39d32f5fc72ca151"
+ }
+}

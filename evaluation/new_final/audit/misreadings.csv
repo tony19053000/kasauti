@@ -1,0 +1,26 @@
+page,label,page_says,read,kasauti,kasauti_without_typed_file,written_by_hand,hard_for_a_person,reason
+new-006,Dear,Mr. Ojas Lokhaned,Mr. Ojas Lokhande,review,review,no,no,"The greeting is misspelt on purpose. Patram wrote the usual spelling, so the planted mistake disappeared."
+new-018,Address,"66 Clock Tower Road, Dhauliganj","66 Clock Tower Road, Dhauigani",review,review,no,no,Letters changed in the place name.
+new-026,Address,"72 Fort Road, Gulmohar","72 Fort Road, Guimohar",review,review,no,no,One letter changed: l read as i.
+new-040,Address,"54 Fort Road, Chitrakuti","54 Fort Road, Chitrakoti",review,review,no,no,One letter changed: u read as o.
+new-057,Address,"98 College Cross, Jalvihar","98 College Crom, Jalvihar",review,review,no,yes,"Cross read as Crom. The print is small and blurred, and the ss runs together."
+new-057,Beneficiary,Hemangi Kapaida,Hemangi Kapadia,review,review,no,no,Misspelt on purpose on the page. Patram wrote the spelling of the first mention.
+new-060,Address,"90 College Cross, Hastinagar","96 College Cross, Hastinagar",review,review,no,yes,"The zero has a dot inside and is blurred, so it also looks like 6 or 8."
+new-060,Value without a label 2,606.00,686.00,review,review,no,yes,"The page prints a wrong line amount, 606.00. Patram read 686.00. The zero has a dot inside and is blurred."
+new-063,कक्षा,आठवीं,आह्वी,review,review,no,no,Clear print. The word was read as another word that does not exist.
+new-070,कक्षा,आठवीं,आह्वी,review,review,no,no,Clear print. The word was read as another word that does not exist.
+hand-NA03-1,Roll number,8887,8897,review,review,yes,yes,"The third digit is an 8 (known from the public digit set), but its lower loop is almost closed and a person would also read 9."
+hand-NA03-1,"Question 4, Marks",19,14,review,review,yes,no,The 9 is open at the top and was read as 4.
+hand-NA04-2,Name,Sunil Chawla,Sunil Charwla,review,review,no,no,"A letter r was added. The name is in a computer font, not handwriting."
+hand-NA04-4,Roll number,9519,95/9,review,review,yes,yes,"The 1 was read as a slash. The stroke leans, and a person who does not know that only digits stand here could do the same."
+hand-NA05-4,"Question 1, Marks",2,7,review,review,yes,no,The 2 was read as 7.
+hand-NB06-3,Seat number,8865,8845,review,accept,yes,yes,The 6 has a small loop and was read as 4. The sheet is dark there.
+hand-NB06-4,Value without a label 11,14,4,review,review,yes,no,"The 1 is missing. The scorer did not see it, because a 4 stands elsewhere on the page."
+hand-NB09-4,Candidate,Anil Chawla,Anil Charwla,review,review,no,no,"A letter r was added. The name is in a computer font, not handwriting."
+hand-NB09-4,Seat number,8535,8035,review,review,yes,no,The 5 was read as 0.
+hand-NB10-4,Seat number,7408,7908,review,review,yes,yes,"The 4 is closed at the top (known from the public digit set), and a person would also read 9."
+hand-NC11-1,Register,8975,8475,review,review,yes,no,The 9 was read as 4.
+hand-NC12-4,Register,7927,7027,review,review,yes,no,The 9 was read as 0.
+hand-NC13-3,Awarded in all,61 out of 100,6/ out of 100,review,review,yes,yes,"The 1 was read as a slash. The stroke leans, and a person who does not know that only digits stand here could do the same."
+hand-NC14-2,Register,7701,2701,review,review,yes,no,The first 7 has a cross stroke and was read as 2.
+hand-NC14-3,Awarded in all,66,46,review,review,yes,yes,"The first 6 is written small, without a loop, and is hard to read. It was read as 4."

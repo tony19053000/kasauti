@@ -1,0 +1,227 @@
+[{"stream_name":"stderr","time":7.586029972,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":7.586074348,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":8.574268870000001,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.57429902,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.574304896,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.574308654,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":9.184097385,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.184126932,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.184132011,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.184135554,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":106.684772521,"data":"Copied 15.5 GB in 96 s\n"}
+,{"stream_name":"stdout","time":106.878679692,"data":"Model: /tmp/patram | revision 02bef1fe7f87ee19288aacca852a7314567e3d96\n"}
+,{"stream_name":"stderr","time":134.198980097,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+,{"stream_name":"stderr","time":134.199012226,"data":"gradio-client 2.7.2 requires huggingface-hub\u003c3.0,\u003e=1.16.0, but you have huggingface-hub 0.36.2 which is incompatible.\n"}
+,{"stream_name":"stderr","time":134.199017305,"data":"gradio 6.30.0 requires huggingface-hub\u003c3.0,\u003e=1.16.0, but you have huggingface-hub 0.36.2 which is incompatible.\n"}
+,{"stream_name":"stderr","time":134.199021008,"data":"gradio 6.30.0 requires pillow\u003c13.0,\u003e=8.0, but you have pillow 13.0.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":134.199024335,"data":"diffusers 0.42.0 requires huggingface-hub\u003c3.0,\u003e=1.32.0, but you have huggingface-hub 0.36.2 which is incompatible.\n"}
+,{"stream_name":"stderr","time":134.401945916,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+,{"stream_name":"stderr","time":134.401984792,"data":"gradio-client 2.7.2 requires huggingface-hub\u003c3.0,\u003e=1.16.0, but you have huggingface-hub 0.36.2 which is incompatible.\n"}
+,{"stream_name":"stderr","time":134.401990379,"data":"gradio 6.30.0 requires huggingface-hub\u003c3.0,\u003e=1.16.0, but you have huggingface-hub 0.36.2 which is incompatible.\n"}
+,{"stream_name":"stderr","time":134.401994549,"data":"gradio 6.30.0 requires pillow\u003c13.0,\u003e=8.0, but you have pillow 13.0.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":134.401999077,"data":"diffusers 0.42.0 requires huggingface-hub\u003c3.0,\u003e=1.32.0, but you have huggingface-hub 0.36.2 which is incompatible.\n"}
+,{"stream_name":"stderr","time":134.402003423,"data":"\n"}
+,{"stream_name":"stderr","time":134.402007301,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+,{"stream_name":"stderr","time":134.402030816,"data":"gradio-client 2.7.2 requires huggingface-hub\u003c3.0,\u003e=1.16.0, but you have huggingface-hub 0.36.2 which is incompatible.\n"}
+,{"stream_name":"stderr","time":134.402034134,"data":"gradio 6.30.0 requires huggingface-hub\u003c3.0,\u003e=1.16.0, but you have huggingface-hub 0.36.2 which is incompatible.\n"}
+,{"stream_name":"stderr","time":134.402037461,"data":"gradio 6.30.0 requires pillow\u003c13.0,\u003e=8.0, but you have pillow 13.0.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":134.402040979,"data":"diffusers 0.42.0 requires huggingface-hub\u003c3.0,\u003e=1.32.0, but you have huggingface-hub 0.36.2 which is incompatible.\n"}
+,{"stream_name":"stdout","time":142.369722925,"data":"{'python': '3.13.16', 'torch': '2.11.0+cu130', 'cuda': '13.0', 'transformers': '4.57.6', 'accelerate': '1.15.0', 'torchvision': '0.26.0+cu130'}\n"}
+,{"stream_name":"stderr","time":164.988548903,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":164.988585343,"data":"I0000 00:00:1797972815.081041      23 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":165.191371385,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":165.19141063,"data":"I0000 00:00:1797972815.081041      23 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":165.191417123,"data":"\n"}
+,{"stream_name":"stderr","time":165.191421913,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":165.191427061,"data":"I0000 00:00:1797972815.081041      23 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":169.504039067,"data":"Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.\n"}
+,{"stream_name":"stderr","time":169.504071162,"data":"\n"}
+,{"stream_name":"stderr","time":169.504077431,"data":"Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.\n"}
+,{"stream_name":"stderr","time":170.089281942,"data":"`torch_dtype` is deprecated! Use `dtype` instead!\n"}
+,{"stream_name":"stderr","time":170.089305719,"data":"\n"}
+,{"stream_name":"stderr","time":170.089310672,"data":"`torch_dtype` is deprecated! Use `dtype` instead!\n"}
+,{"stream_name":"stdout","time":235.421222996,"data":"Loaded in 66.0 s on ['0', '1']\n"}
+,{"stream_name":"stderr","time":235.849114934,"data":"The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.\n"}
+,{"stream_name":"stderr","time":235.84915215,"data":"\n"}
+,{"stream_name":"stderr","time":235.849157972,"data":"The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.\n"}
+,{"stream_name":"stdout","time":283.349333667,"data":"==================== structured | 1_certificate_problem.png | 47.3 s | cut_off False\n"}
+,{"stream_name":"stdout","time":283.349378108,"data":"{\"type\": \"degree certificate\", \"summary\": \"Northfield Institute certifies that Meera Joshi completed a three-year Bachelor of Commerce degree and graduated on 30 June 2021.\", \"fields\": [{\"key\": \"institution\", \"label\": \"Institute\", \"value\": \"Northfield Institute\", \"kind\": \"text\", \"quote\": \"Northfield Institute\", \"box\": [0.25, 0.13, 0.75, 0.18]}, {\"key\": \"document_type\", \"label\": \"Document type\", \"value\": \"DEGREE CERTIFICATE\", \"kind\": \"text\", \"quote\": \"DEGREE CERTIFICATE\", \"box\": [0.35, 0.22, 0.65, 0.25]}, {\"key\": \"recipient_name\", \"label\": \"Name\", \"value\": \"Meera Joshi\", \"kind\": \"name\", \"quote\": \"Meera Joshi\", \"box\": [0.35, 0.37, 0.65, 0.42]}, {\"key\": \"date_of_birth\", \"label\": \"Date of birth\", \"value\": \"12 May 2015\", \"kind\": \"date\", \"quote\": \"Date of birth: 12 May 2015\", \"box\": [0.35, 0.46, 0.65, 0.51]}, {\"key\": \"degree\", \"label\": \"Degree\", \"value\": \"Bachelor of Commerce\", \"kind\": \"text\", \"quote\": \"Bachelor of Commerce\", \"box\": [0.35, 0.55, 0.65, 0.59]}, {\"key\": \"graduation_date\", \"label\": \"Graduation date\", \"value\": \"30 June 2021\", \"kind\": \"date\", \"quote\": \"and graduated on 30 June 2021.\", \"box\": [0.35, 0.61, 0.65, 0.65]}, {\"key\": \"certificate_no\", \"label\": \"Certificate no.\", \"value\": \"NI-20418\", \"kind\": \"id\", \"quote\": \"Certificate no. NI-20418\", \"box\": [0.15, 0.70, 0.35, 0.73]}, {\"key\": \"registrar\", \"label\": \"Registrar\", \"value\": null, \"kind\": \"text\", \"quote\": \"Registrar\", \"box\": [0.75, 0.70, 0.85, 0.73]}], \"relations\": []}\n"}
+,{"stream_name":"stdout","time":327.57583214,"data":"==================== structured | 2_certificate_correct.png | 44.1 s | cut_off False\n"}
+,{"stream_name":"stdout","time":327.575895477,"data":"{\"type\": \"degree certificate\", \"summary\": \"Northfield Institute certifies that Meera Joshi completed a three-year Bachelor of Commerce degree and graduated on 30 June 2021.\", \"fields\": [{\"key\": \"institution\", \"label\": \"Institute\", \"value\": \"Northfield Institute\", \"kind\": \"text\", \"quote\": \"Northfield Institute\", \"box\": [0.25, 0.13, 0.75, 0.18]}, {\"key\": \"document_type\", \"label\": \"Document type\", \"value\": \"DEGREE CERTIFICATE\", \"kind\": \"text\", \"quote\": \"DEGREE CERTIFICATE\", \"box\": [0.35, 0.22, 0.65, 0.25]}, {\"key\": \"recipient_name\", \"label\": \"Name\", \"value\": \"Meera Joshi\", \"kind\": \"name\", \"quote\": \"Meera Joshi\", \"box\": [0.35, 0.37, 0.65, 0.42]}, {\"key\": \"date_of_birth\", \"label\": \"Date of birth\", \"value\": \"12 May 2000\", \"kind\": \"date\", \"quote\": \"Date of birth: 12 May 2000\", \"box\": [0.35, 0.46, 0.65, 0.51]}, {\"key\": \"degree\", \"label\": \"Degree\", \"value\": \"Bachelor of Commerce\", \"kind\": \"text\", \"quote\": \"Bachelor of Commerce\", \"box\": [0.35, 0.55, 0.65, 0.59]}, {\"key\": \"graduation_date\", \"label\": \"Graduation date\", \"value\": \"30 June 2021\", \"kind\": \"date\", \"quote\": \"and graduated on 30 June 2021.\", \"box\": [0.35, 0.61, 0.65, 0.65]}, {\"key\": \"certificate_no\", \"label\": \"Certificate no.\", \"value\": \"NI-20418\", \"kind\": \"id\", \"quote\": \"Certificate no. NI-20418\", \"box\": [0.15, 0.70, 0.35, 0.73]}, {\"key\": \"registrar\", \"label\": \"Registrar\", \"value\": null, \"kind\": \"text\", \"quote\": \"Registrar\", \"box\": [0.75, 0.70, 0.85, 0.73]}], \"relations\": []}\n"}
+,{"stream_name":"stdout","time":372.226632098,"data":"==================== structured | 3_marks_clear.png | 44.53 s | cut_off False\n"}
+,{"stream_name":"stdout","time":372.226663555,"data":"{\"type\": \"mark_sheet\", \"summary\": \"A marks summary for Asha Verma in Mathematics at Northfield College, showing scores for three sections and a total.\", \"fields\": [{\"key\": \"student_name\", \"label\": \"Student:\", \"value\": \"Asha Verma\", \"kind\": \"name\", \"quote\": \"Student: Asha Verma\", \"box\": [0.1, 0.25, 0.35, 0.3]}, {\"key\": \"roll_number\", \"label\": \"Roll number:\", \"value\": \"14\", \"kind\": \"number\", \"quote\": \"Roll number: 14\", \"box\": [0.1, 0.3, 0.25, 0.35]}, {\"key\": \"subject\", \"label\": \"Subject:\", \"value\": \"Mathematics\", \"kind\": \"name\", \"quote\": \"Subject: Mathematics\", \"box\": [0.1, 0.35, 0.35, 0.4]}, {\"key\": \"section_a\", \"label\": \"Section A\", \"value\": \"21\", \"kind\": \"number\", \"quote\": \"Section A 30 21\", \"box\": [0.1, 0.45, 0.25, 0.5]}, {\"key\": \"section_b\", \"label\": \"Section B\", \"value\": \"24\", \"kind\": \"number\", \"quote\": \"Section B 35 24\", \"box\": [0.1, 0.55, 0.25, 0.6]}, {\"key\": \"section_c\", \"label\": \"Section C\", \"value\": \"27\", \"kind\": \"number\", \"quote\": \"Section C 35 27\", \"box\": [0.1, 0.65, 0.25, 0.7]}, {\"key\": \"total\", \"label\": \"Total\", \"value\": \"72\", \"kind\": \"number\", \"quote\": \"Total 100 72\", \"box\": [0.1, 0.75, 0.25, 0.8]}], \"relations\": [{\"type\": \"sum\", \"fields\": [\"section_a\", \"section_b\", \"section_c\", \"total\"]}, {\"type\": \"max\", \"fields\": [\"section_a\", \"section_b\", \"section_c\", \"total\"]}, {\"type\": \"order\", \"fields\": []}, {\"type\": \"age\", \"fields\": []}, {\"type\": \"same\", \"fields\": []}]}\n"}
+,{"stream_name":"stdout","time":585.270580484,"data":"==================== structured | 4_marks_blurred.jpg | 212.92 s | cut_off True\n"}
+,{"stream_name":"stdout","time":585.270626644,"data":"{\"type\": \"mark_sheet\", \"summary\": \"Northfield College answer booklet marks summary for student Asha Verma, roll number 14, subject Mathematics, showing maximum and marks given per section and a total.\", \"fields\": [{\"key\": \"roll_number\", \"label\": \"Roll number:\", \"value\": \"14\", \"kind\": \"number\", \"quote\": \"Roll number: 14\", \"box\": [0.08, 0.29, 0.22, 0.33]}, {\"key\": \"name\", \"label\": \"Student:\", \"value\": \"Asha Verma\", \"kind\": \"name\", \"quote\": \"Student: Asha Verma\", \"box\": [0.08, 0.24, 0.32, 0.28]}, {\"key\": \"subject\", \"label\": \"Subject:\", \"value\": \"Mathematics\", \"kind\": \"text\", \"quote\": \"Subject: Mathematics\", \"box\": [0.08, 0.33, 0.32, 0.37]}, {\"key\": \"section_a\", \"label\": \"Section A\", \"value\": \"21\", \"kind\": \"number\", \"quote\": \"Section A 30 21\", \"box\": [0.08, 0.45, 0.22, 0.49]}, {\"key\": \"section_b\", \"label\": \"Section B\", \"value\": \"24\", \"kind\": \"number\", \"quote\": \"Section B 35 24\", \"box\": [0.08, 0.51, 0.22, 0.55]}, {\"key\": \"section_c\", \"label\": \"Section C\", \"value\": \"27\", \"kind\": \"number\", \"quote\": \"Section C 35 27\", \"box\": [0.08, 0.57, 0.22, 0.61]}, {\"key\": \"total\", \"label\": \"Total\", \"value\": \"72\", \"kind\": \"number\", \"quote\": \"Total 100 72\", \"box\": [0.08, 0.63, 0.22, 0.67]}], \"relations\": [{\"type\": \"sum\", \"fields\": [\"section_a\", \"section_b\", \"section_c\", \"total\"]}, {\"type\": \"max\", \"fields\": [\"section_a\", \"section_b\", \"section_c\", \"total\"]}, {\"type\": \"order\", \"fields\": [\"section_a\", \"section_b\", \"section_c\"]}, {\"type\": \"same\", \"fields\": [\"section_a\", \"section_b\", \"section_c\", \"total\"\n"}
+,{"stream_name":"stdout","time":798.130009785,"data":"==================== structured | 5_letter_problem.png | 212.95 s | cut_off True\n"}
+,{"stream_name":"stdout","time":798.130053399,"data":"{\"type\": \"letter\", \"summary\": \"A confirmation letter from the Workshop Coordinator thanking Mr. Rahul Sharma for registering for a bookbinding workshop and providing the date, time, and confirmation deadlines.\", \"fields\": [{\"key\": \"date\", \"label\": \"Date of the letter\", \"value\": \"14 August 2025\", \"kind\": \"date\", \"quote\": \"14 August 2025\", \"box\": [0.1, 0.12, 0.25, 0.15]}, {\"key\": \"recipient_name\", \"label\": \"Recipient name\", \"value\": \"Mr. Rahul Sharma\", \"kind\": \"name\", \"quote\": \"Mr. Rahul Sharma\", \"box\": [0.1, 0.19, 0.25, 0.23]}, {\"key\": \"recipient_address\", \"label\": \"Recipient address\", \"value\": \"22 Lake Road, Pune\", \"kind\": \"text\", \"quote\": \"22 Lake Road, Pune\", \"box\": [0.1, 0.24, 0.25, 0.28]}, {\"key\": \"subject\", \"label\": \"Subject\", \"value\": \"Your workshop registration\", \"kind\": \"text\", \"quote\": \"Subject: Your workshop registration\", \"box\": [0.1, 0.31, 0.45, 0.34]}, {\"key\": \"workshop_date\", \"label\": \"Workshop date\", \"value\": \"6 September 2025\", \"kind\": \"date\", \"quote\": \"It will be held on 6 September 2025 at 10:00 AM.\", \"box\": [0.1, 0.45, 0.95, 0.49]}, {\"key\": \"workshop_time\", \"label\": \"Workshop time\", \"value\": \"10:00 AM\", \"kind\": \"time\", \"quote\": \"It will be held on 6 September 2025 at 10:00 AM.\", \"box\": [0.4, 0.45, 0.5, 0.49]}, {\"key\": \"confirm_by_date\", \"label\": \"Confirm by date\", \"value\": \"28 August 2025\", \"kind\": \"date\", \"quote\": \"Please confirm your place by 28 August 2025.\", \"box\": [0.1, 0.51, 0.95, 0.56]}, {\"key\": \"confirm_by_phone_date\", \"label\": \"Confirm by phone dat\n"}
+,{"stream_name":"stdout","time":802.576845081,"data":"==================== box | 3_marks_clear.png | 4.12 s | cut_off False\n"}
+,{"stream_name":"stdout","time":802.5768811,"data":"[0.55, 0.48, 0.65, 0.52]\n"}
+,{"stream_name":"stdout","time":806.715792668,"data":"==================== point | 3_marks_clear.png | 4.03 s | cut_off False\n"}
+,{"stream_name":"stdout","time":806.715827506,"data":"\u003cpoints coords=\"1 1 640 541\"\u003emarks given for Section B\u003c/points\u003e\n"}
+,{"stream_name":"stdout","time":810.910165444,"data":"==================== box | 3_marks_clear.png | 4.09 s | cut_off False\n"}
+,{"stream_name":"stdout","time":810.910202468,"data":"[0.625, 0.675, 0.875, 0.725]\n"}
+,{"stream_name":"stdout","time":814.834977835,"data":"==================== point | 3_marks_clear.png | 3.82 s | cut_off False\n"}
+,{"stream_name":"stdout","time":814.835013531,"data":"\u003cpoints coords=\"1 1 640 676\"\u003etotal marks\u003c/points\u003e\n"}
+,{"stream_name":"stdout","time":819.023506781,"data":"==================== box | 1_certificate_problem.png | 4.08 s | cut_off False\n"}
+,{"stream_name":"stdout","time":819.023540311,"data":"[0.35, 0.47, 0.65, 0.52]\n"}
+,{"stream_name":"stdout","time":823.022981184,"data":"==================== point | 1_certificate_problem.png | 3.9 s | cut_off False\n"}
+,{"stream_name":"stdout","time":823.023021654,"data":"\u003cpoints coords=\"1 1 500 474\"\u003edate of birth\u003c/points\u003e\n"}
+,{"stream_name":"stdout","time":827.227185807,"data":"==================== box | 5_letter_problem.png | 4.1 s | cut_off False\n"}
+,{"stream_name":"stdout","time":827.227225547,"data":"[0.08, 0.38, 0.32, 0.41]\n"}
+,{"stream_name":"stdout","time":831.193880297,"data":"==================== point | 5_letter_problem.png | 4.05 s | cut_off False\n"}
+,{"stream_name":"stdout","time":831.193940981,"data":"\u003cpoints coords=\"1 1 242 391\"\u003ename after the word Dear\u003c/points\u003e\n"}
+,{"stream_name":"stdout","time":832.704464703,"data":"==================== closeup | crop0_3_marks_clear.png | 1.23 s | cut_off False\n"}
+,{"stream_name":"stdout","time":832.704523413,"data":"{\"value\": \"24\"}\n"}
+,{"stream_name":"stdout","time":833.959764189,"data":"==================== closeup | crop1_3_marks_clear.png | 1.23 s | cut_off False\n"}
+,{"stream_name":"stdout","time":833.959802439,"data":"{\"value\": \"72\"}\n"}
+,{"stream_name":"stdout","time":835.363453322,"data":"==================== closeup | crop0_4_marks_blurred.png | 1.36 s | cut_off False\n"}
+,{"stream_name":"stdout","time":835.363484597,"data":"{\"value\": \"\u003cillegible_partial\u003e24\u003c/illegible_partial\u003e\"}\n"}
+,{"stream_name":"stdout","time":836.752155411,"data":"==================== closeup | crop1_4_marks_blurred.png | 1.35 s | cut_off False\n"}
+,{"stream_name":"stdout","time":836.752214414,"data":"{\"value\": \"\u003cillegible_partial\u003e72\u003c/illegible_partial\u003e\"}\n"}
+,{"stream_name":"stdout","time":837.851343068,"data":"==================== closeup | crop0_5_letter_problem.png | 1.07 s | cut_off False\n"}
+,{"stream_name":"stdout","time":837.851378153,"data":"{\"value\": \"Mr. Rahul Sharma\"}\n"}
+,{"stream_name":"stdout","time":838.736438737,"data":"==================== closeup | crop1_5_letter_problem.png | 1.06 s | cut_off False\n"}
+,{"stream_name":"stdout","time":838.736485703,"data":"{\"value\": \"Rahul Sharma\"}\n"}
+,{"stream_name":"stdout","time":844.462202687,"data":"==================== degraded | 3_marks_clear_400px.jpg | 5.37 s | cut_off False\n"}
+,{"stream_name":"stdout","time":844.462240895,"data":"```json\n"}
+,{"stream_name":"stdout","time":844.462245018,"data":"{\n"}
+,{"stream_name":"stdout","time":844.462248259,"data":"    \"Section A\": 21,\n"}
+,{"stream_name":"stdout","time":844.462251723,"data":"    \"Section B\": 24,\n"}
+,{"stream_name":"stdout","time":844.462255193,"data":"    \"Section C\": 27,\n"}
+,{"stream_name":"stdout","time":844.462258481,"data":"    \"Total\": 72\n"}
+,{"stream_name":"stdout","time":844.462261946,"data":"}\n"}
+,{"stream_name":"stdout","time":844.462265034,"data":"```\n"}
+,{"stream_name":"stdout","time":849.946770734,"data":"==================== degraded | 3_marks_clear_300px.jpg | 5.37 s | cut_off False\n"}
+,{"stream_name":"stdout","time":849.946807761,"data":"```json\n"}
+,{"stream_name":"stdout","time":849.946812119,"data":"{\n"}
+,{"stream_name":"stdout","time":849.946815713,"data":"    \"Section A\": 21,\n"}
+,{"stream_name":"stdout","time":849.946819737,"data":"    \"Section B\": 24,\n"}
+,{"stream_name":"stdout","time":849.946823407,"data":"    \"Section C\": 27,\n"}
+,{"stream_name":"stdout","time":849.946826997,"data":"    \"Total\": 72\n"}
+,{"stream_name":"stdout","time":849.946830689,"data":"}\n"}
+,{"stream_name":"stdout","time":849.946834045,"data":"```\n"}
+,{"stream_name":"stdout","time":855.427858442,"data":"==================== degraded | 3_marks_clear_220px.jpg | 5.36 s | cut_off False\n"}
+,{"stream_name":"stdout","time":855.427893165,"data":"```json\n"}
+,{"stream_name":"stdout","time":855.427897149,"data":"{\n"}
+,{"stream_name":"stdout","time":855.427900495,"data":"    \"Section A\": 21,\n"}
+,{"stream_name":"stdout","time":855.427904006,"data":"    \"Section B\": 24,\n"}
+,{"stream_name":"stdout","time":855.427907383,"data":"    \"Section C\": 27,\n"}
+,{"stream_name":"stdout","time":855.427910708,"data":"    \"Total\": 72\n"}
+,{"stream_name":"stdout","time":855.427914068,"data":"}\n"}
+,{"stream_name":"stdout","time":855.427917231,"data":"```\n"}
+,{"stream_name":"stdout","time":860.877236547,"data":"==================== degraded | 3_marks_clear_160px.jpg | 5.33 s | cut_off False\n"}
+,{"stream_name":"stdout","time":860.877300637,"data":"```json\n"}
+,{"stream_name":"stdout","time":860.87730577,"data":"{\n"}
+,{"stream_name":"stdout","time":860.877309288,"data":"    \"Section A\": 21,\n"}
+,{"stream_name":"stdout","time":860.877313188,"data":"    \"Section B\": 24,\n"}
+,{"stream_name":"stdout","time":860.877317152,"data":"    \"Section C\": 27,\n"}
+,{"stream_name":"stdout","time":860.877321561,"data":"    \"Total\": 72\n"}
+,{"stream_name":"stdout","time":860.87732561,"data":"}\n"}
+,{"stream_name":"stdout","time":860.877329481,"data":"```\n"}
+,{"stream_name":"stdout","time":865.570911955,"data":"==================== degraded | 3_marks_clear_120px.jpg | 4.58 s | cut_off False\n"}
+,{"stream_name":"stdout","time":865.570964201,"data":"{\"Section A\": 27, \"Section B\": 24, \"Section C\": 27, \"Total\": 78}\n"}
+,{"stream_name":"stdout","time":871.504125239,"data":"==================== degraded | 1_certificate_problem_400px.jpg | 5.79 s | cut_off False\n"}
+,{"stream_name":"stdout","time":871.504153803,"data":"```json\n"}
+,{"stream_name":"stdout","time":871.504157786,"data":"{\n"}
+,{"stream_name":"stdout","time":871.504161155,"data":"    \"date_of_birth\": \"12 May 2015\",\n"}
+,{"stream_name":"stdout","time":871.504164938,"data":"    \"graduation_date\": \"30 June 2021\",\n"}
+,{"stream_name":"stdout","time":871.504168544,"data":"    \"certificate_number\": \"NI-20418\"\n"}
+,{"stream_name":"stdout","time":871.504172087,"data":"}\n"}
+,{"stream_name":"stdout","time":871.504175273,"data":"```\n"}
+,{"stream_name":"stdout","time":877.378332703,"data":"==================== degraded | 1_certificate_problem_300px.jpg | 5.77 s | cut_off False\n"}
+,{"stream_name":"stdout","time":877.378376577,"data":"```json\n"}
+,{"stream_name":"stdout","time":877.378380515,"data":"{\n"}
+,{"stream_name":"stdout","time":877.37838342,"data":"    \"date_of_birth\": \"12 May 2015\",\n"}
+,{"stream_name":"stdout","time":877.378386407,"data":"    \"graduation_date\": \"30 June 2021\",\n"}
+,{"stream_name":"stdout","time":877.378389512,"data":"    \"certificate_number\": \"NI-20418\"\n"}
+,{"stream_name":"stdout","time":877.378426188,"data":"}\n"}
+,{"stream_name":"stdout","time":877.378431155,"data":"```\n"}
+,{"stream_name":"stdout","time":883.264984892,"data":"==================== degraded | 1_certificate_problem_220px.jpg | 5.77 s | cut_off False\n"}
+,{"stream_name":"stdout","time":883.265022849,"data":"```json\n"}
+,{"stream_name":"stdout","time":883.265027127,"data":"{\n"}
+,{"stream_name":"stdout","time":883.265030458,"data":"    \"date_of_birth\": \"12 May 2015\",\n"}
+,{"stream_name":"stdout","time":883.265034345,"data":"    \"graduation_date\": \"30 June 2021\",\n"}
+,{"stream_name":"stdout","time":883.265038554,"data":"    \"certificate_number\": \"NI-20418\"\n"}
+,{"stream_name":"stdout","time":883.265042511,"data":"}\n"}
+,{"stream_name":"stdout","time":883.265046452,"data":"```\n"}
+,{"stream_name":"stdout","time":889.315983821,"data":"==================== degraded | 1_certificate_problem_160px.jpg | 5.94 s | cut_off False\n"}
+,{"stream_name":"stdout","time":889.316022648,"data":"```json\n"}
+,{"stream_name":"stdout","time":889.316025964,"data":"{\n"}
+,{"stream_name":"stdout","time":889.316028291,"data":"    \"date_of_birth\": \"01 May 1995\",\n"}
+,{"stream_name":"stdout","time":889.316030797,"data":"    \"graduation_date\": \"01 June 2018\",\n"}
+,{"stream_name":"stdout","time":889.316033251,"data":"    \"certificate_number\": \"NI-2018-001\"\n"}
+,{"stream_name":"stdout","time":889.316035643,"data":"}\n"}
+,{"stream_name":"stdout","time":889.316037737,"data":"```\n"}
+,{"stream_name":"stdout","time":895.353474161,"data":"==================== degraded | 1_certificate_problem_120px.jpg | 5.93 s | cut_off False\n"}
+,{"stream_name":"stdout","time":895.353515462,"data":"```json\n"}
+,{"stream_name":"stdout","time":895.353518916,"data":"{\n"}
+,{"stream_name":"stdout","time":895.353521258,"data":"    \"date_of_birth\": \"20 May 1990\",\n"}
+,{"stream_name":"stdout","time":895.35352454,"data":"    \"graduation_date\": \"20 May 2010\",\n"}
+,{"stream_name":"stdout","time":895.35354125,"data":"    \"certificate_number\": \"M-2010-001\"\n"}
+,{"stream_name":"stdout","time":895.353545739,"data":"}\n"}
+,{"stream_name":"stdout","time":895.35359398,"data":"```\n"}
+,{"stream_name":"stdout","time":902.097751322,"data":"==================== degraded | 5_letter_problem_400px.jpg | 6.61 s | cut_off False\n"}
+,{"stream_name":"stdout","time":902.097783322,"data":"```json\n"}
+,{"stream_name":"stdout","time":902.097788591,"data":"{\n"}
+,{"stream_name":"stdout","time":902.097793062,"data":"  \"recipient_name\": \"Mr. Rahul Sharma\",\n"}
+,{"stream_name":"stdout","time":902.097797954,"data":"  \"name_after_dear\": \"Mr. Rahul Sharma\",\n"}
+,{"stream_name":"stdout","time":902.097802663,"data":"  \"confirmation_dates\": [\n"}
+,{"stream_name":"stdout","time":902.097807211,"data":"    \"28 August 2025\",\n"}
+,{"stream_name":"stdout","time":902.097811721,"data":"    \"25 August 2025\"\n"}
+,{"stream_name":"stdout","time":902.097816178,"data":"  ]\n"}
+,{"stream_name":"stdout","time":902.097820497,"data":"}\n"}
+,{"stream_name":"stdout","time":902.097824767,"data":"```\n"}
+,{"stream_name":"stdout","time":908.808252711,"data":"==================== degraded | 5_letter_problem_300px.jpg | 6.6 s | cut_off False\n"}
+,{"stream_name":"stdout","time":908.808291466,"data":"```json\n"}
+,{"stream_name":"stdout","time":908.808295652,"data":"{\n"}
+,{"stream_name":"stdout","time":908.808298784,"data":"  \"recipient_name\": \"Mr. Rahul Sharma\",\n"}
+,{"stream_name":"stdout","time":908.808302121,"data":"  \"name_after_dear\": \"Mr. Rahul Sharma\",\n"}
+,{"stream_name":"stdout","time":908.80830536,"data":"  \"confirmation_dates\": [\n"}
+,{"stream_name":"stdout","time":908.808308453,"data":"    \"28 August 2025\",\n"}
+,{"stream_name":"stdout","time":908.808312465,"data":"    \"25 August 2025\"\n"}
+,{"stream_name":"stdout","time":908.808330077,"data":"  ]\n"}
+,{"stream_name":"stdout","time":908.808335224,"data":"}\n"}
+,{"stream_name":"stdout","time":908.808340219,"data":"```\n"}
+,{"stream_name":"stdout","time":915.537862622,"data":"==================== degraded | 5_letter_problem_220px.jpg | 6.62 s | cut_off False\n"}
+,{"stream_name":"stdout","time":915.537900604,"data":"```json\n"}
+,{"stream_name":"stdout","time":915.537906153,"data":"{\n"}
+,{"stream_name":"stdout","time":915.537910247,"data":"  \"recipient_name\": \"Mr. Rahul Sharma\",\n"}
+,{"stream_name":"stdout","time":915.537914751,"data":"  \"name_after_dear\": \"Mr. Rahul Sharma\",\n"}
+,{"stream_name":"stdout","time":915.537919628,"data":"  \"confirmation_dates\": [\n"}
+,{"stream_name":"stdout","time":915.537924339,"data":"    \"28 August 2025\",\n"}
+,{"stream_name":"stdout","time":915.537928418,"data":"    \"25 August 2025\"\n"}
+,{"stream_name":"stdout","time":915.537932747,"data":"  ]\n"}
+,{"stream_name":"stdout","time":915.537936769,"data":"}\n"}
+,{"stream_name":"stdout","time":915.537941027,"data":"```\n"}
+,{"stream_name":"stdout","time":922.254597845,"data":"==================== degraded | 5_letter_problem_160px.jpg | 6.6 s | cut_off False\n"}
+,{"stream_name":"stdout","time":922.25465472,"data":"```json\n"}
+,{"stream_name":"stdout","time":922.254660228,"data":"{\n"}
+,{"stream_name":"stdout","time":922.254664746,"data":"  \"recipient_name\": \"Mr. Rahul Sharma\",\n"}
+,{"stream_name":"stdout","time":922.25466957,"data":"  \"name_after_dear\": \"Mr. Rahul Sharma\",\n"}
+,{"stream_name":"stdout","time":922.254674214,"data":"  \"confirmation_dates\": [\n"}
+,{"stream_name":"stdout","time":922.254678763,"data":"    \"28 August 2023\",\n"}
+,{"stream_name":"stdout","time":922.254683248,"data":"    \"23 August 2023\"\n"}
+,{"stream_name":"stdout","time":922.254687774,"data":"  ]\n"}
+,{"stream_name":"stdout","time":922.254692081,"data":"}\n"}
+,{"stream_name":"stdout","time":922.254711943,"data":"```\n"}
+,{"stream_name":"stdout","time":928.911414137,"data":"==================== degraded | 5_letter_problem_120px.jpg | 6.75 s | cut_off False\n"}
+,{"stream_name":"stdout","time":928.911442138,"data":"```json\n"}
+,{"stream_name":"stdout","time":928.911446846,"data":"{\n"}
+,{"stream_name":"stdout","time":928.911450089,"data":"  \"recipient_name\": \"Mr. Abdul Shama\",\n"}
+,{"stream_name":"stdout","time":928.911454259,"data":"  \"name_after_dear\": \"Mr. Abdul Shama\",\n"}
+,{"stream_name":"stdout","time":928.911457648,"data":"  \"confirmation_dates\": [\n"}
+,{"stream_name":"stdout","time":928.911461136,"data":"    \"20 August 2023\",\n"}
+,{"stream_name":"stdout","time":928.911464451,"data":"    \"20 August 2023\"\n"}
+,{"stream_name":"stdout","time":928.911468139,"data":"  ]\n"}
+,{"stream_name":"stdout","time":928.911471414,"data":"}\n"}
+,{"stream_name":"stdout","time":928.911474921,"data":"```\n"}
+,{"stream_name":"stdout","time":928.929285125,"data":"34 calls, 690 seconds of model time\n"}
+,{"stream_name":"stderr","time":934.732100669,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":934.732137847,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":934.913296278,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":934.913320987,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":935.717855449,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":935.80961952,"data":"[NbConvertApp] Writing 475196 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":938.305748452,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":938.875785307,"data":"[NbConvertApp] Writing 788244 bytes to __results__.html\n"}
+]

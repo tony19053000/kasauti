@@ -1,0 +1,48 @@
+/* The results page. The stone, papers and colours come from styles.css. Gold is only for what Kasauti accepted. */
+#main{padding:0 var(--side) 90px}
+#home-links{display:flex;gap:clamp(18px,2.4vw,40px);margin-left:auto} #home-links a{padding:10px 0;border-bottom:2px solid transparent;color:var(--chalk);font-weight:500;text-decoration:none;transition:border-color .15s} #home-links a:hover{border-color:#ffffff59} #home-links [aria-current]{border-color:var(--chalk)}
+.top{gap:12px clamp(18px,2.4vw,40px)} a.button{text-decoration:none}
+#waiting{padding-top:14vh} #waiting h1{font-size:clamp(34px,4vw,62px)} #waiting .button{margin-top:22px} #waiting .lead{margin-top:12px;max-width:32em;color:var(--dust)}
+#results{animation:show .35s ease-out}
+@keyframes show{from{opacity:0}}
+#results h2{font:600 clamp(24px,1.9vw,32px)/1.2 var(--cut)}
+
+.headline{padding-top:clamp(20px,5.4vh,60px)}
+.headline h1{margin-top:8px;font-size:clamp(32px,4.5vw,84px);line-height:1.06;letter-spacing:-.018em} .headline h1 span{display:block} .headline .ours{color:var(--accept)}
+#headline-file{margin-top:clamp(16px,2.6vh,28px);max-width:44em;font-size:clamp(19px,1.45vw,25px);font-weight:500;line-height:1.42;text-wrap:pretty}
+
+/* Numbers first, then their meaning */
+#price{margin-top:clamp(30px,5.4vh,62px)}
+.figures{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px clamp(26px,3.4vw,64px)}
+.big{font:600 clamp(44px,4.1vw,76px)/1 var(--cut);letter-spacing:-.01em} .confirmed .big{color:var(--accept)} .problem .big{color:var(--problem)}
+.name{margin-top:8px;font-weight:700;line-height:1.3;text-wrap:balance} .more{margin-top:3px;color:var(--dust);line-height:1.38;text-wrap:pretty}
+.part .big{font-size:clamp(36px,3vw,54px)}
+.bar{height:10px;margin-top:24px;border-radius:2px;background:#6d7476;overflow:hidden} .bar i{display:block;height:100%;background:var(--accept);border-right:3px solid #101314;animation:grow .7s .15s cubic-bezier(.2,0,0,1) backwards}
+@keyframes grow{from{width:0}}
+.notes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:16px clamp(26px,3.4vw,64px);margin-top:26px;color:var(--dust);line-height:1.45;text-wrap:pretty} .notes b{color:var(--chalk)}
+
+/* A heading on the left, its data on the right */
+.part{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:20px clamp(28px,4vw,80px);margin-top:clamp(52px,9vh,92px);padding-top:clamp(24px,3.4vh,34px);border-top:1px solid #ffffff26} .part>*{min-width:0}
+#limits{margin-top:3px} @media(min-width:1001px){#limits{grid-template-columns:repeat(3,minmax(0,1fr))}}
+
+table{border-collapse:collapse;width:100%;line-height:1.35}
+th,td{padding:14px 22px 14px 0;border-bottom:1px solid #ffffff1a;text-align:left;vertical-align:baseline;font-variant-numeric:tabular-nums} thead th{padding-top:0;color:var(--dust);font-size:.92em;font-weight:500} tbody th{color:var(--dust);font-weight:400}
+#misread-table td{width:27%;font:600 1.15em/1.3 var(--cut)} #misread-table .ours{color:var(--accept)} #misread-table .all>*{font-weight:700} #misread-table .all th{color:var(--chalk)}
+.share{margin-left:.35em;color:var(--dust);font:400 .84em/1.3 var(--text)}
+
+#details .fold{border-top:1px solid #ffffff1a} #details .fold:first-child{border-top:0} #details .fold:first-child summary{margin-top:-10px}
+#details .fold summary{width:100%;min-height:58px;color:var(--chalk);font-weight:500;font-size:1.05em}
+#details .fold>div{display:grid;gap:14px;padding:6px 0 26px;line-height:1.48} #details p{max-width:46em} #details td{font-weight:500}
+.scroll{overflow-x:auto} .scroll table{min-width:660px;font-size:.92em} #details .scroll td{font-weight:400}
+#wrong ul{display:grid;gap:12px} #wrong li{display:flex;align-items:baseline;gap:12px;line-height:1.4;overflow-wrap:anywhere} #wrong .icon{transform:translateY(1px)}
+code{font-family:ui-monospace,"DejaVu Sans Mono",monospace;font-size:.9em}
+.command{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:20px} .command code{min-width:0;padding:11px 20px;border-radius:5px;background:var(--paper);color:var(--ink);font-size:clamp(16px,1.15vw,20px);font-weight:600;overflow-wrap:anywhere} #copy{min-width:104px}
+
+@media(max-width:1000px){.part{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:700px){
+  .top{flex-wrap:wrap;gap:2px 18px;padding-bottom:0} .top .button{order:2;margin-left:auto} #home-links{order:3;width:100%;margin:0;font-size:16px}
+  .headline h1 span{display:inline}
+  .figures{grid-template-columns:minmax(0,1fr);gap:20px} .figure{display:grid;grid-template-columns:minmax(0,6.6em) minmax(0,1fr);gap:0 14px;align-items:baseline} .figure .big{grid-row:1/3;font-size:38px} .part .figure .big{font-size:31px} .figure .name{margin-top:0}
+  th,td{padding:12px 10px 12px 0} td:last-child,th:last-child{padding-right:0} #misread-table table{font-size:15px} #misread-table td{width:auto;font-size:16.5px;white-space:nowrap} .share{display:block;margin:0}
+}
+@media(max-width:380px){#misread-table td{font-size:15px;white-space:normal} th,td{padding-right:8px} .figure{grid-template-columns:minmax(0,1fr)} .figure .big{grid-row:auto}}

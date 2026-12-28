@@ -1,0 +1,89 @@
+
+ALL PAGES (the rule uses these)
+                                                    version 1             version 2
+  Wrong among accepted, worst case                  39/808 = 4.83%        39/1050 = 3.71%
+  Wrong among accepted, best case                   2/808 = 0.25%         2/1050 = 0.19%
+  Accepted, of labelled values                      774/1715 = 45.13%     1016/1715 = 59.24%
+  Mistakes named, with a matching check             17/56 = 30.36%        18/56 = 32.14%
+  Mistakes named, without a matching check          0/11 = 0.00%          4/11 = 36.36%
+  Correct pages where the app says 'problem'        9/72 = 12.50%         9/72 = 12.50%
+  ... of those, only from a close-up                1/72 = 1.39%          0/72 = 0.00%
+  Correct pages with a problem or a 'misread' note  9/72 = 12.50%         9/72 = 12.50%
+  Correct pages flagged, as scoring.py counts       8/72 = 11.11%         9/72 = 12.50%
+  Wrong totals accepted                             4/16 = 25.00%         4/16 = 25.00%
+  Pages without an answer                           0/132 = 0.00%         0/132 = 0.00%
+
+Printed
+                                                    version 1             version 2
+  Wrong among accepted, worst case                  39/513 = 7.60%        39/543 = 7.18%
+  Wrong among accepted, best case                   2/513 = 0.39%         2/543 = 0.37%
+  Accepted, of labelled values                      479/920 = 52.07%      509/920 = 55.33%
+  Mistakes named, with a matching check             10/32 = 31.25%        11/32 = 34.38%
+  Mistakes named, without a matching check          0/11 = 0.00%          4/11 = 36.36%
+  Correct pages where the app says 'problem'        2/36 = 5.56%          4/36 = 11.11%
+  ... of those, only from a close-up                0/36 = 0.00%          0/36 = 0.00%
+  Correct pages with a problem or a 'misread' note  2/36 = 5.56%          4/36 = 11.11%
+  Correct pages flagged, as scoring.py counts       2/36 = 5.56%          4/36 = 11.11%
+  Wrong totals accepted                             4/7 = 57.14%          4/7 = 57.14%
+  Pages without an answer                           0/72 = 0.00%          0/72 = 0.00%
+
+Printed, new layouts
+                                                    version 1             version 2
+  Wrong among accepted, worst case                  37/328 = 11.28%       37/348 = 10.63%
+  Wrong among accepted, best case                   2/328 = 0.61%         2/348 = 0.57%
+  Accepted, of labelled values                      296/581 = 50.95%      316/581 = 54.39%
+  Mistakes named, with a matching check             5/26 = 19.23%         5/26 = 19.23%
+  Mistakes named, without a matching check          0/4 = 0.00%           1/4 = 25.00%
+  Correct pages where the app says 'problem'        2/20 = 10.00%         4/20 = 20.00%
+  ... of those, only from a close-up                0/20 = 0.00%          0/20 = 0.00%
+  Correct pages with a problem or a 'misread' note  2/20 = 10.00%         4/20 = 20.00%
+  Correct pages flagged, as scoring.py counts       2/20 = 10.00%         4/20 = 20.00%
+  Wrong totals accepted                             4/7 = 57.14%          4/7 = 57.14%
+  Pages without an answer                           0/44 = 0.00%          0/44 = 0.00%
+
+Printed, earlier layouts
+                                                    version 1             version 2
+  Wrong among accepted, worst case                  2/185 = 1.08%         2/195 = 1.03%
+  Wrong among accepted, best case                   0/185 = 0.00%         0/195 = 0.00%
+  Accepted, of labelled values                      183/339 = 53.98%      193/339 = 56.93%
+  Mistakes named, with a matching check             5/6 = 83.33%          6/6 = 100.00%
+  Mistakes named, without a matching check          0/7 = 0.00%           3/7 = 42.86%
+  Correct pages where the app says 'problem'        0/16 = 0.00%          0/16 = 0.00%
+  ... of those, only from a close-up                0/16 = 0.00%          0/16 = 0.00%
+  Correct pages with a problem or a 'misread' note  0/16 = 0.00%          0/16 = 0.00%
+  Correct pages flagged, as scoring.py counts       0/16 = 0.00%          0/16 = 0.00%
+  Wrong totals accepted                             0/0                   0/0
+  Pages without an answer                           0/28 = 0.00%          0/28 = 0.00%
+
+Handwritten digits
+                                                    version 1             version 2
+  Wrong among accepted, worst case                  0/295 = 0.00%         0/507 = 0.00%
+  Wrong among accepted, best case                   0/295 = 0.00%         0/507 = 0.00%
+  Accepted, of labelled values                      295/795 = 37.11%      507/795 = 63.77%
+  Mistakes named, with a matching check             7/24 = 29.17%         7/24 = 29.17%
+  Mistakes named, without a matching check          0/0                   0/0
+  Correct pages where the app says 'problem'        7/36 = 19.44%         5/36 = 13.89%
+  ... of those, only from a close-up                1/36 = 2.78%          0/36 = 0.00%
+  Correct pages with a problem or a 'misread' note  7/36 = 19.44%         5/36 = 13.89%
+  Correct pages flagged, as scoring.py counts       6/36 = 16.67%         5/36 = 13.89%
+  Wrong totals accepted                             0/9 = 0.00%           0/9 = 0.00%
+  Pages without an answer                           0/60 = 0.00%          0/60 = 0.00%
+
+Handwritten, new layouts
+                                                    version 1             version 2
+  Wrong among accepted, worst case                  0/266 = 0.00%         0/281 = 0.00%
+  Wrong among accepted, best case                   0/266 = 0.00%         0/281 = 0.00%
+  Accepted, of labelled values                      266/495 = 53.74%      281/495 = 56.77%
+  Mistakes named, with a matching check             0/16 = 0.00%          0/16 = 0.00%
+  Mistakes named, without a matching check          0/0                   0/0
+  Correct pages where the app says 'problem'        4/24 = 16.67%         3/24 = 12.50%
+  ... of those, only from a close-up                1/24 = 4.17%          0/24 = 0.00%
+  Correct pages with a problem or a 'misread' note  4/24 = 16.67%         3/24 = 12.50%
+  Correct pages flagged, as scoring.py counts       3/24 = 12.50%         3/24 = 12.50%
+  Wrong totals accepted                             0/6 = 0.00%           0/6 = 0.00%
+  Pages without an answer                           0/40 = 0.00%          0/40 = 0.00%
+
+Accepted, version 2 minus version 1: +242 [95% +148 to +340]
+Mistakes named, version 2 minus version 1: +5 [95% +1 to +11]
+Clearly more of one of them: yes. Share of wrong accepted not higher: yes.
+BY THE RULE: version 2 replaces version 1

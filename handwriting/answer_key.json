@@ -1,0 +1,2002 @@
+[
+ {
+  "id": "A1-1",
+  "writer": "A",
+  "page": 1,
+  "place": 1,
+  "name": "Tarun Rao",
+  "roll_number": 554,
+  "marks": [
+   5,
+   3,
+   12,
+   16,
+   38
+  ],
+  "maximum": [
+   10,
+   10,
+   20,
+   20,
+   40
+  ],
+  "written_total": 74,
+  "true_sum": 74,
+  "typed_total": 74
+ },
+ {
+  "id": "A1-2",
+  "writer": "A",
+  "page": 1,
+  "place": 2,
+  "name": "Sana Gupta",
+  "roll_number": 631,
+  "marks": [
+   10,
+   5,
+   13,
+   14,
+   11
+  ],
+  "maximum": [
+   10,
+   10,
+   20,
+   20,
+   40
+  ],
+  "written_total": 53,
+  "true_sum": 53,
+  "typed_total": 53
+ },
+ {
+  "id": "A1-3",
+  "writer": "A",
+  "page": 1,
+  "place": 3,
+  "name": "Charu Iyer",
+  "roll_number": 540,
+  "marks": [
+   3,
+   9,
+   5,
+   5,
+   29
+  ],
+  "maximum": [
+   10,
+   10,
+   20,
+   20,
+   40
+  ],
+  "written_total": 51,
+  "true_sum": 51,
+  "typed_total": 51
+ },
+ {
+  "id": "A1-4",
+  "writer": "A",
+  "page": 1,
+  "place": 4,
+  "name": "Tarun Yadav",
+  "roll_number": 612,
+  "marks": [
+   7,
+   6,
+   6,
+   18,
+   16
+  ],
+  "maximum": [
+   10,
+   10,
+   20,
+   20,
+   40
+  ],
+  "written_total": 53,
+  "true_sum": 53,
+  "typed_total": 53
+ },
+ {
+  "id": "A2-1",
+  "writer": "A",
+  "page": 2,
+  "place": 1,
+  "name": "Dev Khan",
+  "roll_number": 663,
+  "marks": [
+   9,
+   2,
+   11,
+   18,
+   36
+  ],
+  "maximum": [
+   10,
+   10,
+   20,
+   20,
+   40
+  ],
+  "written_total": 76,
+  "true_sum": 76,
+  "typed_total": 76
+ },
+ {
+  "id": "A2-2",
+  "writer": "A",
+  "page": 2,
+  "place": 2,
+  "name": "Dev Joshi",
+  "roll_number": 263,
+  "marks": [
+   3,
+   7,
+   13,
+   15,
+   32
+  ],
+  "maximum": [
+   10,
+   10,
+   20,
+   20,
+   40
+  ],
+  "written_total": 70,
+  "true_sum": 70,
+  "typed_total": 40
+ },
+ {
+  "id": "A2-3",
+  "writer": "A",
+  "page": 2,
+  "place": 3,
+  "name": "Esha Bhatt",
+  "roll_number": 168,
+  "marks": [
+   3,
+   4,
+   13,
+   7,
+   29
+  ],
+  "maximum": [
+   10,
+   10,
+   20,
+   20,
+   40
+  ],
+  "written_total": 56,
+  "true_sum": 56,
+  "typed_total": 65
+ },
+ {
+  "id": "A2-4",
+  "writer": "A",
+  "page": 2,
+  "place": 4,
+  "name": "Farhan Patil",
+  "roll_number": 716,
+  "marks": [
+   6,
+   2,
+   10,
+   8,
+   10
+  ],
+  "maximum": [
+   10,
+   10,
+   20,
+   20,
+   40
+  ],
+  "written_total": 36,
+  "true_sum": 36,
+  "typed_total": 36
+ },
+ {
+  "id": "A3-1",
+  "writer": "A",
+  "page": 3,
+  "place": 1,
+  "name": "Tarun Thomas",
+  "roll_number": 784,
+  "marks": [
+   10,
+   6,
+   12,
+   10,
+   23
+  ],
+  "maximum": [
+   10,
+   10,
+   20,
+   20,
+   40
+  ],
+  "written_total": 61,
+  "true_sum": 61,
+  "typed_total": 16
+ },
+ {
+  "id": "A3-2",
+  "writer": "A",
+  "page": 3,
+  "place": 2,
+  "name": "Jatin Iyer",
+  "roll_number": 266,
+  "marks": [
+   3,
+   3,
+   13,
+   7,
+   27
+  ],
+  "maximum": [
+   10,
+   10,
+   20,
+   20,
+   40
+  ],
+  "written_total": 53,
+  "true_sum": 53,
+  "typed_total": 53
+ },
+ {
+  "id": "A3-3",
+  "writer": "A",
+  "page": 3,
+  "place": 3,
+  "name": "Sana Khan",
+  "roll_number": 517,
+  "marks": [
+   3,
+   8,
+   14,
+   20,
+   15
+  ],
+  "maximum": [
+   10,
+   10,
+   20,
+   20,
+   40
+  ],
+  "written_total": 60,
+  "true_sum": 60,
+  "typed_total": 60
+ },
+ {
+  "id": "A3-4",
+  "writer": "A",
+  "page": 3,
+  "place": 4,
+  "name": "Aarti Yadav",
+  "roll_number": 620,
+  "marks": [
+   4,
+   9,
+   11,
+   15,
+   37
+  ],
+  "maximum": [
+   10,
+   10,
+   20,
+   20,
+   40
+  ],
+  "written_total": 76,
+  "true_sum": 76,
+  "typed_total": 76
+ },
+ {
+  "id": "A4-1",
+  "writer": "A",
+  "page": 4,
+  "place": 1,
+  "name": "Lata Nair",
+  "roll_number": 968,
+  "marks": [
+   5,
+   7,
+   19,
+   8,
+   18
+  ],
+  "maximum": [
+   10,
+   10,
+   20,
+   20,
+   40
+  ],
+  "written_total": 57,
+  "true_sum": 57,
+  "typed_total": 75
+ },
+ {
+  "id": "A4-2",
+  "writer": "A",
+  "page": 4,
+  "place": 2,
+  "name": "Bhavesh Mehta",
+  "roll_number": 242,
+  "marks": [
+   5,
+   7,
+   7,
+   9,
+   15
+  ],
+  "maximum": [
+   10,
+   10,
+   20,
+   20,
+   40
+  ],
+  "written_total": 43,
+  "true_sum": 43,
+  "typed_total": 34
+ },
+ {
+  "id": "A4-3",
+  "writer": "A",
+  "page": 4,
+  "place": 3,
+  "name": "Kiran Fernandes",
+  "roll_number": 632,
+  "marks": [
+   2,
+   5,
+   12,
+   12,
+   19
+  ],
+  "maximum": [
+   10,
+   10,
+   20,
+   20,
+   40
+  ],
+  "written_total": 50,
+  "true_sum": 50,
+  "typed_total": 20
+ },
+ {
+  "id": "A4-4",
+  "writer": "A",
+  "page": 4,
+  "place": 4,
+  "name": "Sana Iyer",
+  "roll_number": 334,
+  "marks": [
+   5,
+   9,
+   15,
+   10,
+   21
+  ],
+  "maximum": [
+   10,
+   10,
+   20,
+   20,
+   40
+  ],
+  "written_total": 60,
+  "true_sum": 60,
+  "typed_total": 40
+ },
+ {
+  "id": "B1-1",
+  "writer": "B",
+  "page": 1,
+  "place": 1,
+  "name": "Bhavesh Iyer",
+  "roll_number": 114,
+  "marks": [
+   4,
+   8,
+   14,
+   8,
+   37
+  ],
+  "maximum": [
+   10,
+   10,
+   20,
+   20,
+   40
+  ],
+  "written_total": 71,
+  "true_sum": 71,
+  "typed_total": 71
+ },
+ {
+  "id": "B1-2",
+  "writer": "B",
+  "page": 1,
+  "place": 2,
+  "name": "Charu Mehta",
+  "roll_number": 673,
+  "marks": [
+   7,
+   8,
+   16,
+   7,
+   18
+  ],
+  "maximum": [
+   10,
+   10,
+   20,
+   20,
+   40
+  ],
+  "written_total": 56,
+  "true_sum": 56,
+  "typed_total": 65
+ },
+ {
+  "id": "B1-3",
+  "writer": "B",
+  "page": 1,
+  "place": 3,
+  "name": "Rohan Rao",
+  "roll_number": 743,
+  "marks": [
+   6,
+   2,
+   15,
+   18,
+   34
+  ],
+  "maximum": [
+   10,
+   10,
+   20,
+   20,
+   40
+  ],
+  "written_total": 75,
+  "true_sum": 75,
+  "typed_total": 57
+ },
+ {
+  "id": "B1-4",
+  "writer": "B",
+  "page": 1,
+  "place": 4,
+  "name": "Sana Patil",
+  "roll_number": 562,
+  "marks": [
+   6,
+   10,
+   6,
+   5,
+   25
+  ],
+  "maximum": [
+   10,
+   10,
+   20,
+   20,
+   40
+  ],
+  "written_total": 62,
+  "true_sum": 52,
+  "typed_total": 62
+ },
+ {
+  "id": "B2-1",
+  "writer": "B",
+  "page": 2,
+  "place": 1,
+  "name": "Sana Mehta",
+  "roll_number": 854,
+  "marks": [
+   2,
+   9,
+   11,
+   18,
+   11
+  ],
+  "maximum": [
+   10,
+   10,
+   20,
+   20,
+   40
+  ],
+  "written_total": 41,
+  "true_sum": 51,
+  "typed_total": 41
+ },
+ {
+  "id": "B2-2",
+  "writer": "B",
+  "page": 2,
+  "place": 2,
+  "name": "Tarun Fernandes",
+  "roll_number": 864,
+  "marks": [
+   6,
+   2,
+   19,
+   9,
+   35
+  ],
+  "maximum": [
+   10,
+   10,
+   20,
+   20,
+   40
+  ],
+  "written_total": 71,
+  "true_sum": 71,
+  "typed_total": 17
+ },
+ {
+  "id": "B2-3",
+  "writer": "B",
+  "page": 2,
+  "place": 3,
+  "name": "Bhavesh Chopra",
+  "roll_number": 228,
+  "marks": [
+   8,
+   5,
+   7,
+   9,
+   33
+  ],
+  "maximum": [
+   10,
+   10,
+   20,
+   20,
+   40
+  ],
+  "written_total": 62,
+  "true_sum": 62,
+  "typed_total": 62
+ },
+ {
+  "id": "B2-4",
+  "writer": "B",
+  "page": 2,
+  "place": 4,
+  "name": "Jatin Thomas",
+  "roll_number": 710,
+  "marks": [
+   8,
+   4,
+   14,
+   7,
+   18
+  ],
+  "maximum": [
+   10,
+   10,
+   20,
+   20,
+   40
+  ],
+  "written_total": 41,
+  "true_sum": 51,
+  "typed_total": 41
+ },
+ {
+  "id": "B3-1",
+  "writer": "B",
+  "page": 3,
+  "place": 1,
+  "name": "Lata Patil",
+  "roll_number": 789,
+  "marks": [
+   4,
+   2,
+   15,
+   20,
+   32
+  ],
+  "maximum": [
+   10,
+   10,
+   20,
+   20,
+   40
+  ],
+  "written_total": 73,
+  "true_sum": 73,
+  "typed_total": 73
+ },
+ {
+  "id": "B3-2",
+  "writer": "B",
+  "page": 3,
+  "place": 2,
+  "name": "Gita Chopra",
+  "roll_number": 369,
+  "marks": [
+   3,
+   2,
+   10,
+   7,
+   19
+  ],
+  "maximum": [
+   10,
+   10,
+   20,
+   20,
+   40
+  ],
+  "written_total": 41,
+  "true_sum": 41,
+  "typed_total": 41
+ },
+ {
+  "id": "B3-3",
+  "writer": "B",
+  "page": 3,
+  "place": 3,
+  "name": "Isha Nair",
+  "roll_number": 810,
+  "marks": [
+   5,
+   5,
+   13,
+   17,
+   39
+  ],
+  "maximum": [
+   10,
+   10,
+   20,
+   20,
+   40
+  ],
+  "written_total": 79,
+  "true_sum": 79,
+  "typed_total": 79
+ },
+ {
+  "id": "B3-4",
+  "writer": "B",
+  "page": 3,
+  "place": 4,
+  "name": "Omar Joshi",
+  "roll_number": 411,
+  "marks": [
+   5,
+   5,
+   15,
+   11,
+   37
+  ],
+  "maximum": [
+   10,
+   10,
+   20,
+   20,
+   40
+  ],
+  "written_total": 73,
+  "true_sum": 73,
+  "typed_total": 73
+ },
+ {
+  "id": "B4-1",
+  "writer": "B",
+  "page": 4,
+  "place": 1,
+  "name": "Kiran Khan",
+  "roll_number": 279,
+  "marks": [
+   7,
+   4,
+   12,
+   14,
+   32
+  ],
+  "maximum": [
+   10,
+   10,
+   20,
+   20,
+   40
+  ],
+  "written_total": 69,
+  "true_sum": 69,
+  "typed_total": 96
+ },
+ {
+  "id": "B4-2",
+  "writer": "B",
+  "page": 4,
+  "place": 2,
+  "name": "Aarti Rao",
+  "roll_number": 653,
+  "marks": [
+   10,
+   2,
+   19,
+   7,
+   32
+  ],
+  "maximum": [
+   10,
+   10,
+   20,
+   20,
+   40
+  ],
+  "written_total": 70,
+  "true_sum": 70,
+  "typed_total": 70
+ },
+ {
+  "id": "B4-3",
+  "writer": "B",
+  "page": 4,
+  "place": 3,
+  "name": "Dev Gupta",
+  "roll_number": 274,
+  "marks": [
+   2,
+   6,
+   20,
+   5,
+   26
+  ],
+  "maximum": [
+   10,
+   10,
+   20,
+   20,
+   40
+  ],
+  "written_total": 59,
+  "true_sum": 59,
+  "typed_total": 59
+ },
+ {
+  "id": "B4-4",
+  "writer": "B",
+  "page": 4,
+  "place": 4,
+  "name": "Rohan Sethi",
+  "roll_number": 754,
+  "marks": [
+   6,
+   4,
+   19,
+   11,
+   15
+  ],
+  "maximum": [
+   10,
+   10,
+   20,
+   20,
+   40
+  ],
+  "written_total": 55,
+  "true_sum": 55,
+  "typed_total": 55
+ },
+ {
+  "id": "C1-1",
+  "writer": "C",
+  "page": 1,
+  "place": 1,
+  "name": "Pooja Yadav",
+  "roll_number": 103,
+  "marks": [
+   10,
+   4,
+   16,
+   8,
+   20
+  ],
+  "maximum": [
+   10,
+   10,
+   20,
+   20,
+   40
+  ],
+  "written_total": 58,
+  "true_sum": 58,
+  "typed_total": 85
+ },
+ {
+  "id": "C1-2",
+  "writer": "C",
+  "page": 1,
+  "place": 2,
+  "name": "Aarti Chopra",
+  "roll_number": 134,
+  "marks": [
+   3,
+   8,
+   6,
+   5,
+   37
+  ],
+  "maximum": [
+   10,
+   10,
+   20,
+   20,
+   40
+  ],
+  "written_total": 60,
+  "true_sum": 59,
+  "typed_total": 60
+ },
+ {
+  "id": "C1-3",
+  "writer": "C",
+  "page": 1,
+  "place": 3,
+  "name": "Bhavesh Bhatt",
+  "roll_number": 896,
+  "marks": [
+   5,
+   10,
+   8,
+   8,
+   16
+  ],
+  "maximum": [
+   10,
+   10,
+   20,
+   20,
+   40
+  ],
+  "written_total": 47,
+  "true_sum": 47,
+  "typed_total": 47
+ },
+ {
+  "id": "C1-4",
+  "writer": "C",
+  "page": 1,
+  "place": 4,
+  "name": "Pooja Nair",
+  "roll_number": 160,
+  "marks": [
+   2,
+   5,
+   16,
+   18,
+   15
+  ],
+  "maximum": [
+   10,
+   10,
+   20,
+   20,
+   40
+  ],
+  "written_total": 56,
+  "true_sum": 56,
+  "typed_total": 56
+ },
+ {
+  "id": "C2-1",
+  "writer": "C",
+  "page": 2,
+  "place": 1,
+  "name": "Harish Fernandes",
+  "roll_number": 971,
+  "marks": [
+   8,
+   6,
+   9,
+   19,
+   10
+  ],
+  "maximum": [
+   10,
+   10,
+   20,
+   20,
+   40
+  ],
+  "written_total": 52,
+  "true_sum": 52,
+  "typed_total": 52
+ },
+ {
+  "id": "C2-2",
+  "writer": "C",
+  "page": 2,
+  "place": 2,
+  "name": "Usha Nair",
+  "roll_number": 564,
+  "marks": [
+   7,
+   5,
+   7,
+   19,
+   35
+  ],
+  "maximum": [
+   10,
+   10,
+   20,
+   20,
+   40
+  ],
+  "written_total": 73,
+  "true_sum": 73,
+  "typed_total": 73
+ },
+ {
+  "id": "C2-3",
+  "writer": "C",
+  "page": 2,
+  "place": 3,
+  "name": "Manish Fernandes",
+  "roll_number": 986,
+  "marks": [
+   10,
+   9,
+   5,
+   18,
+   15
+  ],
+  "maximum": [
+   10,
+   10,
+   20,
+   20,
+   40
+  ],
+  "written_total": 57,
+  "true_sum": 57,
+  "typed_total": 75
+ },
+ {
+  "id": "C2-4",
+  "writer": "C",
+  "page": 2,
+  "place": 4,
+  "name": "Omar Iyer",
+  "roll_number": 432,
+  "marks": [
+   10,
+   8,
+   18,
+   20,
+   15
+  ],
+  "maximum": [
+   10,
+   10,
+   20,
+   20,
+   40
+  ],
+  "written_total": 71,
+  "true_sum": 71,
+  "typed_total": 17
+ },
+ {
+  "id": "C3-1",
+  "writer": "C",
+  "page": 3,
+  "place": 1,
+  "name": "Kiran Chopra",
+  "roll_number": 172,
+  "marks": [
+   5,
+   5,
+   20,
+   7,
+   34
+  ],
+  "maximum": [
+   10,
+   10,
+   20,
+   20,
+   40
+  ],
+  "written_total": 71,
+  "true_sum": 71,
+  "typed_total": 71
+ },
+ {
+  "id": "C3-2",
+  "writer": "C",
+  "page": 3,
+  "place": 2,
+  "name": "Isha Patil",
+  "roll_number": 836,
+  "marks": [
+   5,
+   4,
+   9,
+   14,
+   32
+  ],
+  "maximum": [
+   10,
+   10,
+   20,
+   20,
+   40
+  ],
+  "written_total": 64,
+  "true_sum": 64,
+  "typed_total": 64
+ },
+ {
+  "id": "C3-3",
+  "writer": "C",
+  "page": 3,
+  "place": 3,
+  "name": "Dev Mehta",
+  "roll_number": 244,
+  "marks": [
+   2,
+   3,
+   14,
+   6,
+   17
+  ],
+  "maximum": [
+   10,
+   10,
+   20,
+   20,
+   40
+  ],
+  "written_total": 41,
+  "true_sum": 42,
+  "typed_total": 41
+ },
+ {
+  "id": "C3-4",
+  "writer": "C",
+  "page": 3,
+  "place": 4,
+  "name": "Charu Chopra",
+  "roll_number": 828,
+  "marks": [
+   9,
+   4,
+   7,
+   10,
+   32
+  ],
+  "maximum": [
+   10,
+   10,
+   20,
+   20,
+   40
+  ],
+  "written_total": 62,
+  "true_sum": 62,
+  "typed_total": 62
+ },
+ {
+  "id": "C4-1",
+  "writer": "C",
+  "page": 4,
+  "place": 1,
+  "name": "Aarti Patil",
+  "roll_number": 996,
+  "marks": [
+   7,
+   2,
+   9,
+   8,
+   30
+  ],
+  "maximum": [
+   10,
+   10,
+   20,
+   20,
+   40
+  ],
+  "written_total": 56,
+  "true_sum": 56,
+  "typed_total": 65
+ },
+ {
+  "id": "C4-2",
+  "writer": "C",
+  "page": 4,
+  "place": 2,
+  "name": "Kiran Gupta",
+  "roll_number": 387,
+  "marks": [
+   3,
+   9,
+   15,
+   6,
+   17
+  ],
+  "maximum": [
+   10,
+   10,
+   20,
+   20,
+   40
+  ],
+  "written_total": 40,
+  "true_sum": 50,
+  "typed_total": 40
+ },
+ {
+  "id": "C4-3",
+  "writer": "C",
+  "page": 4,
+  "place": 3,
+  "name": "Charu Yadav",
+  "roll_number": 870,
+  "marks": [
+   10,
+   7,
+   14,
+   20,
+   40
+  ],
+  "maximum": [
+   10,
+   10,
+   20,
+   20,
+   40
+  ],
+  "written_total": 91,
+  "true_sum": 91,
+  "typed_total": 91
+ },
+ {
+  "id": "C4-4",
+  "writer": "C",
+  "page": 4,
+  "place": 4,
+  "name": "Sana Yadav",
+  "roll_number": 185,
+  "marks": [
+   5,
+   4,
+   16,
+   15,
+   23
+  ],
+  "maximum": [
+   10,
+   10,
+   20,
+   20,
+   40
+  ],
+  "written_total": 63,
+  "true_sum": 63,
+  "typed_total": 63
+ },
+ {
+  "id": "D1-1",
+  "writer": "D",
+  "page": 1,
+  "place": 1,
+  "name": "Usha Mehta",
+  "roll_number": 365,
+  "marks": [
+   6,
+   4,
+   12,
+   8,
+   38
+  ],
+  "maximum": [
+   10,
+   10,
+   20,
+   20,
+   40
+  ],
+  "written_total": 58,
+  "true_sum": 68,
+  "typed_total": 58
+ },
+ {
+  "id": "D1-2",
+  "writer": "D",
+  "page": 1,
+  "place": 2,
+  "name": "Esha Chopra",
+  "roll_number": 126,
+  "marks": [
+   2,
+   2,
+   6,
+   9,
+   32
+  ],
+  "maximum": [
+   10,
+   10,
+   20,
+   20,
+   40
+  ],
+  "written_total": 51,
+  "true_sum": 51,
+  "typed_total": 51
+ },
+ {
+  "id": "D1-3",
+  "writer": "D",
+  "page": 1,
+  "place": 3,
+  "name": "Usha Khan",
+  "roll_number": 404,
+  "marks": [
+   8,
+   2,
+   14,
+   8,
+   40
+  ],
+  "maximum": [
+   10,
+   10,
+   20,
+   20,
+   40
+  ],
+  "written_total": 72,
+  "true_sum": 72,
+  "typed_total": 72
+ },
+ {
+  "id": "D1-4",
+  "writer": "D",
+  "page": 1,
+  "place": 4,
+  "name": "Esha Gupta",
+  "roll_number": 131,
+  "marks": [
+   4,
+   5,
+   9,
+   15,
+   20
+  ],
+  "maximum": [
+   10,
+   10,
+   20,
+   20,
+   40
+  ],
+  "written_total": 53,
+  "true_sum": 53,
+  "typed_total": 53
+ },
+ {
+  "id": "D2-1",
+  "writer": "D",
+  "page": 2,
+  "place": 1,
+  "name": "Pooja Bhatt",
+  "roll_number": 780,
+  "marks": [
+   2,
+   7,
+   20,
+   10,
+   34
+  ],
+  "maximum": [
+   10,
+   10,
+   20,
+   20,
+   40
+  ],
+  "written_total": 73,
+  "true_sum": 73,
+  "typed_total": 73
+ },
+ {
+  "id": "D2-2",
+  "writer": "D",
+  "page": 2,
+  "place": 2,
+  "name": "Neha Mehta",
+  "roll_number": 345,
+  "marks": [
+   6,
+   6,
+   12,
+   19,
+   29
+  ],
+  "maximum": [
+   10,
+   10,
+   20,
+   20,
+   40
+  ],
+  "written_total": 72,
+  "true_sum": 72,
+  "typed_total": 72
+ },
+ {
+  "id": "D2-3",
+  "writer": "D",
+  "page": 2,
+  "place": 3,
+  "name": "Rohan Fernandes",
+  "roll_number": 431,
+  "marks": [
+   2,
+   9,
+   15,
+   18,
+   19
+  ],
+  "maximum": [
+   10,
+   10,
+   20,
+   20,
+   40
+  ],
+  "written_total": 63,
+  "true_sum": 63,
+  "typed_total": 63
+ },
+ {
+  "id": "D2-4",
+  "writer": "D",
+  "page": 2,
+  "place": 4,
+  "name": "Usha Bhatt",
+  "roll_number": 312,
+  "marks": [
+   3,
+   8,
+   16,
+   5,
+   28
+  ],
+  "maximum": [
+   10,
+   10,
+   20,
+   20,
+   40
+  ],
+  "written_total": 60,
+  "true_sum": 60,
+  "typed_total": 60
+ },
+ {
+  "id": "D3-1",
+  "writer": "D",
+  "page": 3,
+  "place": 1,
+  "name": "Isha Bhatt",
+  "roll_number": 962,
+  "marks": [
+   5,
+   9,
+   13,
+   20,
+   24
+  ],
+  "maximum": [
+   10,
+   10,
+   20,
+   20,
+   40
+  ],
+  "written_total": 71,
+  "true_sum": 71,
+  "typed_total": 71
+ },
+ {
+  "id": "D3-2",
+  "writer": "D",
+  "page": 3,
+  "place": 2,
+  "name": "Neha Fernandes",
+  "roll_number": 148,
+  "marks": [
+   7,
+   6,
+   13,
+   15,
+   16
+  ],
+  "maximum": [
+   10,
+   10,
+   20,
+   20,
+   40
+  ],
+  "written_total": 57,
+  "true_sum": 57,
+  "typed_total": 57
+ },
+ {
+  "id": "D3-3",
+  "writer": "D",
+  "page": 3,
+  "place": 3,
+  "name": "Neha Sethi",
+  "roll_number": 892,
+  "marks": [
+   6,
+   7,
+   19,
+   17,
+   28
+  ],
+  "maximum": [
+   10,
+   10,
+   20,
+   20,
+   40
+  ],
+  "written_total": 77,
+  "true_sum": 77,
+  "typed_total": 77
+ },
+ {
+  "id": "D3-4",
+  "writer": "D",
+  "page": 3,
+  "place": 4,
+  "name": "Farhan Sethi",
+  "roll_number": 569,
+  "marks": [
+   9,
+   10,
+   10,
+   7,
+   33
+  ],
+  "maximum": [
+   10,
+   10,
+   20,
+   20,
+   40
+  ],
+  "written_total": 59,
+  "true_sum": 69,
+  "typed_total": 59
+ },
+ {
+  "id": "D4-1",
+  "writer": "D",
+  "page": 4,
+  "place": 1,
+  "name": "Jatin Nair",
+  "roll_number": 487,
+  "marks": [
+   10,
+   8,
+   7,
+   8,
+   37
+  ],
+  "maximum": [
+   10,
+   10,
+   20,
+   20,
+   40
+  ],
+  "written_total": 70,
+  "true_sum": 70,
+  "typed_total": 70
+ },
+ {
+  "id": "D4-2",
+  "writer": "D",
+  "page": 4,
+  "place": 2,
+  "name": "Isha Mehta",
+  "roll_number": 453,
+  "marks": [
+   5,
+   9,
+   6,
+   8,
+   35
+  ],
+  "maximum": [
+   10,
+   10,
+   20,
+   20,
+   40
+  ],
+  "written_total": 63,
+  "true_sum": 63,
+  "typed_total": 36
+ },
+ {
+  "id": "D4-3",
+  "writer": "D",
+  "page": 4,
+  "place": 3,
+  "name": "Rohan Khan",
+  "roll_number": 133,
+  "marks": [
+   2,
+   5,
+   18,
+   12,
+   22
+  ],
+  "maximum": [
+   10,
+   10,
+   20,
+   20,
+   40
+  ],
+  "written_total": 59,
+  "true_sum": 59,
+  "typed_total": 95
+ },
+ {
+  "id": "D4-4",
+  "writer": "D",
+  "page": 4,
+  "place": 4,
+  "name": "Farhan Nair",
+  "roll_number": 827,
+  "marks": [
+   10,
+   9,
+   9,
+   18,
+   16
+  ],
+  "maximum": [
+   10,
+   10,
+   20,
+   20,
+   40
+  ],
+  "written_total": 62,
+  "true_sum": 62,
+  "typed_total": 62
+ },
+ {
+  "id": "E1-1",
+  "writer": "E",
+  "page": 1,
+  "place": 1,
+  "name": "Omar Patil",
+  "roll_number": 520,
+  "marks": [
+   5,
+   7,
+   14,
+   18,
+   25
+  ],
+  "maximum": [
+   10,
+   10,
+   20,
+   20,
+   40
+  ],
+  "written_total": 69,
+  "true_sum": 69,
+  "typed_total": 96
+ },
+ {
+  "id": "E1-2",
+  "writer": "E",
+  "page": 1,
+  "place": 2,
+  "name": "Lata Chopra",
+  "roll_number": 761,
+  "marks": [
+   9,
+   5,
+   10,
+   13,
+   18
+  ],
+  "maximum": [
+   10,
+   10,
+   20,
+   20,
+   40
+  ],
+  "written_total": 55,
+  "true_sum": 55,
+  "typed_total": 35
+ },
+ {
+  "id": "E1-3",
+  "writer": "E",
+  "page": 1,
+  "place": 3,
+  "name": "Aarti Iyer",
+  "roll_number": 106,
+  "marks": [
+   2,
+   9,
+   12,
+   16,
+   12
+  ],
+  "maximum": [
+   10,
+   10,
+   20,
+   20,
+   40
+  ],
+  "written_total": 51,
+  "true_sum": 51,
+  "typed_total": 51
+ },
+ {
+  "id": "E1-4",
+  "writer": "E",
+  "page": 1,
+  "place": 4,
+  "name": "Omar Rao",
+  "roll_number": 483,
+  "marks": [
+   9,
+   8,
+   16,
+   9,
+   34
+  ],
+  "maximum": [
+   10,
+   10,
+   20,
+   20,
+   40
+  ],
+  "written_total": 76,
+  "true_sum": 76,
+  "typed_total": 76
+ },
+ {
+  "id": "E2-1",
+  "writer": "E",
+  "page": 2,
+  "place": 1,
+  "name": "Harish Yadav",
+  "roll_number": 502,
+  "marks": [
+   3,
+   7,
+   14,
+   20,
+   27
+  ],
+  "maximum": [
+   10,
+   10,
+   20,
+   20,
+   40
+  ],
+  "written_total": 71,
+  "true_sum": 71,
+  "typed_total": 71
+ },
+ {
+  "id": "E2-2",
+  "writer": "E",
+  "page": 2,
+  "place": 2,
+  "name": "Bhavesh Rao",
+  "roll_number": 700,
+  "marks": [
+   3,
+   8,
+   16,
+   12,
+   21
+  ],
+  "maximum": [
+   10,
+   10,
+   20,
+   20,
+   40
+  ],
+  "written_total": 60,
+  "true_sum": 60,
+  "typed_total": 60
+ },
+ {
+  "id": "E2-3",
+  "writer": "E",
+  "page": 2,
+  "place": 3,
+  "name": "Pooja Dalal",
+  "roll_number": 668,
+  "marks": [
+   2,
+   8,
+   12,
+   17,
+   38
+  ],
+  "maximum": [
+   10,
+   10,
+   20,
+   20,
+   40
+  ],
+  "written_total": 87,
+  "true_sum": 77,
+  "typed_total": 87
+ },
+ {
+  "id": "E2-4",
+  "writer": "E",
+  "page": 2,
+  "place": 4,
+  "name": "Farhan Fernandes",
+  "roll_number": 202,
+  "marks": [
+   3,
+   2,
+   13,
+   19,
+   31
+  ],
+  "maximum": [
+   10,
+   10,
+   20,
+   20,
+   40
+  ],
+  "written_total": 68,
+  "true_sum": 68,
+  "typed_total": 68
+ },
+ {
+  "id": "E3-1",
+  "writer": "E",
+  "page": 3,
+  "place": 1,
+  "name": "Charu Dalal",
+  "roll_number": 731,
+  "marks": [
+   10,
+   5,
+   11,
+   17,
+   32
+  ],
+  "maximum": [
+   10,
+   10,
+   20,
+   20,
+   40
+  ],
+  "written_total": 75,
+  "true_sum": 75,
+  "typed_total": 75
+ },
+ {
+  "id": "E3-2",
+  "writer": "E",
+  "page": 3,
+  "place": 2,
+  "name": "Bhavesh Dalal",
+  "roll_number": 407,
+  "marks": [
+   2,
+   9,
+   13,
+   11,
+   21
+  ],
+  "maximum": [
+   10,
+   10,
+   20,
+   20,
+   40
+  ],
+  "written_total": 56,
+  "true_sum": 56,
+  "typed_total": 56
+ },
+ {
+  "id": "E3-3",
+  "writer": "E",
+  "page": 3,
+  "place": 3,
+  "name": "Rohan Thomas",
+  "roll_number": 853,
+  "marks": [
+   3,
+   3,
+   5,
+   7,
+   14
+  ],
+  "maximum": [
+   10,
+   10,
+   20,
+   20,
+   40
+  ],
+  "written_total": 32,
+  "true_sum": 32,
+  "typed_total": 32
+ },
+ {
+  "id": "E3-4",
+  "writer": "E",
+  "page": 3,
+  "place": 4,
+  "name": "Farhan Rao",
+  "roll_number": 236,
+  "marks": [
+   2,
+   2,
+   17,
+   14,
+   12
+  ],
+  "maximum": [
+   10,
+   10,
+   20,
+   20,
+   40
+  ],
+  "written_total": 48,
+  "true_sum": 47,
+  "typed_total": 48
+ },
+ {
+  "id": "E4-1",
+  "writer": "E",
+  "page": 4,
+  "place": 1,
+  "name": "Isha Khan",
+  "roll_number": 333,
+  "marks": [
+   2,
+   6,
+   15,
+   17,
+   19
+  ],
+  "maximum": [
+   10,
+   10,
+   20,
+   20,
+   40
+  ],
+  "written_total": 59,
+  "true_sum": 59,
+  "typed_total": 59
+ },
+ {
+  "id": "E4-2",
+  "writer": "E",
+  "page": 4,
+  "place": 2,
+  "name": "Sana Joshi",
+  "roll_number": 815,
+  "marks": [
+   9,
+   8,
+   18,
+   19,
+   30
+  ],
+  "maximum": [
+   10,
+   10,
+   20,
+   20,
+   40
+  ],
+  "written_total": 85,
+  "true_sum": 84,
+  "typed_total": 85
+ },
+ {
+  "id": "E4-3",
+  "writer": "E",
+  "page": 4,
+  "place": 3,
+  "name": "Lata Dalal",
+  "roll_number": 251,
+  "marks": [
+   4,
+   7,
+   16,
+   14,
+   33
+  ],
+  "maximum": [
+   10,
+   10,
+   20,
+   20,
+   40
+  ],
+  "written_total": 74,
+  "true_sum": 74,
+  "typed_total": 47
+ },
+ {
+  "id": "E4-4",
+  "writer": "E",
+  "page": 4,
+  "place": 4,
+  "name": "Aarti Fernandes",
+  "roll_number": 302,
+  "marks": [
+   8,
+   9,
+   5,
+   13,
+   30
+  ],
+  "maximum": [
+   10,
+   10,
+   20,
+   20,
+   40
+  ],
+  "written_total": 75,
+  "true_sum": 65,
+  "typed_total": 75
+ }
+]

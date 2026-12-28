@@ -1,0 +1,10 @@
+/* The name and the headline are rubbed on the stone, like the word in the intro: gold for Kasauti, chalk for Patram. */
+.filters{position:absolute}
+@supports (background-clip:text) or (-webkit-background-clip:text){
+  .wordmark,.pitch h1,.pitch h1 span{color:transparent;-webkit-background-clip:text;background-clip:text}
+  .wordmark,.pitch h1 span{background-image:url(gold.webp);background-color:#b3852f}
+  .pitch h1{background-image:url(chalk.webp);background-color:#bdbab1;filter:url(#rubbed)}
+  .wordmark{background-size:auto 1.5em;font-weight:800}
+  .pitch h1,.pitch h1 span{background-size:auto 1.35em}
+}
+@media(forced-colors:active){.wordmark,.pitch h1,.pitch h1 span{color:CanvasText;background:none;filter:none}}

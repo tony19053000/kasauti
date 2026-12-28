@@ -1,0 +1,197 @@
+/* The result: the page on the left, the findings on the right. Colours come from styles.css. */
+#view-result{padding:0 var(--side) 24px}
+.link{transition:color .15s} .link:hover{color:#fff;text-decoration-thickness:2px}
+
+/* Top: quiet things to do with the whole result */
+.top{gap:10px 24px} .top .wordmark{margin-right:auto}
+.top .link{min-height:42px;font-weight:500;font-size:.94em;text-decoration-color:#ffffff66} .top .button{min-height:42px;padding:7px 18px;font-size:.94em}
+#take{position:relative}
+#take summary{display:flex;align-items:center;list-style:none} #take summary::-webkit-details-marker{display:none}
+#take summary .mark{display:none}
+#take summary::after{content:"";flex:none;width:7px;height:7px;margin:-4px 2px 0 10px;border:solid;border-width:0 2px 2px 0;transform:rotate(45deg);transition:transform .2s}
+#take[open]>summary::after{transform:translateY(4px) rotate(225deg)}
+#take>div{position:absolute;right:0;top:calc(100% + 4px);z-index:12;display:grid;width:max-content;max-width:calc(100vw - 32px);border-radius:5px;background:var(--paper);color:var(--ink);box-shadow:0 16px 34px #000c;overflow:hidden;animation:show .16s ease-out}
+#take button{padding:11px 20px;border:0;background:none;text-align:left;font-size:.92em;color:var(--ink-soft);cursor:pointer}
+#take button b{display:block;color:var(--ink)} #take button+button{border-top:1px solid var(--paper-line)}
+#take button:hover{background:#0000000f} #take button:focus-visible{outline-color:#2348b4;outline-offset:-3px}
+
+/* The page */
+#paper-result{--fit:100%;min-width:0}
+#viewport{position:relative;width:var(--fit);max-height:36vh;max-height:36svh;overflow:auto;background:var(--paper);box-shadow:0 2px 3px #0009,0 24px 44px -12px #000}
+#view-result .page{width:calc(100%*var(--zoom,1))}
+/* A page that is turned keeps its own shape. The margin makes its room as high as it now stands. */
+#page:not([data-turn="0"]){transform-origin:0 0}
+#page[data-turn="180"]{transform:translate(100%,100%) rotate(180deg)}
+#page:is([data-turn="90"],[data-turn="270"]){width:calc(100%*var(--zoom,1)*var(--own,1));margin-bottom:calc(100%*var(--zoom,1)*(var(--own,1) - 1))}
+#page[data-turn="90"]{transform:translateX(calc(100%/var(--own,1))) rotate(90deg)}
+#page[data-turn="270"]{transform:translateY(calc(100%*var(--own,1))) rotate(-90deg)}
+#page-missing{padding:32px 24px;color:var(--ink)}
+.paper-foot{position:relative;display:flex;align-items:center;justify-content:space-between;gap:12px;width:var(--fit);min-height:44px;margin-top:4px}
+.source{color:var(--dust);font-size:max(15px,.8em);line-height:1.3}
+.source.label{padding:4px 10px;background:var(--paper);color:var(--ink);font-weight:700}
+.zoom{display:flex;flex:none;margin-right:-10px}
+.zoom button{width:44px;height:44px;border:0;background:none;color:var(--dust);font-size:22px;line-height:1;cursor:pointer;transition:color .15s}
+#turn{display:grid;place-items:center} #turn .mark{width:19px;height:19px} #turn path{stroke-width:2}
+.zoom button:hover:not([aria-disabled=true]){color:#fff}
+.zoom button[aria-disabled=true]{opacity:.4;cursor:default}
+.spot{position:absolute;border:0;padding:0;border-bottom:1.5px dotted transparent;background:none;cursor:pointer;transition:background .15s}
+.spot.check{border-color:var(--pen-quiet)}
+.spot:hover{background:#2348b426}
+.spot:focus-visible{outline-color:#2348b4}
+#marks .ring{transition:opacity .25s} #marks .ring.faint{opacity:.5}
+.tick{position:absolute;width:clamp(11px,2.6%,23px);aspect-ratio:1;pointer-events:none;color:#966a00;transform:translateY(-60%)}
+.tick.above{width:clamp(8px,1.7%,16px);transform:translate(-50%,-82%)}
+.tick.yours{color:var(--pen-you)} .tick.yours:not(.above){width:clamp(13px,3%,27px)}
+.ring.own .hand{animation:write .42s ease-out backwards}
+
+/* The verdict */
+#stone{min-width:0}
+.file-line{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 24px;min-height:44px}
+#result-doc{min-width:0;color:var(--dust);font-size:max(16px,.88em);line-height:1.3;overflow-wrap:anywhere}
+#pages{display:flex;flex-wrap:wrap;gap:2px 22px}
+.page-link{display:flex;align-items:baseline;gap:9px;min-height:44px;padding:9px 1px 7px;border:0;border-bottom:2px solid transparent;background:none;color:var(--dust);font-size:max(16px,.88em);font-weight:500;line-height:1.3;cursor:pointer;transition:color .15s,border-color .15s}
+.page-link span{font-size:.92em;font-weight:400} .page-link:hover{color:#fff;border-color:#ffffff59}
+.page-link[aria-disabled]{cursor:default} .page-link[aria-disabled]:hover{color:var(--dust);border-color:transparent} .dots{font-weight:400}
+#pages-progress{min-height:44px;color:var(--dust);font-size:max(16px,.88em)} #pages-progress .link{min-height:44px;margin-left:14px;font-weight:500} #pages-progress #pages-found{color:var(--problem)}
+.top #ask-open[aria-disabled=true]{border-color:#ffffff40;color:var(--dust);font-weight:500;cursor:default} #ask-open[aria-disabled=true]:hover{background:none}
+.page-link[aria-current]{color:var(--chalk);border-color:var(--chalk);font-weight:700}
+#result-title{margin-top:clamp(10px,2vh,22px);font-size:clamp(34px,3.7vw,62px);line-height:1.06;letter-spacing:-.015em}
+#result-title.long{font-size:clamp(28px,2.95vw,52px)}
+.counts>span{color:var(--control)}
+.counts{display:flex;flex-wrap:wrap;gap:0 .45em;margin-top:2px;color:var(--dust)}
+.counts button{min-height:32px;padding:3px 0;border:0;background:none;line-height:1.3;cursor:pointer;transition:color .15s} .counts button:hover{color:#fff;text-decoration:underline;text-underline-offset:4px}
+.counts b{color:var(--chalk)} .counts .confirmed b{color:var(--accept)}
+#result-lead,#incomplete{margin-top:10px;line-height:1.45;color:var(--dust);max-width:36em}
+
+/* A problem */
+.finding h2,.finding h3{font:inherit}
+.finding.problem{margin-top:clamp(20px,3.6vh,38px)} .finding.problem+.finding.problem{margin-top:10px;padding-top:10px;border-top:1px solid #ffffff1f}
+.problem .finding-head{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px;align-items:baseline;width:100%;padding:0;border:0;background:none;text-align:left;font:600 clamp(22px,1.75vw,30px)/1.25 var(--cut);overflow-wrap:anywhere;text-wrap:pretty}
+.problem .finding-head .icon{align-self:start;width:.9em;height:.9em;margin:.16em -.1em 0 -.24em} .problem .finding-head .mark path{stroke-width:4}
+button.finding-head{cursor:pointer} .problem button.finding-head{min-height:48px;color:var(--dust);transition:color .15s} .problem button.finding-head:hover,.problem.open button.finding-head{color:var(--chalk)}
+.finding-body{display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(14px,2.2vh,22px)}
+.problem .finding-body{padding:8px 0 0}
+.finding.fresh .finding-body{animation:show .25s ease-out}
+.piece{display:grid;justify-items:start;align-content:start;gap:3px;flex:0 1 auto;width:calc(var(--tall)*var(--ratio));min-width:min(100%,8em);max-width:100%;padding:0;border:0;background:none;color:inherit;text-align:left}
+.piece:not([style]){width:auto}
+.piece .cutting{width:min(100%,var(--tall)*var(--ratio));margin-top:9px;border-radius:2px;box-shadow:0 6px 14px #0009;transition:box-shadow .18s}
+button.piece{cursor:pointer} button.piece:hover .cutting{box-shadow:0 0 0 3px #ffffff4d,0 6px 14px #0009}
+.piece .soft{font-size:.9em;line-height:1.35}
+/* The values of a problem, one below the other */
+.problem-sentence{max-width:34em;font-size:clamp(19px,1.45vw,25px);line-height:1.42;color:var(--dust);overflow-wrap:anywhere;text-wrap:pretty} .problem-sentence b{color:var(--chalk);white-space:nowrap} .problem-sentence b.long{white-space:normal} .problem-sentence b.red{color:var(--problem)}
+.problem-also{color:var(--dust);line-height:1.4;overflow-wrap:anywhere}
+.sums{width:min(100%,600px);font-size:clamp(18px,1.4vw,24px)}
+.sum-row{display:flex;align-items:baseline;justify-content:space-between;gap:6px 24px;width:100%;min-height:44px;padding:7px 0;border:0;background:none;color:var(--dust);text-align:left;line-height:1.3} .sum-row b{font-weight:500;color:var(--chalk);text-align:right;font-variant-numeric:tabular-nums;overflow-wrap:anywhere} .sum-row>:first-child{min-width:0;overflow-wrap:anywhere}
+.sum-row.long{display:grid;justify-content:stretch} .sum-row.long b{text-align:left}
+button.sum-row{cursor:pointer;border-radius:4px;transition:background .15s} button.sum-row:hover,button.sum-row[aria-pressed=true]{background:#ffffff12;box-shadow:0 0 0 0 #0000,-10px 0 0 #ffffff12,10px 0 0 #ffffff12}
+.sum-row i{display:inline-block;margin-right:9px;font-style:normal} .sum-row.red,.sum-row.red b{color:var(--problem);font-weight:700}
+.sum-row.line{margin-top:6px;padding-top:12px;border-top:2px solid #ffffff80;color:var(--chalk)} .sum-row.line b{font-weight:700} .sum-row.small{min-height:36px;padding:3px 0;font-size:.84em}
+.sum-row s{color:var(--dust);font-weight:400;margin-right:6px} .sum-row mark{background:none;color:inherit;text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:5px}
+.sum-row input{flex:0 1 11em;width:11em;min-width:0;min-height:44px;padding:4px 14px;border:0;border-radius:4px;background:var(--paper);color:var(--ink);text-align:right;font-variant-numeric:tabular-nums} .sum-row.long input{width:100%;text-align:left} .sum-row input[aria-invalid]{outline:3px solid var(--problem);outline-offset:2px} .sum-row.edit{align-items:center;padding:5px 0}
+.sum-piece{display:block;padding:4px 0 12px;font-size:16px;line-height:1.4} .sum-piece .cutting{width:min(100%,58px*var(--ratio));margin-left:auto;border-radius:2px}
+.by-you{color:#a9c4ff;font-weight:700} .choices .nothing{min-height:44px;padding-inline:8px} section.check.done:has(.decided),.decided p.yours{align-items:baseline}
+.problem-note{max-width:36em;line-height:1.4;font-size:.94em}
+.decided{display:grid;gap:8px;line-height:1.42;max-width:36em}
+.finding.problem.named{margin-top:4px} .finding.problem.named .finding-body{padding-top:0}
+/* One problem: headline, explanation, and only then the counts */
+#listing.one-problem:not([hidden]){display:flex;flex-direction:column} .one-problem #findings{display:contents} .one-problem #findings>*{order:3} .one-problem #findings>.problem{order:1} .one-problem #counts{order:2;margin-top:26px} .one-problem #incomplete{order:2}
+
+/* What the paper says, decided by a person */
+section.check{display:grid;gap:10px}
+.asks{font-weight:500;line-height:1.3}
+.choices{display:flex;flex-wrap:wrap;gap:10px 12px} .choices .button{overflow-wrap:anywhere;text-align:left;min-width:0}
+.choices .mark{flex:none;width:16px;height:16px;margin-right:10px} .choices .mark path{stroke-width:2}
+.typing{display:flex;flex-wrap:wrap;gap:10px}
+.typing input,#ask input{flex:1 1 200px;min-width:0;min-height:46px;padding:6px 16px;border:0;border-radius:5px;background:var(--paper);color:var(--ink)}
+.typing input::placeholder,#ask input::placeholder{color:#656b70;opacity:1}
+.typing-error{flex-basis:100%;color:var(--problem);font-weight:700;overflow-wrap:anywhere} .typing-error:empty{display:none}
+section.check.done{display:flex;flex-wrap:wrap;align-items:center;gap:8px 20px}
+.yours{overflow-wrap:anywhere} p.yours{display:flex;align-items:center;gap:12px;min-width:0;padding:7px 18px;border-radius:5px;background:var(--paper);color:var(--pen-you);font-weight:700;font-size:1.1em} p.yours .icon{color:inherit} .answer p.status.yours{padding:0;background:none;color:#a9c4ff;font-size:.92em}
+section.check.done .hint{flex-basis:100%}
+section.check.fresh{animation:show .25s ease-out}
+.how-checked{line-height:1.42;overflow-wrap:anywhere}
+.how-checked>p{margin-top:4px}
+.how-checked ol{display:grid;gap:12px;margin-top:14px} .how-checked li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px} .how-checked li .icon{margin-top:.32em} .how-checked li b{font-weight:500} .how-checked li p{color:var(--dust);font-size:.94em}
+
+/* The tables: label, value, status. A row opens on click. */
+.table{margin-top:clamp(32px,5.4vh,54px);scroll-margin-top:14px}
+.table h2{display:flex;align-items:baseline;gap:12px;margin-bottom:6px;font:600 clamp(22px,1.6vw,27px)/1.25 var(--cut)} .table h2 span{color:var(--dust)} .table.confirmed h2 span{color:var(--accept)}
+.table .finding{border-top:1px solid #ffffff1a}
+.table .finding-head{display:grid;grid-template-columns:minmax(0,.62fr) minmax(0,1fr) 7.6em;gap:2px 20px;align-items:baseline;width:calc(100% + 24px);min-height:52px;margin:0 -12px;padding:12px;border:0;border-radius:5px;background:none;text-align:left;line-height:1.35;transition:background .15s}
+.table .finding-head:hover{background:#ffffff12}
+.finding-label{color:var(--dust)} .finding-label.visually-hidden + .finding-answer{grid-column:1/3}
+.finding-answer{font-weight:500;overflow-wrap:anywhere;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden} .open .finding-answer{-webkit-line-clamp:none}
+.finding-answer s{color:var(--dust);text-decoration-thickness:2px}
+.table .status{grid-column:3}
+.table .finding-body{padding:4px 0 22px}
+.table h3:has(+.finding-body:not([hidden])) .finding-answer{font-weight:700}
+.reason{line-height:1.42;overflow-wrap:anywhere;text-wrap:pretty}
+#view-result .hint{line-height:1.4}
+.unnamed{border-top:1px solid #ffffff1a} .unnamed summary{min-height:52px}
+.place{display:flex;flex-wrap:wrap;gap:12px 20px;--tall:58px} .place .cutting{margin:0}
+.whole{display:grid;gap:10px;line-height:1.4} .whole img{max-height:60vh;width:auto}
+
+/* The way to the chat: a little brighter than what stands beside it */
+.top #ask-open{position:relative;gap:9px;padding-inline:14px 17px;border-color:#f3c558a6;font-weight:700}
+#ask-open svg{flex:none;width:24px;height:24px;overflow:visible} .bubble{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round} .spark{fill:var(--accept);transform-origin:12px 10.3px;transition:transform .35s cubic-bezier(.3,0,.1,1)}
+.top #ask-open:hover{border-color:var(--accept);background:#f3c5581f} #ask-open:hover .spark{transform:rotate(90deg) scale(1.18)}
+.top #ask-open[aria-expanded=true]{border-color:var(--accept);background:#f3c5582b}
+#ask-count{display:grid;place-items:center;min-width:20px;height:20px;padding:0 5px;border-radius:4px;background:var(--accept);color:var(--ink);font-size:13px;line-height:1}
+
+/* The chat, in the place of the findings */
+#chat{display:flex;flex-direction:column;animation:chat-in .24s cubic-bezier(.2,0,0,1)} #listing.back{animation:show .22s ease-out}
+@keyframes chat-in{from{opacity:0;transform:translateX(18px)}}
+.chat-head{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-bottom:10px;border-bottom:1px solid #ffffff1f}
+.chat-head h2{font:600 clamp(23px,1.9vw,31px)/1.2 var(--cut)}
+#chat-close{flex:none;display:grid;place-items:center;width:44px;height:44px;margin-right:-10px;border:0;border-radius:5px;background:none;color:var(--dust);cursor:pointer;transition:background .15s,color .15s,transform .1s} #chat-close .mark{width:18px;height:18px} #chat-close path{stroke-width:2.4}
+#chat-close:hover{background:#ffffff1c;color:#fff} #chat-close:active{transform:scale(.92)}
+#chat-room{position:relative;flex:1;min-height:0;overflow-y:auto;padding:18px 4px 18px 0;scrollbar-width:thin;scrollbar-color:#ffffff40 transparent;mask-image:linear-gradient(#000 calc(100% - 20px),#0000)}
+#chat-hint{line-height:1.42}
+#ask-known{display:flex;flex-wrap:wrap;gap:8px;padding:2px 0 12px} #chat-hint+#ask-known{padding-top:16px} #ask-known .button{min-height:42px;padding:5px 14px;font-size:.92em}
+#ask{display:flex;gap:10px} #ask .button{flex:none}
+#talk{display:grid;gap:20px}
+#talk li{max-width:88%} .question{justify-self:end;padding:9px 18px;border-radius:5px;background:var(--paper);color:var(--ink);line-height:1.35;overflow-wrap:anywhere;scroll-margin-top:16px}
+.answer{justify-self:start;min-width:min(100%,290px);display:grid;gap:5px;padding-left:18px;border-left:2px solid var(--seam)}
+.who{color:var(--dust);font-size:.88em;line-height:1.2}
+.answer .value{font:600 clamp(23px,1.9vw,32px)/1.2 var(--cut);overflow-wrap:anywhere}
+.hits{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,225px),1fr));gap:22px 26px} #talk .answer.several{max-width:100%;width:100%;padding-left:17px;border-color:transparent} .several>:not(.hits){margin-left:-3px}
+.hit{display:grid;align-content:start;justify-items:start;gap:5px;min-width:0} .several .hit{padding-left:14px;border-left:3px solid transparent;margin-left:-17px;transition:border-color .2s} .several .hit.looked-at{border-color:var(--chalk)}
+.where{min-height:32px;padding:2px 0;border:0;background:none;color:var(--dust);line-height:1.3;cursor:pointer;text-align:left;text-decoration:underline;text-decoration-color:#ffffff4d;text-underline-offset:4px;transition:color .15s} .where:hover{color:#fff;text-decoration-color:currentColor}
+.different{margin-top:8px;font-weight:700} .different.first{margin-block:0 6px} .hit .status{white-space:normal;text-wrap:balance}
+.answer .piece{--tall:46px} .answer .link{justify-self:start;font-weight:500}
+.answer.fresh{animation:show .3s ease-out}
+.waiting b,.dots{display:inline-block;clip-path:inset(0 100% 0 0);animation:dots 1.4s steps(4,jump-none) infinite}
+@media(prefers-reduced-motion:reduce){.waiting b,.dots{clip-path:none}}
+
+/* From the ring to its finding */
+#thread{display:none;position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:4;color:#aeb2b4}
+#thread.problem{color:var(--problem)} #thread.confirmed{color:var(--accept)}
+#thread path{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
+#thread .on-paper{stroke:var(--pen-quiet);opacity:.6} #thread.problem .on-paper{stroke:var(--pen-problem)} #thread.confirmed .on-paper{stroke:#966a00}
+
+/* The first second, once */
+.arriving .ring .hand{animation:write .4s calc(.4s + var(--n)*.14s) ease-out backwards}
+.arriving .tick{animation:show .2s calc(.5s + min(var(--n)*.04s,.5s)) backwards}
+.arriving #thread{animation:show .3s .8s backwards} .arriving #stone{animation:show .4s .1s backwards} .flying #stone{animation-delay:.3s}
+@keyframes show{from{opacity:0}}
+
+@media(min-width:900px){
+  #view-result{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(40px,5vw,104px)}
+  #paper-result{--room:calc(100vh - 128px);--fit:max(300px,min(43vw,var(--room)*var(--shape,.707)));position:sticky;top:12px;align-self:start}
+  #viewport{max-height:var(--room)}
+  #thread{display:block}
+  #chat{height:max(330px,calc(100vh - 92px))}
+  .whole img{display:none}  /* the page stands right beside it */
+}
+@media(max-width:899px){#stone{margin-top:10px} #chat{height:max(330px,calc(64vh - 126px));height:max(330px,calc(64svh - 126px))}}  /* under the page, so its marked place stays in sight */
+@media(max-width:560px){
+  .top{gap:4px 14px} .top :is(.link,.button){font-size:16px;white-space:nowrap} .top #start-over{padding-inline:12px} :is(#start-over,#back-to-set) span,#ask-open .word{display:none} .top #ask-open{width:44px;padding:0} #ask-count{position:absolute;right:-7px;top:-6px}
+  #take .word{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)} #take summary{justify-content:center;width:44px} #take summary .mark{display:block;width:22px;height:22px} #take summary .mark path{stroke-width:2} #take summary::after{display:none} #take>div{right:-60px}
+  #chat-room + #ask-known{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-inline:calc(-1*var(--side));padding-inline:var(--side)} #ask-known .button{flex:none}
+  .table .finding-head{grid-template-columns:minmax(0,1fr) auto;align-items:center} .table .finding-head>.finding-label{grid-column:1} .table .finding-head>.finding-answer{grid-column:1;grid-row:2} .table .status{grid-column:2;grid-row:1/3;font-size:15px;gap:7px} .table .finding-label.visually-hidden + .finding-answer{grid-row:1/3}
+  .hits{grid-template-columns:repeat(auto-fit,minmax(min(100%,130px),1fr));gap:20px 14px}
+  .choices .button{flex:1 1 auto;justify-content:center} #talk li{max-width:94%} .problem .finding-head{gap:10px}
+}
+@media(max-width:380px){.top{gap:4px 10px} .top .wordmark{font-size:23px} .top :is(.link,.button){font-size:15px}}
+@media(max-width:340px){.top{gap:4px 8px} .top .wordmark{font-size:21px} .top :is(.link,.button){font-size:14px} .top #start-over{padding-inline:9px}}
+#result-action{margin-top:22px} #listing:has(#result-action) .how-checked{margin-top:18px}

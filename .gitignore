@@ -1,0 +1,12 @@
+.venv
+.venv/
+.venv-gpu/
+.env
+__pycache__/
+.pytest_cache/
+*.pyc
+*.parquet
+*.parquet.part
+public_benchmark/cord_v2/dev/
+public_benchmark/cord_v2/final/
+gpu/batches/

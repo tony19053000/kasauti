@@ -1,0 +1,11 @@
+{
+ "engine": "4873085aef56e1fb292cd1d393c3270807078710b459156cd023c106fc31a2d2",
+ "files": {
+  "documents/rent_correct.pdf": "358be21dba6f658d320da8ba5998e5b867b452f2fab26016e6d053d28c5b6598",
+  "documents/rent_photo.jpg": "bdbb29ad559b38d7c42d166b404c68c59325a896bf84a76d1a0f19b555d998b2",
+  "documents/rent_two_mistakes.pdf": "1c6d867cdf2dc423b714422a715c33ff595c52439bb900b593c1f97871566b91",
+  "live_results.json": "a33f4d91f2d6920de297665f2af547e6349b73d79beba20f21e2302049632090",
+  "replies.jsonl": "34af920daa281226ed15dc6cf13e95097a575c20ea4cefa224a100c47644813c",
+  "truth.json": "b8c0118f363ee3234bf7867d270ca5c1f553118d332066e21d79d46c497620fe"
+ }
+}

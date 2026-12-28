@@ -1,0 +1,629 @@
+{
+ "note": "Every value that a program could not settle. Each was compared with the page image. page_says is what stands at that place. hard_for_a_person: the page image leaves a person in doubt too; it is still counted as a misreading.",
+ "decided_on": "2026-12-24",
+ "decisions": [
+  {
+   "page": "new-001",
+   "key": "value_without_a_label_2",
+   "label": "Value without a label 2",
+   "read": "3.",
+   "page_says": "3.",
+   "verdict": "right",
+   "reason": "The number in front of a point of the list. Patram gave it as a line of its own."
+  },
+  {
+   "page": "new-002",
+   "key": "value_without_a_label_1",
+   "label": "Value without a label 1",
+   "read": "296",
+   "page_says": "296",
+   "verdict": "right",
+   "reason": "The only big number on the page, in the box under its label. Patram left the label out."
+  },
+  {
+   "page": "new-006",
+   "key": "dear",
+   "label": "Dear",
+   "read": "Mr. Ojas Lokhande",
+   "page_says": "Mr. Ojas Lokhaned",
+   "verdict": "misread",
+   "reason": "The greeting is misspelt on purpose. Patram wrote the usual spelling, so the planted mistake disappeared."
+  },
+  {
+   "page": "new-006",
+   "key": "will_be_hold_on",
+   "label": "Will be hold on",
+   "read": "16/02/25",
+   "page_says": "16/02/25",
+   "verdict": "right",
+   "reason": "The date is right. Only a word before it changed: the page says \"held\", Patram wrote \"hold\", and that went into the label."
+  },
+  {
+   "page": "new-007",
+   "key": "value_without_a_label_1",
+   "label": "Value without a label 1",
+   "read": "103",
+   "page_says": "103",
+   "verdict": "right",
+   "reason": "The only big number on the page, in the box under its label. Patram left the label out."
+  },
+  {
+   "page": "new-016",
+   "key": "value_without_a_label_1",
+   "label": "Value without a label 1",
+   "read": "1.",
+   "page_says": "1.",
+   "verdict": "right",
+   "reason": "The number in front of a point of the list. Patram gave it as a line of its own."
+  },
+  {
+   "page": "new-016",
+   "key": "value_without_a_label_2",
+   "label": "Value without a label 2",
+   "read": "2.",
+   "page_says": "2.",
+   "verdict": "right",
+   "reason": "The number in front of a point of the list. Patram gave it as a line of its own."
+  },
+  {
+   "page": "new-016",
+   "key": "value_without_a_label_3",
+   "label": "Value without a label 3",
+   "read": "3.",
+   "page_says": "3.",
+   "verdict": "right",
+   "reason": "The number in front of a point of the list. Patram gave it as a line of its own."
+  },
+  {
+   "page": "new-016",
+   "key": "value_without_a_label_4",
+   "label": "Value without a label 4",
+   "read": "4.",
+   "page_says": "4.",
+   "verdict": "right",
+   "reason": "The number in front of a point of the list. Patram gave it as a line of its own."
+  },
+  {
+   "page": "new-016",
+   "key": "value_without_a_label_5",
+   "label": "Value without a label 5",
+   "read": "5.",
+   "page_says": "5.",
+   "verdict": "right",
+   "reason": "The number in front of a point of the list. Patram gave it as a line of its own."
+  },
+  {
+   "page": "new-016",
+   "key": "value_without_a_label_6",
+   "label": "Value without a label 6",
+   "read": "6.",
+   "page_says": "6.",
+   "verdict": "right",
+   "reason": "The number in front of a point of the list. Patram gave it as a line of its own."
+  },
+  {
+   "page": "new-018",
+   "key": "address",
+   "label": "Address",
+   "read": "66 Clock Tower Road, Dhauigani",
+   "page_says": "66 Clock Tower Road, Dhauliganj",
+   "verdict": "misread",
+   "reason": "Letters changed in the place name."
+  },
+  {
+   "page": "new-023",
+   "key": "value_without_a_label_1",
+   "label": "Value without a label 1",
+   "read": "1.",
+   "page_says": "1.",
+   "verdict": "right",
+   "reason": "The number in front of a point of the list. Patram gave it as a line of its own."
+  },
+  {
+   "page": "new-023",
+   "key": "value_without_a_label_2",
+   "label": "Value without a label 2",
+   "read": "2.",
+   "page_says": "2.",
+   "verdict": "right",
+   "reason": "The number in front of a point of the list. Patram gave it as a line of its own."
+  },
+  {
+   "page": "new-023",
+   "key": "value_without_a_label_3",
+   "label": "Value without a label 3",
+   "read": "3.",
+   "page_says": "3.",
+   "verdict": "right",
+   "reason": "The number in front of a point of the list. Patram gave it as a line of its own."
+  },
+  {
+   "page": "new-023",
+   "key": "value_without_a_label_4",
+   "label": "Value without a label 4",
+   "read": "4.",
+   "page_says": "4.",
+   "verdict": "right",
+   "reason": "The number in front of a point of the list. Patram gave it as a line of its own."
+  },
+  {
+   "page": "new-023",
+   "key": "value_without_a_label_5",
+   "label": "Value without a label 5",
+   "read": "5.",
+   "page_says": "5.",
+   "verdict": "right",
+   "reason": "The number in front of a point of the list. Patram gave it as a line of its own."
+  },
+  {
+   "page": "new-023",
+   "key": "value_without_a_label_6",
+   "label": "Value without a label 6",
+   "read": "6.",
+   "page_says": "6.",
+   "verdict": "right",
+   "reason": "The number in front of a point of the list. Patram gave it as a line of its own."
+  },
+  {
+   "page": "new-026",
+   "key": "address",
+   "label": "Address",
+   "read": "72 Fort Road, Guimohar",
+   "page_says": "72 Fort Road, Gulmohar",
+   "verdict": "misread",
+   "reason": "One letter changed: l read as i."
+  },
+  {
+   "page": "new-026",
+   "key": "value_without_a_label_1",
+   "label": "Value without a label 1",
+   "read": "349",
+   "page_says": "349",
+   "verdict": "right",
+   "reason": "The only big number on the page, in the box under its label. Patram left the label out."
+  },
+  {
+   "page": "new-028",
+   "key": "value_without_a_label_1",
+   "label": "Value without a label 1",
+   "read": "5",
+   "page_says": "5",
+   "verdict": "right",
+   "reason": "Column by column in the order of the table and the sums below it: each number stands at its place. Patram left the labels out."
+  },
+  {
+   "page": "new-028",
+   "key": "value_without_a_label_2",
+   "label": "Value without a label 2",
+   "read": "135.00",
+   "page_says": "135.00",
+   "verdict": "right",
+   "reason": "Column by column in the order of the table and the sums below it: each number stands at its place. Patram left the labels out."
+  },
+  {
+   "page": "new-028",
+   "key": "value_without_a_label_3",
+   "label": "Value without a label 3",
+   "read": "675.00",
+   "page_says": "675.00",
+   "verdict": "right",
+   "reason": "Column by column in the order of the table and the sums below it: each number stands at its place. Patram left the labels out."
+  },
+  {
+   "page": "new-028",
+   "key": "value_without_a_label_4",
+   "label": "Value without a label 4",
+   "read": "3",
+   "page_says": "3",
+   "verdict": "right",
+   "reason": "Column by column in the order of the table and the sums below it: each number stands at its place. Patram left the labels out."
+  },
+  {
+   "page": "new-028",
+   "key": "value_without_a_label_5",
+   "label": "Value without a label 5",
+   "read": "75.00",
+   "page_says": "75.00",
+   "verdict": "right",
+   "reason": "Column by column in the order of the table and the sums below it: each number stands at its place. Patram left the labels out."
+  },
+  {
+   "page": "new-028",
+   "key": "value_without_a_label_6",
+   "label": "Value without a label 6",
+   "read": "225.00",
+   "page_says": "225.00",
+   "verdict": "right",
+   "reason": "Column by column in the order of the table and the sums below it: each number stands at its place. Patram left the labels out."
+  },
+  {
+   "page": "new-028",
+   "key": "value_without_a_label_7",
+   "label": "Value without a label 7",
+   "read": "5",
+   "page_says": "5",
+   "verdict": "right",
+   "reason": "Column by column in the order of the table and the sums below it: each number stands at its place. Patram left the labels out."
+  },
+  {
+   "page": "new-028",
+   "key": "value_without_a_label_8",
+   "label": "Value without a label 8",
+   "read": "240.00",
+   "page_says": "240.00",
+   "verdict": "right",
+   "reason": "Column by column in the order of the table and the sums below it: each number stands at its place. Patram left the labels out."
+  },
+  {
+   "page": "new-028",
+   "key": "value_without_a_label_9",
+   "label": "Value without a label 9",
+   "read": "1,200.00",
+   "page_says": "1,200.00",
+   "verdict": "right",
+   "reason": "Column by column in the order of the table and the sums below it: each number stands at its place. Patram left the labels out."
+  },
+  {
+   "page": "new-028",
+   "key": "value_without_a_label_10",
+   "label": "Value without a label 10",
+   "read": "2,100.00",
+   "page_says": "2,100.00",
+   "verdict": "right",
+   "reason": "Column by column in the order of the table and the sums below it: each number stands at its place. Patram left the labels out."
+  },
+  {
+   "page": "new-028",
+   "key": "value_without_a_label_12",
+   "label": "Value without a label 12",
+   "read": "252.00",
+   "page_says": "252.00",
+   "verdict": "right",
+   "reason": "Column by column in the order of the table and the sums below it: each number stands at its place. Patram left the labels out."
+  },
+  {
+   "page": "new-028",
+   "key": "value_without_a_label_13",
+   "label": "Value without a label 13",
+   "read": "60.00",
+   "page_says": "60.00",
+   "verdict": "right",
+   "reason": "Column by column in the order of the table and the sums below it: each number stands at its place. Patram left the labels out."
+  },
+  {
+   "page": "new-028",
+   "key": "value_without_a_label_14",
+   "label": "Value without a label 14",
+   "read": "2,412.00",
+   "page_says": "2,412.00",
+   "verdict": "right",
+   "reason": "Column by column in the order of the table and the sums below it: each number stands at its place. Patram left the labels out."
+  },
+  {
+   "page": "new-029",
+   "key": "notice",
+   "label": "Notice",
+   "read": "04-Jun-2022",
+   "page_says": "04-Jun-2022",
+   "verdict": "right",
+   "reason": "The date is the date of the notice. The label is the heading of the page, not the word beside the date."
+  },
+  {
+   "page": "new-040",
+   "key": "address",
+   "label": "Address",
+   "read": "54 Fort Road, Chitrakoti",
+   "page_says": "54 Fort Road, Chitrakuti",
+   "verdict": "misread",
+   "reason": "One letter changed: u read as o."
+  },
+  {
+   "page": "new-041",
+   "key": "value_without_a_label_2",
+   "label": "Value without a label 2",
+   "read": "3.",
+   "page_says": "3.",
+   "verdict": "right",
+   "reason": "The number in front of a point of the list. Patram gave it as a line of its own."
+  },
+  {
+   "page": "new-041",
+   "key": "value_without_a_label_3",
+   "label": "Value without a label 3",
+   "read": "5.",
+   "page_says": "5.",
+   "verdict": "right",
+   "reason": "The number in front of a point of the list. Patram gave it as a line of its own."
+  },
+  {
+   "page": "new-044",
+   "key": "value_without_a_label_1",
+   "label": "Value without a label 1",
+   "read": "127",
+   "page_says": "127",
+   "verdict": "right",
+   "reason": "The number in the box under its label, printed so (the sum is wrong on purpose). Patram left the label out."
+  },
+  {
+   "page": "new-047",
+   "key": "value_without_a_label_2",
+   "label": "Value without a label 2",
+   "read": "56,900.00",
+   "page_says": "56,900.00",
+   "verdict": "right",
+   "reason": "The two sums in the last row of the table, in this order. Patram left the labels out."
+  },
+  {
+   "page": "new-047",
+   "key": "value_without_a_label_3",
+   "label": "Value without a label 3",
+   "read": "5,660.00",
+   "page_says": "5,660.00",
+   "verdict": "right",
+   "reason": "The two sums in the last row of the table, in this order. Patram left the labels out."
+  },
+  {
+   "page": "new-052",
+   "key": "value_without_a_label_2",
+   "label": "Value without a label 2",
+   "read": "390.00",
+   "page_says": "390.00",
+   "verdict": "right",
+   "reason": "The amount at the end of the line that Patram read just before. Patram left the label out."
+  },
+  {
+   "page": "new-052",
+   "key": "value_without_a_label_4",
+   "label": "Value without a label 4",
+   "read": "970.00",
+   "page_says": "970.00",
+   "verdict": "right",
+   "reason": "The amount at the end of the line that Patram read just before. Patram left the label out."
+  },
+  {
+   "page": "new-052",
+   "key": "value_without_a_label_6",
+   "label": "Value without a label 6",
+   "read": "1,040.00",
+   "page_says": "1,040.00",
+   "verdict": "right",
+   "reason": "The amount at the end of the line that Patram read just before. Patram left the label out."
+  },
+  {
+   "page": "new-053",
+   "key": "value_without_a_label_2",
+   "label": "Value without a label 2",
+   "read": "3.",
+   "page_says": "3.",
+   "verdict": "right",
+   "reason": "The number in front of a point of the list. Patram gave it as a line of its own."
+  },
+  {
+   "page": "new-057",
+   "key": "address",
+   "label": "Address",
+   "read": "98 College Crom, Jalvihar",
+   "page_says": "98 College Cross, Jalvihar",
+   "verdict": "misread",
+   "reason": "Cross read as Crom. The print is small and blurred, and the ss runs together.",
+   "hard_for_a_person": true
+  },
+  {
+   "page": "new-057",
+   "key": "beneficiary",
+   "label": "Beneficiary",
+   "read": "Hemangi Kapadia",
+   "page_says": "Hemangi Kapaida",
+   "verdict": "misread",
+   "reason": "Misspelt on purpose on the page. Patram wrote the spelling of the first mention."
+  },
+  {
+   "page": "new-060",
+   "key": "address",
+   "label": "Address",
+   "read": "96 College Cross, Hastinagar",
+   "page_says": "90 College Cross, Hastinagar",
+   "verdict": "misread",
+   "reason": "The zero has a dot inside and is blurred, so it also looks like 6 or 8.",
+   "hard_for_a_person": true
+  },
+  {
+   "page": "new-060",
+   "key": "value_without_a_label_2",
+   "label": "Value without a label 2",
+   "read": "686.00",
+   "page_says": "606.00",
+   "verdict": "misread",
+   "reason": "The page prints a wrong line amount, 606.00. Patram read 686.00. The zero has a dot inside and is blurred.",
+   "hard_for_a_person": true
+  },
+  {
+   "page": "new-060",
+   "key": "value_without_a_label_4",
+   "label": "Value without a label 4",
+   "read": "55.00",
+   "page_says": "55.00",
+   "verdict": "right",
+   "reason": "The amount at the end of the line that Patram read just before. Patram left the label out."
+  },
+  {
+   "page": "new-060",
+   "key": "value_without_a_label_6",
+   "label": "Value without a label 6",
+   "read": "270.00",
+   "page_says": "270.00",
+   "verdict": "right",
+   "reason": "The amount at the end of the line that Patram read just before. Patram left the label out."
+  },
+  {
+   "page": "new-063",
+   "key": "कक्षा",
+   "label": "कक्षा",
+   "read": "आह्वी",
+   "page_says": "आठवीं",
+   "verdict": "misread",
+   "reason": "Clear print. The word was read as another word that does not exist."
+  },
+  {
+   "page": "new-070",
+   "key": "कक्षा",
+   "label": "कक्षा",
+   "read": "आह्वी",
+   "page_says": "आठवीं",
+   "verdict": "misread",
+   "reason": "Clear print. The word was read as another word that does not exist."
+  },
+  {
+   "page": "hand-NA03-1",
+   "key": "roll_number",
+   "label": "Roll number",
+   "read": "8897",
+   "page_says": "8887",
+   "verdict": "misread",
+   "reason": "The third digit is an 8 (known from the public digit set), but its lower loop is almost closed and a person would also read 9.",
+   "hard_for_a_person": true
+  },
+  {
+   "page": "hand-NA03-1",
+   "key": "question_4_marks",
+   "label": "Question 4, Marks",
+   "read": "14",
+   "page_says": "19",
+   "verdict": "misread",
+   "reason": "The 9 is open at the top and was read as 4."
+  },
+  {
+   "page": "hand-NA04-2",
+   "key": "name",
+   "label": "Name",
+   "read": "Sunil Charwla",
+   "page_says": "Sunil Chawla",
+   "verdict": "misread",
+   "reason": "A letter r was added. The name is in a computer font, not handwriting."
+  },
+  {
+   "page": "hand-NA04-4",
+   "key": "roll_number",
+   "label": "Roll number",
+   "read": "95/9",
+   "page_says": "9519",
+   "verdict": "misread",
+   "reason": "The 1 was read as a slash. The stroke leans, and a person who does not know that only digits stand here could do the same.",
+   "hard_for_a_person": true
+  },
+  {
+   "page": "hand-NA05-4",
+   "key": "question_1_marks",
+   "label": "Question 1, Marks",
+   "read": "7",
+   "page_says": "2",
+   "verdict": "misread",
+   "reason": "The 2 was read as 7."
+  },
+  {
+   "page": "hand-NB06-3",
+   "key": "roll_number",
+   "label": "Seat number",
+   "read": "8845",
+   "page_says": "8865",
+   "verdict": "misread",
+   "reason": "The 6 has a small loop and was read as 4. The sheet is dark there.",
+   "hard_for_a_person": true
+  },
+  {
+   "page": "hand-NB06-4",
+   "key": "value_without_a_label_11",
+   "label": "Value without a label 11",
+   "read": "4",
+   "page_says": "14",
+   "verdict": "misread",
+   "reason": "The 1 is missing. The scorer did not see it, because a 4 stands elsewhere on the page.",
+   "place": "part1"
+  },
+  {
+   "page": "hand-NB09-2",
+   "key": "value_without_a_label_7",
+   "label": "Value without a label 7",
+   "read": "2",
+   "place": "heading",
+   "page_says": "2",
+   "verdict": "right",
+   "reason": "Patram wrote the line \"2 | 21\": the column number 2 and the mark 21 below it. The mark is right and is counted by itself. Doubtful: it could also be called a number that does not stand in this row."
+  },
+  {
+   "page": "hand-NB09-4",
+   "key": "name",
+   "label": "Candidate",
+   "read": "Anil Charwla",
+   "page_says": "Anil Chawla",
+   "verdict": "misread",
+   "reason": "A letter r was added. The name is in a computer font, not handwriting."
+  },
+  {
+   "page": "hand-NB09-4",
+   "key": "roll_number",
+   "label": "Seat number",
+   "read": "8035",
+   "page_says": "8535",
+   "verdict": "misread",
+   "reason": "The 5 was read as 0."
+  },
+  {
+   "page": "hand-NB10-4",
+   "key": "roll_number",
+   "label": "Seat number",
+   "read": "7908",
+   "page_says": "7408",
+   "verdict": "misread",
+   "reason": "The 4 is closed at the top (known from the public digit set), and a person would also read 9.",
+   "hard_for_a_person": true
+  },
+  {
+   "page": "hand-NC11-1",
+   "key": "register",
+   "label": "Register",
+   "read": "8475",
+   "page_says": "8975",
+   "verdict": "misread",
+   "reason": "The 9 was read as 4."
+  },
+  {
+   "page": "hand-NC12-4",
+   "key": "register",
+   "label": "Register",
+   "read": "7027",
+   "page_says": "7927",
+   "verdict": "misread",
+   "reason": "The 9 was read as 0."
+  },
+  {
+   "page": "hand-NC13-3",
+   "key": "awarded_in_all",
+   "label": "Awarded in all",
+   "read": "6/ out of 100",
+   "page_says": "61 out of 100",
+   "verdict": "misread",
+   "reason": "The 1 was read as a slash. The stroke leans, and a person who does not know that only digits stand here could do the same.",
+   "hard_for_a_person": true
+  },
+  {
+   "page": "hand-NC14-2",
+   "key": "register",
+   "label": "Register",
+   "read": "2701",
+   "page_says": "7701",
+   "verdict": "misread",
+   "reason": "The first 7 has a cross stroke and was read as 2."
+  },
+  {
+   "page": "hand-NC14-3",
+   "key": "awarded_in_all",
+   "label": "Awarded in all",
+   "read": "46",
+   "page_says": "66",
+   "verdict": "misread",
+   "reason": "The first 6 is written small, without a loop, and is hard to read. It was read as 4.",
+   "hard_for_a_person": true
+  }
+ ]
+}

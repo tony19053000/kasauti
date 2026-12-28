@@ -1,0 +1,49 @@
+/* The home page: one thing to do, then how it works, what it can find, and the test. */
+@media(prefers-reduced-motion:no-preference){html:has(#view-start:not([hidden])){scroll-behavior:smooth}}
+#home-links{display:flex;gap:clamp(18px,2.4vw,40px)}
+#home-links a{color:var(--chalk);text-decoration:none;padding:10px 0;font-weight:500}
+#home-links a:hover{text-decoration:underline;text-underline-offset:6px}
+body:has(#view-start[hidden]) #home-links{display:none}
+#view-start{display:block;padding:0}
+#view-start>*{padding-inline:var(--side)}
+.pitch{padding-top:clamp(28px,7.5vh,96px);text-align:center}
+.pitch h1,.pitch h1 span{color:var(--chalk)}
+.pitch h1{font-size:clamp(44px,5.6vw,104px);line-height:1.02}
+.pitch h1 span{display:inline;color:var(--accept)}
+.pitch .lead{max-width:34em;margin:.9em auto 0;color:var(--dust);font-size:clamp(19px,1.45vw,27px);text-wrap:balance}
+#form{width:min(100%,calc(760px + 2*var(--side)));margin:clamp(26px,4.5vh,52px) auto clamp(70px,13vh,150px);gap:18px}
+.drop{min-height:clamp(210px,27vh,300px);gap:20px;padding:28px;border:1.5px solid #ffffff3d;border-radius:14px;background:#ffffff0b;transition:border-color .2s,background .2s}
+.drop:hover{border-color:#ffffff70}
+.drop-title{font:600 clamp(24px,1.9vw,32px)/1.2 var(--cut);margin-bottom:6px}
+.drop:has(#drop-empty:not([hidden])) #file-label{background:var(--paper);color:var(--ink);border-color:var(--paper);padding:12px 34px;font-size:1.05em}
+.drop:has(#drop-empty:not([hidden])) #file-label:hover{background:#fff}
+/* What belongs to a document comes when there is one */
+#form:has(#drop-empty:not([hidden])) [type=submit]{display:none}
+#form:not(:has(#drop-empty:not([hidden]))) #show-samples{display:none}
+#show-samples{padding:12px 28px;font-size:1.05em}
+.drop:has(#drop-empty:not([hidden])) .row{justify-content:center}
+.samples{padding-block:10px 90px}
+.how,.finds,.proof{padding-block:clamp(56px,9vh,110px);border-top:1px solid #ffffff1f}
+.how ol{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(28px,4vw,80px);margin:34px 0 0;padding:0;counter-reset:step}
+.how li{counter-increment:step;color:var(--dust);text-wrap:pretty}
+.how li::before{content:counter(step);display:block;font:600 22px/1 var(--cut);color:var(--accept);margin-bottom:14px}
+.how b{display:block;font:600 clamp(24px,1.8vw,32px)/1.2 var(--cut);color:var(--chalk);margin-bottom:8px}
+#view-start h2{font-size:clamp(30px,2.6vw,48px)}
+.finds ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:38px clamp(28px,4vw,80px);margin:34px 0 38px}
+.finds li{color:var(--dust);text-wrap:pretty}
+.finds b{display:block;font:600 clamp(24px,1.8vw,32px)/1.2 var(--cut);color:var(--chalk);margin-bottom:6px}
+.proof-lead{margin-top:6px;color:var(--dust)}
+.proof ol{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(28px,4vw,80px);margin:38px 0 40px}
+.proof li{line-height:1.35}
+.proof b{display:block;font:600 clamp(56px,6vw,110px)/1 var(--cut);margin-bottom:12px}
+.proof li:last-child b{color:var(--accept)}
+.proof .soft{max-width:46em;margin-bottom:26px}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 30px;padding-block:26px 34px;border-top:1px solid #ffffff1f;color:var(--dust);font-size:16px}
+@media(max-width:760px){
+  .pitch{padding-top:26px} .pitch h1 span{display:block}
+  .how ol,.finds ul,.proof ol{grid-template-columns:minmax(0,1fr);gap:28px}
+  .proof li{display:grid;gap:16px;align-items:center;font-size:1.05em} .proof b{font-size:46px;margin:0}
+  .proof li{grid-template-columns:118px minmax(0,1fr)}
+  #home-links{gap:16px;font-size:16px}
+}
+.proof .button{color:var(--chalk);text-decoration:none}
