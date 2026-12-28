@@ -99,6 +99,8 @@ One final test: 132 new pages, used once, after the engine was locked. 72 are pr
 
 - **With a typed file.** The handwritten sheets and 12 printed mark sheets were checked together with a typed results file. Without these files, Kasauti accepted **1 of the 25** misread values.
 - **"None" does not mean never.** A misread value could still be accepted on up to 2.8% of such pages (95%).
+- **The price.** About 41% of the labelled values go to a person.
+- **Public benchmark, as practice.** On 80 real shop receipts (CORD v2), Kasauti accepted 120 of 292 labelled values; 6 of 125 accepted values are not the answer in the public list. We used them while improving the engine, so this is not a fresh test.
 - **Counted openly.** We counted the misread values after the test, partly by hand; [every one is listed](evaluation/new_final/audit/README.md). Nine of the 25 are hard to read for a person too.
 
 Reproduce it, without a GPU:

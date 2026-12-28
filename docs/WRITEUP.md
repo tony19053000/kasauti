@@ -67,10 +67,12 @@ Patram does all the document reading, and we use more of it than plain page read
 - **Kasauti accepted none of Patram's 25 misreadings.** Nine of them are hard to read for a person too. Mark sheets were checked together with a typed results file, as in our use case. **Without these files, Kasauti accepted 1 of the 25** (among 1,045 accepted values): a seat number, 8865 read as 8845. "None" does not mean never: a misread value could still be accepted on up to 2.8% of such pages (95%).
 - **The price:** Kasauti held back 985 values, and 960 of them were read rightly. A person has to look at them.
 - **How we counted:** after the test, partly by hand. A misreading is a value that is not what the page says at that place. All 25, with every decision, are in the repository. Our automatic scorer had counted many right values as wrong, so we do not use it for this comparison.
-- **Both parts are needed.** Without the second reading, nothing meets the rule. Without the ordinary text reader, 161 values are accepted instead of 1,050.
+- **Both parts are needed.** Without the second reading, nothing meets the rule. Without the ordinary text reader, far fewer values are accepted.
 - **Receipts (practice):** 120 of 292 labelled values accepted; 6 of 125 accepted values are not the answer in the public list.
 
 Reproduce it with one command, without a GPU or a download: `./results.sh --new-only`
+
+Code: https://github.com/tony19053000/kasauti. Online demo with saved results: https://tony19053000.github.io/kasauti/
 
 ## Failures and limits
 

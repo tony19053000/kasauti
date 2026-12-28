@@ -184,5 +184,4 @@ Our list of answers does not hold every line of a page. "Answer booklet: front p
 - 96 final pages are few. Small differences between methods may be chance, so give the ranges too. Single types have about 14 pages each, and most kinds of mistake appear fewer than six times.
 - The mistakes are much more common here than in real life, so "problems caught" says nothing about how often they happen.
 - Repeated readings use temperature 0.7, because Patram always gives the same answer at 0. Another setting may do better or worse.
-- Public benchmarks are not part of this folder yet.
 - The OCR baseline was adjusted on the development pages, and two of its labels ("Institution", "Issuer address") use the wording of the truth. This is kind to OCR. It does not read details that stand in a sentence without a known phrase before them. A better OCR program with more layout rules would find more.
