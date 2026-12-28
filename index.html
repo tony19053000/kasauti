@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' blob: data:; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; object-src 'none'; base-uri 'none'">
+<title>Kasauti</title>
+<meta name="description" content="Patram’s tools check your documents. Kasauti checks Patram: what it read, the proof, and what you should check yourself.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231d2026'/%3E%3Cpath d='M7 17c3 2 5 5 6 8C16 16 20 10 26 6' fill='none' stroke='%23f0c25a' stroke-width='3.5' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Eczar:wght@500;600;800&family=Kalam:wght@400;700&family=Mukta:wght@400;500;700;800&display=swap">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="result.css">
+<link rel="stylesheet" href="set.css">
+<link rel="stylesheet" href="scan.css">
+<link rel="stylesheet" href="home.css">
+<link rel="stylesheet" href="rubbed.css">
+<link rel="stylesheet" href="intro.css">
+<link rel="preload" href="fonts/eczar-devanagari.woff2" as="font" type="font/woff2" crossorigin>
+<script src="online.js"></script>
+<script src="intro.js"></script>
+<script src="set.js" defer></script>
+<script src="pdf.js" defer></script>
+<script src="check.js" defer></script>
+<script src="problem.js" defer></script>
+<script src="view.js" defer></script>
+<script src="chat.js" defer></script>
+<script src="app.js" defer></script>
+</head>
+<body>
+<svg class="filters" width="0" height="0" aria-hidden="true"><filter id="rubbed" x="-1%" y="-5%" width="102%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="3"/><feDisplacementMap in="SourceGraphic" scale="1.3" xChannelSelector="R" yChannelSelector="G"/></filter></svg>
+<div id="intro" aria-hidden="true">
+  <canvas id="intro-stone"></canvas>
+  <canvas id="intro-front"></canvas>
+  <span class="skip-intro" lang="hi">आगे बढ़ें</span>
+</div>
+<a class="skip" href="#main">Skip to the main content</a>
+
+<div class="sample-notice" id="sample-notice" role="note" hidden></div>
+
+<div class="app">
+<header class="top">
+  <a class="wordmark" href="./">Kasauti</a>
+  <nav id="home-links" aria-label="Pages"><a href="#how">How it works</a><a href="results.html">Test results</a></nav>
+  <button type="button" class="link" id="back-to-set" hidden>Back<span> to the comparison</span></button>
+  <button type="button" class="button" id="ask-open" aria-expanded="false" aria-controls="chat" hidden>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path class="bubble" d="M5.6 3.8h12.8a2.6 2.6 0 0 1 2.6 2.6v7.8a2.6 2.6 0 0 1-2.6 2.6h-6.2l-4.4 3.9v-3.9H5.6A2.6 2.6 0 0 1 3 14.2V6.4a2.6 2.6 0 0 1 2.6-2.6z"/><path class="spark" d="M12 5.7c.5 2.9 1.3 3.9 4.5 4.6-3.2.7-4 1.7-4.5 4.6-.5-2.9-1.3-3.9-4.5-4.6 3.2-.7 4-1.7 4.5-4.6z"/></svg>
+    <span class="word">Ask</span><span class="visually-hidden about"> about this page</span><b id="ask-count" hidden></b>
+  </button>
+  <details id="take" hidden>
+    <summary class="link"><svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5V15.5M6.5 10.5L12 16L17.5 10.5M4 20.5H20"/></svg><span class="word">Download</span></summary>
+    <div>
+      <button type="button" id="download-csv"><b>Table</b> CSV, for Excel</button>
+      <button type="button" id="download-json"><b>Full report</b> JSON, with every step</button>
+    </div>
+  </details>
+  <button type="button" class="button" id="start-over" hidden>Check another<span>&nbsp;document</span></button>
+</header>
+
+<p class="visually-hidden" id="live" role="status" aria-live="polite"></p>
+
+<main id="main" tabindex="-1">
+  <noscript><p class="notice bad">Kasauti needs JavaScript. Turn it on in your browser and load this page again.</p></noscript>
+
+  <!-- Start: the story and the upload first, then how it works, what it finds, and the test -->
+  <section id="view-start" aria-labelledby="start-title">
+    <div class="pitch">
+      <h1 id="start-title">Patram reads. <span>Kasauti checks.</span></h1>
+      <p class="lead">Upload a document. See which values are confirmed, and which ones to check yourself.</p>
+    </div>
+
+    <form id="form" novalidate autocomplete="off">
+      <h2 class="visually-hidden">Check a document</h2>
+      <div class="notice bad" id="form-error" role="alert" hidden></div>
+
+      <div class="drop" id="drop">
+        <div id="drop-empty">
+          <p class="drop-title">Drop your document here</p>
+          <p class="hint" id="file-hint">Drop a PDF, a photo or a scan here. PDF, PNG, JPEG or WebP, up to 15 MB.</p>
+        </div>
+        <div class="chosen file-card" id="chosen" hidden>
+          <img id="chosen-img" alt="">
+          <div>
+            <p class="chosen-name" id="chosen-name"></p>
+            <p class="hint" id="chosen-size"></p>
+          </div>
+        </div>
+        <div class="chosen-set" id="chosen-set" hidden>
+          <p id="chosen-count"></p>
+          <ul id="chosen-list"></ul>
+        </div>
+        <p id="pdf-opening" role="status" hidden></p>
+        <div id="pdf-pages" hidden>
+          <div class="file-card"><span class="file-icon" aria-hidden="true">PDF</span><div><p class="chosen-name" id="pdf-name"></p><p class="hint" id="pdf-size"></p></div></div>
+          <details id="pdf-choose">
+            <summary id="pdf-choose-title">Choose pages</summary>
+            <fieldset>
+              <legend class="visually-hidden">Pages to check</legend>
+              <p class="hint">Each page is checked alone. Kasauti does not compare the pages with each other.</p>
+              <ul id="pdf-list"></ul>
+              <p id="pdf-count" role="status"></p>
+            </fieldset>
+          </details>
+        </div>
+        <div class="row">
+          <input class="visually-hidden" type="file" id="file" accept="application/pdf,.pdf,image/png,image/jpeg,image/webp,.csv,.xlsx" aria-describedby="file-hint">
+          <label class="button" for="file" id="file-label">Choose a file</label>
+          <button type="button" class="button" id="show-samples" aria-expanded="false" aria-controls="samples">Try a sample</button>
+          <button type="button" class="link" id="add-file" hidden>Add another</button>
+          <button type="button" class="link" id="remove-file" hidden>Remove</button>
+        </div>
+      </div>
+
+      <button type="submit" class="button main big">Check this document</button>
+
+      <div class="file-card" id="records-box" hidden>
+        <span class="file-icon typed" aria-hidden="true">CSV</span>
+        <div><p class="chosen-name" id="records-name"></p><p class="hint">Your document is compared with this file</p></div>
+        <button type="button" class="link" id="remove-records">Remove</button>
+      </div>
+      <p class="hint online">Online demo: press “Try a sample” to see saved results. To check your own documents, run Kasauti with Patram.</p>
+    </form>
+
+    <section class="samples" id="samples" hidden aria-labelledby="samples-title">
+      <div class="heading"><h2 id="samples-title" tabindex="-1">Samples</h2>
+      <p class="soft">Made-up documents. The digits written by hand are real<span id="try-note" hidden>, and so are Patram’s answers for the rent agreement</span>.</p></div>
+      <div id="samples-state" class="notice" hidden></div>
+      <div class="cards">
+        <ul id="try" aria-label="Rent agreement" hidden></ul>
+        <ul id="samples-list" aria-label="One document"></ul>
+        <ul id="sets-list" aria-label="Documents that belong together" hidden></ul>
+      </div>
+    </section>
+
+    <section class="how" id="how" aria-labelledby="how-title">
+      <h2 id="how-title">How it works</h2>
+      <ol>
+        <li><b>Patram reads</b> It reads the page. Then it reads values again, one at a time, without being told its first answer.</li>
+        <li><b>Kasauti checks</b> It compares each value with sums, dates, a second text reader and other proof.</li>
+        <li><b>You decide</b> For every doubt, Kasauti says why and shows you the page.</li>
+      </ol>
+    </section>
+
+    <section class="finds" aria-labelledby="finds-title">
+      <h2 id="finds-title">What it can find</h2>
+      <ul>
+        <li><b>Wrong sums</b> A total, a tax, or quantity times rate.</li>
+        <li><b>Impossible dates</b> An end before the start, or a day that does not exist.</li>
+        <li><b>Figures and words</b> The amount in figures and in words is different.</li>
+        <li><b>Two spellings</b> One name written in two ways.</li>
+        <li><b>Papers that do not match</b> Up to 6 photos, compared with each other.</li>
+        <li><b>Patram’s misreadings</b> The second reading gives another answer.</li>
+      </ul>
+      <p class="soft">It does not find every mistake. In our test it named 22 of the 67 we had planted.</p>
+    </section>
+
+    <section class="proof" aria-labelledby="proof-title">
+      <h2 id="proof-title">Does it work?</h2>
+      <p class="proof-lead">We tested it once, on 132 new pages.</p>
+      <ol>
+        <li><b>2,037</b> values read by Patram</li>
+        <li><b>25</b> of them misread by Patram</li>
+        <li><b>0</b> of those 25 confirmed by Kasauti</li>
+      </ol>
+      <p class="soft">For mark sheets, Kasauti also had the typed results list. Without it, 1 of the 25 was confirmed.</p>
+      <a class="button" href="results.html">See all results and limits</a>
+    </section>
+
+    <footer class="foot"><span>Kasauti</span><span>Reads with Patram 1.5 by BharatGen</span></footer>
+  </section>
+
+  <!-- Working, or the investigation failed -->
+  <section id="view-working" aria-labelledby="working-title" hidden>
+    <div id="working-pages" aria-hidden="true"></div>
+    <div class="working">
+      <ol id="steps" aria-hidden="true">
+        <li><i></i><span id="step-read"></span><b>...</b></li>
+        <li><i></i><span>Kasauti is checking</span><b>...</b></li>
+      </ol>
+      <h1 id="working-title" tabindex="-1"></h1>
+      <p class="lead" id="working-text"></p>
+      <p class="soft" id="working-next"></p>
+      <p class="elapsed" id="working-time"></p>
+      <div class="row" id="working-actions"></div>
+    </div>
+  </section>
+
+  <!-- Several documents side by side, and what is the same in them -->
+  <section id="view-set" aria-labelledby="set-title" hidden>
+    <h1 id="set-title" tabindex="-1"></h1>
+    <p class="counts" id="set-counts"></p>
+    <p class="source first"></p>
+    <p class="notice cut wrap-any" id="set-doubt" hidden></p>
+    <div id="set-details"></div>
+    <p id="set-together" hidden></p>
+    <div id="set-lists"></div>
+    <details class="fold" id="set-how"><summary>How this was compared</summary>
+      <p>Kasauti only compares the values. It cannot say which one is right.</p>
+      <dl id="set-how-list"></dl>
+    </details>
+    <h2 id="set-documents-title">Documents</h2>
+    <ul id="set-documents" aria-labelledby="set-documents-title"></ul>
+    <p class="soft wrap-any" id="set-photos" hidden></p>
+    <p class="source"></p>
+  </section>
+
+  <!-- Result: the page on the left, what was found on the right -->
+  <section id="view-result" aria-labelledby="result-title" hidden>
+    <div id="paper-result">
+      <div id="viewport" tabindex="0" role="group" aria-label="Document page, scrollable when zoomed in">
+        <div class="page" id="page">
+          <img id="page-img" alt="">
+          <div id="marks"></div>
+        </div>
+        <p id="page-missing" hidden>The picture of the document could not be shown. The findings are still complete.</p>
+      </div>
+      <div class="paper-foot">
+        <p class="source"></p>
+        <div class="zoom" role="group" aria-label="Zoom and turn">
+          <button type="button" id="turn" aria-label="Turn the page by 90 degrees" title="Turn the page"><svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M19.6 13.4A7.8 7.8 0 1 1 17.4 6.6L20 9M20.2 3.6V9.2H14.6"/></svg></button>
+          <button type="button" id="zoom-out" aria-label="Zoom out">&minus;</button>
+          <button type="button" id="zoom-in" aria-label="Zoom in">+</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="stone">
+      <div id="listing">
+        <div class="file-line"><p id="result-doc"></p><nav id="pages" aria-label="Pages" hidden></nav></div>
+        <p id="pages-progress" hidden><span id="pages-done"></span> <button type="button" class="link" id="pages-stop">Stop</button> <button type="button" class="link" id="pages-found" hidden></button></p>
+        <h1 id="result-title" tabindex="-1"></h1>
+        <p class="counts" id="counts"></p>
+        <p id="result-lead" hidden></p>
+        <button type="button" class="button main" id="result-action" hidden></button>
+        <p id="incomplete" hidden></p>
+        <div id="findings"></div>
+      </div>
+      <!-- Questions about the page. It opens from the button at the top, in the place of the findings. -->
+      <section id="chat" aria-labelledby="chat-title" hidden>
+        <div class="chat-head">
+          <h2 id="chat-title"></h2>
+          <button type="button" id="chat-close" aria-label="Close and go back to the findings"><svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5L19 19M19 5L5 19"/></svg></button>
+        </div>
+        <div id="chat-room">
+          <p id="chat-hint" class="soft"></p>
+          <ol id="talk" aria-label="Your questions"></ol>
+        </div>
+        <div id="ask-known" role="group" aria-label="Suggestions"></div>
+        <form id="ask" autocomplete="off">
+          <label class="visually-hidden" for="ask-question">Your question about this page</label>
+          <input type="text" id="ask-question" maxlength="500">
+          <button type="submit" class="button" id="ask-send">Ask</button>
+        </form>
+      </section>
+    </div>
+    <svg id="thread" aria-hidden="true"></svg>
+  </section>
+</main>
+</div>
+</body>
+</html>
