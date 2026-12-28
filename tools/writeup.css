@@ -1,0 +1,19 @@
+/* The write-up as a formal two-page document: headings and space give the structure, not lines. Colours and typefaces as in the presentation. */
+:root{--ink:#1b1a18;--soft:#5f5a52;--gold:#8f620d;--tint:#f7f1e2;--band:#f7f5ef}
+*{box-sizing:border-box}
+html{font-size:9.2pt}
+body{margin:0;max-width:none;padding:0;font:400 9.2pt/1.43 Mukta,sans-serif;color:var(--ink);font-variant-numeric:lining-nums tabular-nums}
+p,ul,ol{margin:0 0 5pt}
+.masthead{margin-bottom:11pt}
+.masthead h1{text-wrap:balance;font:600 21pt/1.18 Eczar,serif;margin:0 0 4pt}
+.masthead .meta{font-size:9pt;color:var(--gold);font-weight:600;margin:0}
+h2{font:600 13.5pt/1.25 Eczar,serif;margin:12.5pt 0 3.5pt;break-after:avoid}
+h3{font:600 9.6pt/1.35 Mukta,sans-serif;color:var(--gold);margin:7pt 0 1pt;break-after:avoid}
+ul,ol{padding-left:15pt} li{margin:0 0 3pt;padding-left:2pt} li p{margin:0} li::marker{color:var(--gold);font-weight:600} ul li::marker{font-size:.9em}
+.rule{text-wrap:balance;background:var(--tint);padding:6.5pt 11pt;font:600 9.25pt/1.4 Eczar,serif;margin:2pt 0 7pt} .rule strong{font-weight:600}
+table{display:table;border-collapse:collapse;width:100%;margin:4pt 0 8pt;break-inside:avoid;font-size:9.1pt;overflow:visible}
+thead,tbody,tr{border:0} th{font-weight:600;font-size:8.7pt;color:var(--soft);text-align:left;padding:2pt 9pt 3pt;border:0}
+td{padding:3pt 9pt;border:0;vertical-align:top} td:first-child{font-weight:600} tbody tr:nth-child(odd) td{background:var(--band)}
+table.num th:not(:first-child),table.num td:not(:first-child){text-align:right}
+code{font:500 8.4pt "IBM Plex Mono",monospace;background:none;padding:0} a{color:var(--gold);text-decoration:none;font-weight:500}
+.sources{font-size:8.5pt;line-height:1.45;color:var(--soft)}

@@ -485,7 +485,7 @@ const parts = {
       const top = await words('#view-result');
       await showValue('Question 4, Marks');
       await wait(300);
-      const said = has(top + await opened(), 'The roll number is not in the typed file.', 'The paper says 8897.', 'Read by Patram on December 24, 2026', '1 problem and 1 misreading found.', 'The first reading was 14. A closer look shows 19.', '3 + 5 + 20 + 19 + 18 = 65');
+      const said = has(top + await opened(), 'The roll number is not in the typed file.', 'Patram read 8897.', 'Read by Patram on December 24, 2026', '1 problem and 1 misreading found.', 'The first reading was 14. A closer look shows 19.', '3 + 5 + 20 + 19 + 18 = 65');
       if (said !== true) return said;
       const report = has(await run('reportCsv() + reportJson()'), 'answers saved on December 24, 2026');
       if (report !== true) return report;
@@ -1605,7 +1605,7 @@ const parts = {
       await size(width, height);
       await open();
       await until(() => visible_('#try'), 'the offer');
-      const offer = await (async () => { await click('#show-samples'); return has(await flat('#samples'), 'Made-up documents.', 'and so are Patram’s answers for the rent agreement', 'Rent agreement, two mistakes PDF, 2 pages.', 'Rent agreement, correct'); })();
+      const offer = await (async () => { await click('#show-samples'); return has(await flat('#samples'), 'Made-up documents.', 'and so are Patram’s saved answers', 'Rent agreement, two mistakes PDF, 2 pages.', 'Rent agreement, correct'); })();
       if (offer !== true) return offer;
       await run(`document.querySelector('#try [data-id=rent_two_mistakes]').click()`);
       await until(() => run(`!document.querySelector('#pdf-pages').hidden`), 'the pages to choose');

@@ -35,7 +35,7 @@ def change_page(out: Path) -> None:
     shutil.copy(ROOT / "tools/online.js", out / "online.js")
     page = (out / "index.html").read_text(encoding="utf-8")
     note = ('      <p class="hint online">Online demo: press “Try a sample” to see saved results. '
-            'To check your own documents, run Kasauti with Patram.</p>\n')
+            'To check your own documents, <a href="https://github.com/tony19053000/kasauti">run Kasauti with Patram</a>.</p>\n')
     for old, new in (('<script src="intro.js"></script>', '<script src="online.js"></script>\n<script src="intro.js"></script>'),
                      ('    </form>\n\n    <section class="samples"', note + '    </form>\n\n    <section class="samples"')):
         assert page.count(old) == 1, old
